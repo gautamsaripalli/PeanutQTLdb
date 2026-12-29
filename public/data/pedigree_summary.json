@@ -1,0 +1,215 @@
+{
+ "n_edges": 111,
+ "n_rows_source": 77,
+ "resolved": {
+  "open-access literature (PMC12807293)": 25,
+  "Cultivar and germplasm registration abstracts (Crossref)": 20,
+  "open-access literature (PMC4457858)": 11,
+  "open-access literature (PMC13119915)": 5
+ },
+ "n_reported_both": 61,
+ "n_unresolved": 80,
+ "n_founders_labelled": 80,
+ "max_generations": 4,
+ "mean_generations": 0.67,
+ "n_genotyped": 0,
+ "groups": [
+  [
+   "Cultivar or line",
+   127
+  ],
+  [
+   "Named as a parent only",
+   14
+  ]
+ ],
+ "decades": [],
+ "top_founders": [
+  {
+   "founder": "Southern Runner",
+   "summed": 6.44,
+   "lines": 23,
+   "mean": 0.0457
+  },
+  {
+   "founder": "Sunbelt Runner",
+   "summed": 4.94,
+   "lines": 21,
+   "mean": 0.035
+  },
+  {
+   "founder": "GA\u2010T2636M",
+   "summed": 2.75,
+   "lines": 9,
+   "mean": 0.0195
+  },
+  {
+   "founder": "C-99R",
+   "summed": 2.5,
+   "lines": 6,
+   "mean": 0.0177
+  },
+  {
+   "founder": "Florida-07",
+   "summed": 2.5,
+   "lines": 4,
+   "mean": 0.0177
+  },
+  {
+   "founder": "Tifguard",
+   "summed": 2.5,
+   "lines": 5,
+   "mean": 0.0177
+  },
+  {
+   "founder": "Virginia Bunch",
+   "summed": 2.0,
+   "lines": 2,
+   "mean": 0.0142
+  },
+  {
+   "founder": "Southeastern Runner",
+   "summed": 1.5,
+   "lines": 2,
+   "mean": 0.0106
+  },
+  {
+   "founder": "PI 203395",
+   "summed": 1.38,
+   "lines": 6,
+   "mean": 0.0098
+  },
+  {
+   "founder": "Georgia Green/GA 942004",
+   "summed": 1.25,
+   "lines": 4,
+   "mean": 0.0089
+  },
+  {
+   "founder": "Red River Runner",
+   "summed": 1.0,
+   "lines": 2,
+   "mean": 0.0071
+  },
+  {
+   "founder": "ICGV86011",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "C76-16",
+   "summed": 1.0,
+   "lines": 2,
+   "mean": 0.0071
+  },
+  {
+   "founder": "Col. No. 146",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "Small Spanish",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "EC 95953",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "Colorado Manfredi",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "Virginia Runner G",
+   "summed": 1.0,
+   "lines": 1,
+   "mean": 0.0071
+  },
+  {
+   "founder": "GA\u2010C330A",
+   "summed": 0.75,
+   "lines": 2,
+   "mean": 0.0053
+  },
+  {
+   "founder": "VA\u2010C 92R",
+   "summed": 0.75,
+   "lines": 2,
+   "mean": 0.0053
+  },
+  {
+   "founder": "GA 942010",
+   "summed": 0.75,
+   "lines": 2,
+   "mean": 0.0053
+  },
+  {
+   "founder": "New Mexico Valencia A",
+   "summed": 0.75,
+   "lines": 2,
+   "mean": 0.0053
+  },
+  {
+   "founder": "Florunner (comp. line)",
+   "summed": 0.75,
+   "lines": 2,
+   "mean": 0.0053
+  },
+  {
+   "founder": "Georganic",
+   "summed": 0.5,
+   "lines": 1,
+   "mean": 0.0035
+  },
+  {
+   "founder": "RG 1",
+   "summed": 0.5,
+   "lines": 1,
+   "mean": 0.0035
+  }
+ ],
+ "check_terminal_nodes": {
+  "n_lines": 141,
+  "recall": 1.0,
+  "n_complete": 61,
+  "note": "every name mentioned as a parent is also listed as a line"
+ },
+ "river_founders": [
+  "Southern Runner",
+  "Sunbelt Runner",
+  "GA\u2010T2636M",
+  "C-99R",
+  "Florida-07",
+  "Tifguard",
+  "Virginia Bunch",
+  "Southeastern Runner",
+  "PI 203395",
+  "Georgia Green/GA 942004"
+ ],
+ "genotyped_by_decade": [],
+ "n_conflicting_rows": 1,
+ "n_cycles_dropped": 0,
+ "n_aliases": 0,
+ "n_lines": 141,
+ "n_with_both_parents": 61,
+ "n_founders": 80,
+ "deepest_generation": 4,
+ "n_conflicts": 1,
+ "n_in_cycle": 0,
+ "lines_in_cycle": [],
+ "by_source": {
+  "Cultivar and germplasm registration abstracts (Crossref)": 20,
+  "open-access literature": 41,
+  "mapping parents in QTL records": 16
+ },
+ "provenance": "Cultivar and germplasm registration abstracts (Crossref) \u00b7 open-access literature \u00b7 mapping parents in QTL records",
+ "source": "Cultivar and germplasm registration abstracts (Crossref) \u00b7 open-access literature \u00b7 mapping parents in QTL records"
+}

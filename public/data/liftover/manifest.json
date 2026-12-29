@@ -1,0 +1,99 @@
+{
+ "pairs": [
+  {
+   "from": "Arahy.gnm1",
+   "to": "Arahy.gnm2",
+   "file": "Arahy.gnm1__Arahy.gnm2.tsv"
+  },
+  {
+   "from": "Arahy.gnm2",
+   "to": "Arahy.gnm1",
+   "file": "Arahy.gnm2__Arahy.gnm1.tsv"
+  }
+ ],
+ "method": "marker anchors (LIS Axiom/SSR marker sets placed on both assemblies), collinear chain, linear interpolation",
+ "stats": {
+  "Arahy.gnm1": {
+   "A01": {
+    "blocks": 204,
+    "anchors": 206
+   },
+   "A02": {
+    "blocks": 248,
+    "anchors": 250
+   },
+   "A03": {
+    "blocks": 149,
+    "anchors": 153
+   },
+   "A04": {
+    "blocks": 146,
+    "anchors": 147
+   },
+   "A05": {
+    "blocks": 141,
+    "anchors": 143
+   },
+   "A06": {
+    "blocks": 155,
+    "anchors": 158
+   },
+   "A07": {
+    "blocks": 140,
+    "anchors": 141
+   },
+   "A08": {
+    "blocks": 197,
+    "anchors": 198
+   },
+   "A09": {
+    "blocks": 177,
+    "anchors": 179
+   },
+   "A10": {
+    "blocks": 156,
+    "anchors": 158
+   },
+   "B01": {
+    "blocks": 164,
+    "anchors": 165
+   },
+   "B02": {
+    "blocks": 136,
+    "anchors": 139
+   },
+   "B03": {
+    "blocks": 160,
+    "anchors": 162
+   },
+   "B04": {
+    "blocks": 140,
+    "anchors": 142
+   },
+   "B05": {
+    "blocks": 120,
+    "anchors": 125
+   },
+   "B06": {
+    "blocks": 154,
+    "anchors": 156
+   },
+   "B07": {
+    "blocks": 156,
+    "anchors": 159
+   },
+   "B08": {
+    "blocks": 149,
+    "anchors": 153
+   },
+   "B09": {
+    "blocks": 173,
+    "anchors": 176
+   },
+   "B10": {
+    "blocks": 172,
+    "anchors": 175
+   }
+  }
+ }
+}

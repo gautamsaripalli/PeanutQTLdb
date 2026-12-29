@@ -1,0 +1,142 @@
+line,parent1,parent2,generation,n_children,is_founder,pedigree_string,source,top_founders
+(CT 7–1 × SB11),,,0,1,yes,,named as a parent only,
+06B16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+A. duranensis,,,0,1,yes,,named as a parent only,
+A. kempffmercadoii,,,0,1,yes,,named as a parent only,
+A. kretschmeri,,,0,1,yes,,named as a parent only,
+ALR2,ICGV86011,,1,0,,,open-access literature (PMC4457858),ICGV86011 1.00
+AP-3,OKFH15,NC3033,1,0,,,open-access literature (PMC13119915),OKFH15 0.50; NC3033 0.50
+AT-3085-RO,,,0,1,yes,,named as a parent only,
+AU-NPL-17,Tifguard,York,1,0,,,open-access literature (PMC13119915),York 0.50; Tifguard 0.50
+AU16-28,C76-16,AT-3085-RO,1,0,,,open-access literature (PMC13119915),AT-3085-RO 0.50; C76-16 0.50
+Brantley,,,0,1,yes,,named as a parent only,
+C-99R,,,0,4,yes,,named as a parent only,
+C76-16,,,0,2,yes,,named as a parent only,
+CO3,,,0,1,yes,,named as a parent only,
+Col. No. 146,,,0,1,yes,,named as a parent only,
+Colorado Manfredi,,,0,1,yes,,named as a parent only,
+Contender,Brantley,Red River Runner,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Brantley 0.50; Red River Runner 0.50
+CS16,,,0,1,yes,,named as a parent only,
+"Dixie Giant, 210–4/Virginia Runner",,,0,1,yes,,named as a parent only,
+Dixie Spanish,Col. No. 146,,1,0,,,open-access literature (PMC12807293),Col. No. 146 1.00
+EC 95953,,,0,1,yes,,named as a parent only,
+Florida-07,,,0,4,yes,,named as a parent only,
+Florunner (comp. line),,,0,1,yes,,named as a parent only,
+GA 032517,,,0,1,yes,,named as a parent only,
+GA 062711,,,0,1,yes,,named as a parent only,
+GA 072515,,,0,1,yes,,named as a parent only,
+GA 082524,,,0,1,yes,,named as a parent only,
+GA 122704,,,0,1,yes,,named as a parent only,
+GA 942010,,,0,1,yes,,named as a parent only,
+GAUG 10,,,0,1,yes,,named as a parent only,
+GA‐C330A,,,0,1,yes,,named as a parent only,
+GA‐T2636M,,,0,2,yes,,named as a parent only,
+Georganic,,,0,1,yes,,named as a parent only,
+Georgia 119–20,Southeastern Runner,"Dixie Giant, 210–4/Virginia Runner",1,0,,,open-access literature (PMC12807293),"Southeastern Runner 0.50; Dixie Giant, 210–4/Virginia Runner 0.50"
+Georgia Bold,Southern Runner/Sunbelt Runner,Sunbelt Runner,1,0,,,open-access literature (PMC12807293),Sunbelt Runner 0.50; Southern Runner/Sunbelt Runner 0.50
+Georgia Browne,Southern Runner,Sunbelt Runner,1,3,,,open-access literature (PMC12807293),Southern Runner 0.50; Sunbelt Runner 0.50
+Georgia Browne/UF 435‐OL‐2,,,0,1,yes,,named as a parent only,
+Georgia Green,Southern Runner,Sunbelt Runner,1,6,,,open-access literature (PMC12807293),Southern Runner 0.50; Sunbelt Runner 0.50
+Georgia Green/GA 942004,,,0,1,yes,,named as a parent only,
+Georgia Greener,Georgia Green,C‐99R,2,0,,,open-access literature (PMC12807293),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia Hi-O/L,GA‐C330A,GA‐T2636M,1,1,,,open-access literature (PMC12807293),GA‐T2636M 0.50; GA‐C330A 0.50
+Georgia Red,Florunner (comp. line),New Mexico Valencia A,1,1,,,open-access literature (PMC12807293),New Mexico Valencia A 0.50; Florunner (comp. line) 0.50
+Georgia Runner,Krinkle‐leaf,PI 331334,1,0,,,open-access literature (PMC12807293),PI 331334 0.50; Krinkle‐leaf 0.50
+Georgia Valencia,Georgia Red,UF85I79,2,0,,,open-access literature (PMC12807293),UF85I79 0.50; New Mexico Valencia A 0.25; Florunner (comp. line) 0.25
+Georgia-01R,PI 203395,Georgia Browne,2,2,,,open-access literature (PMC12807293),PI 203395 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-02C,Southern Runner,GA‐T2636M,1,4,,,open-access literature (PMC12807293),Southern Runner 0.50; GA‐T2636M 0.50
+Georgia-03L,Georgia Browne,VA‐C 92R,2,1,,,open-access literature (PMC12807293),VA‐C 92R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-05E,Georgia‐01R,GA 942010,3,1,,,open-access literature (PMC12807293),GA 942010 0.50; PI 203395 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
+Georgia-06G,Georgia Green,C‐99R,2,1,,,open-access literature (PMC12807293),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-07W,C-99R,Georgia Green,2,1,,,Cultivar and germplasm registration abstracts (Crossref),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-08V,C-99R,Georgia Hi-O/L,2,0,,,Cultivar and germplasm registration abstracts (Crossref),C-99R 0.50; GA‐T2636M 0.25; GA‐C330A 0.25
+Georgia-09B,Georgia Green,Georgia Green/GA 942004,2,3,,,open-access literature (PMC12807293),Georgia Green/GA 942004 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-10T,Georgia-02C,Georgia-01R,3,2,,,Cultivar and germplasm registration abstracts (Crossref),Southern Runner 0.38; GA‐T2636M 0.25; PI 203395 0.25; Sunbelt Runner 0.12
+Georgia-11J,Georgia-05E,Georgia-03L,4,0,,,Cultivar and germplasm registration abstracts (Crossref),VA‐C 92R 0.25; GA 942010 0.25; Southern Runner 0.19; Sunbelt Runner 0.19
+Georgia-12Y,Georgia-09B,Georganic,3,0,,,Cultivar and germplasm registration abstracts (Crossref),Georganic 0.50; Georgia Green/GA 942004 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
+Georgia-16HO,Georgia-07W,Florida-07,3,0,,,Cultivar and germplasm registration abstracts (Crossref),Florida-07 0.50; C-99R 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
+Georgia-17SP,Georgia-02C,,2,0,,,Cultivar and germplasm registration abstracts (Crossref),Southern Runner 0.50; GA‐T2636M 0.50
+GEORGIA-19HP,GA 072515,Tifguard,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; GA 072515 0.50
+Georgia-21GR,Georgia-10T,GA 062711,4,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 062711 0.50; Southern Runner 0.19; GA‐T2636M 0.12; PI 203395 0.12
+Georgia-23RKN,Tifguard,Georgia Green,2,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia-24NHO,Georgia-06G,GA 122704,3,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 122704 0.50; C-99R 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
+GEORGIA-25NV,GA 082524,GA 032517,1,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 082524 0.50; GA 032517 0.50
+Georgia‐01R/COAN,,,0,1,yes,,named as a parent only,
+Georgia‐04S,Georgia Browne/UF 435‐OL‐2,Georgia Browne,2,0,,,open-access literature (PMC12807293),Georgia Browne/UF 435‐OL‐2 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Georgia‐13M,Georgia‐02C,Georgia‐09B,3,0,,,open-access literature (PMC12807293),Southern Runner 0.38; Georgia Green/GA 942004 0.25; GA‐T2636M 0.25; Sunbelt Runner 0.12
+Georgia‐14N,Georgia‐02C,Georgia‐01R/COAN,2,0,,,open-access literature (PMC12807293),Georgia‐01R/COAN 0.50; Southern Runner 0.25; GA‐T2636M 0.25
+Georgia‐18RU,Georgia‐10T,Georgia‐09B,4,0,,,open-access literature (PMC12807293),Southern Runner 0.31; Georgia Green/GA 942004 0.25; Sunbelt Runner 0.19; GA‐T2636M 0.12
+GFA Spanish,Small Spanish,,1,0,,,open-access literature (PMC12807293),Small Spanish 1.00
+GG20,GAUG 10,Robut 33–1,1,0,,,open-access literature (PMC4457858),GAUG 10 0.50; Robut 33–1 0.50
+GPBD4,KRG1,CS16,1,0,,,open-access literature (PMC4457858),KRG1 0.50; CS16 0.50
+GT-C20,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Huayu28,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICG311,,,0,1,yes,,named as a parent only,
+ICG4728,,,0,1,yes,,named as a parent only,
+ICGM 522,,,0,1,yes,,named as a parent only,
+ICGV 93437,,,0,1,yes,,named as a parent only,
+ICGV-SM 86715,,,0,1,yes,,named as a parent only,
+ICGV-SM 90704,,,0,1,yes,,named as a parent only,
+ICGV-SM 93561,,,0,1,yes,,named as a parent only,
+ICGV86011,,,0,1,yes,,named as a parent only,
+ICGV86590,X 14-4-B-19-B,PI 259747,1,0,,,open-access literature (PMC4457858),X 14-4-B-19-B 0.50; PI 259747 0.50
+J11,,,0,1,yes,,named as a parent only,
+Jinonghei3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+JL24,EC 95953,,1,0,,,open-access literature (PMC4457858),EC 95953 1.00
+JSP14,,,0,1,yes,,named as a parent only,
+JSP39 (GG16),JSP14,JSSP4,1,0,,,open-access literature (PMC4457858),JSSP4 0.50; JSP14 0.50
+JSSP4,,,0,1,yes,,named as a parent only,
+KRG1,,,0,1,yes,,named as a parent only,
+Krinkle‐leaf,,,0,1,yes,,named as a parent only,
+Lariat,Red River Runner,PI 274193,1,0,,,Cultivar and germplasm registration abstracts (Crossref),PI 274193 0.50; Red River Runner 0.50
+Line-8,C76-16,Georgia Green,2,0,,,open-access literature (PMC13119915),C76-16 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
+Luhua11,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Naronut 2T,ICGV-SM 86715,ICGV-SM 90704,1,0,,,Cultivar and germplasm registration abstracts (Crossref),ICGV-SM 86715 0.50; ICGV-SM 90704 0.50
+NC3033,,,0,1,yes,,named as a parent only,
+NC94022,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+New Mexico Valencia A,,,0,1,yes,,named as a parent only,
+NRCGCS319,J11,A. duranensis,1,0,,,open-access literature (PMC4457858),J11 0.50; A. duranensis 0.50
+NRCGCS85,(CT 7–1 × SB11),A. kretschmeri,1,0,,,open-access literature (PMC4457858),(CT 7–1 × SB11) 0.50; A. kretschmeri 0.50
+OKFH15,,,0,1,yes,,named as a parent only,
+P76,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+PI 203395,,,0,1,yes,,named as a parent only,
+PI 259747,,,0,1,yes,,named as a parent only,
+PI 274193,,,0,1,yes,,named as a parent only,
+PI 331334,,,0,1,yes,,named as a parent only,
+R2001-3,ICG311,ICG4728,1,0,,,open-access literature (PMC4457858),ICG4728 0.50; ICG311 0.50
+Red River Runner,,,0,2,yes,,named as a parent only,
+RG 1,,,0,1,yes,,named as a parent only,
+Robut 33–1,,,0,1,yes,,named as a parent only,
+SE Runner 56‐15,Southeastern Runner,,1,0,,,open-access literature (PMC12807293),Southeastern Runner 1.00
+Serenut 5R,ICGM 522,RG 1,1,0,,,Cultivar and germplasm registration abstracts (Crossref),RG 1 0.50; ICGM 522 0.50
+Serenut 6T,ICGV 93437,ICGV-SM 93561,1,0,,,Cultivar and germplasm registration abstracts (Crossref),ICGV-SM 93561 0.50; ICGV 93437 0.50
+Silihong,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Small Spanish,,,0,1,yes,,named as a parent only,
+Southeastern Runner,,,0,2,yes,,named as a parent only,
+Southern Runner,,,0,3,yes,,named as a parent only,
+Southern Runner/Sunbelt Runner,,,0,1,yes,,named as a parent only,
+Sunbelt Runner,,,0,3,yes,,named as a parent only,
+SunOleic97R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+TAG24,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+TG25,,,0,1,yes,,named as a parent only,
+TG26,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+TG37A,TG25,TG26,1,0,,,open-access literature (PMC4457858),TG25 0.50; TG26 0.50
+Tifguard,,,0,5,yes,,named as a parent only,
+TifJumbo,Tifguard,Florida-07,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Florida-07 0.50
+TifNV-HG,Tifguard,Florida-07,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Florida-07 0.50
+Tifrunner,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+TifTB,Florida-07,,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Florida-07 1.00
+UF85I79,,,0,1,yes,,named as a parent only,
+VA Bunch 67,Virginia Bunch,,1,0,,,open-access literature (PMC12807293),Virginia Bunch 1.00
+VA Bunch G2,Virginia Bunch,,1,0,,,open-access literature (PMC12807293),Virginia Bunch 1.00
+VA Runner G26,Virginia Runner G,,1,0,,,open-access literature (PMC12807293),Virginia Runner G 1.00
+Valencia-C,Colorado Manfredi,,1,0,,,open-access literature (PMC13119915),Colorado Manfredi 1.00
+VA‐C 92R,,,0,1,yes,,named as a parent only,
+VG09405,CO3,A. kempffmercadoii,1,0,,,open-access literature (PMC4457858),A. kempffmercadoii 0.50; CO3 0.50
+VG9514,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Virginia Bunch,,,0,2,yes,,named as a parent only,
+Virginia Runner G,,,0,1,yes,,named as a parent only,
+X 14-4-B-19-B,,,0,1,yes,,named as a parent only,
+Xuzhou68-4,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+York,,,0,1,yes,,named as a parent only,
+Yuanza9102,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,

@@ -1,0 +1,112 @@
+{
+ "files": [
+  {
+   "group": "QTL and GWAS",
+   "title": "QTL and GWAS associations",
+   "path": "qtl.csv",
+   "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Tifrunner gnm2 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
+   "rows": 2858,
+   "columns": 34,
+   "bytes": 1322030
+  },
+  {
+   "group": "QTL and GWAS",
+   "title": "Meta-QTL",
+   "path": "metaqtl.csv",
+   "description": "Published meta-QTL (Sahu et al. 2025; Lu et al. 2018), placed on Tifrunner gnm2 where their flanking markers allow.",
+   "rows": 119,
+   "columns": 17,
+   "bytes": 56552
+  },
+  {
+   "group": "QTL and GWAS",
+   "title": "Multi-trait loci within studies",
+   "path": "multitrait_within_study.csv",
+   "description": "Loci one study reported for two or more traits at the same markers or position.",
+   "rows": 124,
+   "columns": 15,
+   "bytes": 47087
+  },
+  {
+   "group": "Analyses",
+   "title": "Putative candidate genes by position",
+   "path": "putative_candidates.csv.gz",
+   "description": "Top-ranked genes (score >= 2 of 4: expression in trait tissues, tissue preference, annotation, reported candidate) inside every QTL and meta-QTL interval. Computed, not reported by the studies.",
+   "rows": 3377,
+   "columns": 11,
+   "bytes": 66763
+  },
+  {
+   "group": "Analyses",
+   "title": "QTL hotspots",
+   "path": "hotspots.csv",
+   "description": "Regions where more independent studies map QTL than chance (1-Mb windows, permutation test, q < 0.01), with traits and genes.",
+   "rows": 1,
+   "columns": 21,
+   "bytes": 745
+  },
+  {
+   "group": "Analyses",
+   "title": "Study support per 1-Mb window",
+   "path": "hotspot_windows.csv",
+   "description": "Independent studies, records and traits in every 1-Mb window of Tifrunner gnm2, with the permutation q-value.",
+   "rows": 2551,
+   "columns": 8,
+   "bytes": 96119
+  },
+  {
+   "group": "Analyses",
+   "title": "WGD paralogous blocks",
+   "path": "homoeolog_blocks.json",
+   "description": "Peanut self-synteny blocks from PGDD 2.0 (JSON rows: chr1, start1, end1, chr2, start2, end2, anchor pairs, orientation, median Ks, WGD event 1 = Glycine, 2 = early legume, 0 = older).",
+   "rows": 581,
+   "columns": 10,
+   "bytes": 36459
+  },
+  {
+   "group": "Analyses",
+   "title": "Genes inside QTL (PGDD index)",
+   "path": "pgdd_qtl_index.tsv.gz",
+   "description": "One row per Tifrunner gnm2 gene x overlapping record (intervals up to 5 Mb), keyed by PGDD 2.0 gene id; the table PGDD locus pages use.",
+   "rows": 60853,
+   "columns": 11,
+   "bytes": 422264
+  },
+  {
+   "group": "Genes and markers",
+   "title": "Reported candidate genes",
+   "path": "candidate_genes.csv",
+   "description": "Tifrunner gnm2 genes named as candidates by the studies, with trait and record.",
+   "rows": 0,
+   "columns": 11,
+   "bytes": 89
+  },
+  {
+   "group": "Genes and markers",
+   "title": "Genetic maps",
+   "path": "maps.csv",
+   "description": "PeanutBase and PeanutGR genetic maps used to place QTL by cM interpolation.",
+   "rows": 14,
+   "columns": 13,
+   "bytes": 3503
+  },
+  {
+   "group": "Gene expression",
+   "title": "Gene expression atlas",
+   "path": "gene_expression_atlas.csv.gz",
+   "description": "Mean TPM of Tifrunner gnm2 genes in 22 tissues (Clevenger et al. 2016, Frontiers in Plant Science), with position, tau, peak tissue group and seed-preferential call. Gzip-compressed CSV.",
+   "rows": 68207,
+   "columns": 30,
+   "bytes": 2241396
+  },
+  {
+   "group": "Sources",
+   "title": "Source publications",
+   "path": "publications.csv",
+   "description": "Every study behind the records, plus the screened catalogue of peanut mapping papers.",
+   "rows": 339,
+   "columns": 14,
+   "bytes": 118374
+  }
+ ]
+}

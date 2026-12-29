@@ -1,0 +1,165 @@
+{
+ "crosses": {
+  "Huayu28 x P76": {
+   "parents": [
+    {
+     "name": "Huayu28",
+     "node": "Huayu28",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "P76",
+     "node": "P76",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 104
+  },
+  "SunOleic97R x NC94022": {
+   "parents": [
+    {
+     "name": "SunOleic97R",
+     "node": "SunOleic97R",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "NC94022",
+     "node": "NC94022",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "TAG24 x GPBD4": {
+   "parents": [
+    {
+     "name": "TAG24",
+     "node": "TAG24",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GPBD4",
+     "node": "GPBD4",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 20
+  },
+  "TG26 x GPBD4": {
+   "parents": [
+    {
+     "name": "TG26",
+     "node": "TG26",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GPBD4",
+     "node": "GPBD4",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 44
+  },
+  "Tifrunner x GT-C20": {
+   "parents": [
+    {
+     "name": "Tifrunner",
+     "node": "Tifrunner",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GT-C20",
+     "node": "GT-C20",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 154
+  },
+  "VG9514 x TAG24": {
+   "parents": [
+    {
+     "name": "VG9514",
+     "node": "VG9514",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "TAG24",
+     "node": "TAG24",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 24
+  },
+  "Yuanza9102 \u00d7 Xuzhou68-4; RIL": {
+   "parents": [
+    {
+     "name": "Yuanza9102",
+     "node": "Yuanza9102",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Xuzhou68-4",
+     "node": "Xuzhou68-4",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 12
+  },
+  "Luhua11 \u00d7 06B16; F2:6\u20137 RIL": {
+   "parents": [
+    {
+     "name": "Luhua11",
+     "node": "Luhua11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "06B16",
+     "node": "06B16",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 16
+  },
+  "Silihong \u00d7 Jinonghei3; RIL": {
+   "parents": [
+    {
+     "name": "Silihong",
+     "node": "Silihong",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jinonghei3",
+     "node": "Jinonghei3",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 45
+  }
+ },
+ "n_crosses_seen": 13,
+ "n_crosses_linked": 9,
+ "n_parents": 18,
+ "n_resolved": 18,
+ "coverage_percent": 100.0,
+ "n_parentage_known": 2,
+ "parentage_known_percent": 11.1,
+ "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
+}
