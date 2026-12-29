@@ -78,9 +78,8 @@ export function ensemblPlantsUrl(
 ): string | null {
   if (!chromosome || !Number.isFinite(positionBp)) return null
   if (assembly !== DEFAULT_ASSEMBLY) return null
-  const m = chromosome.match(/(\d{1,2})$/)
-  if (!m || !normChr(m[1])) return null
-  const chr = normChr(m[1])!
+  const chr = normChr(chromosome)
+  if (!chr) return null
   return browserRange(chr, Math.max(1, positionBp - flankBp), positionBp + flankBp)
 }
 
@@ -163,8 +162,7 @@ export function loadIdStudies(): Promise<Set<string>> {
 }
 
 function gmChr(c?: string): string | null {
-  const m = String(c ?? '').match(/(\d{1,2})$/)
-  return m && +m[1] >= 1 && +m[1] <= 20 ? normChr(m[1])! : null
+  return normChr(String(c ?? ''))
 }
 
 export function markerLinks(raw: string | null | undefined, chromosome?: string, ok: Set<string> = verified ?? new Set(), _numbersAreIds = false): MarkerLink[] {

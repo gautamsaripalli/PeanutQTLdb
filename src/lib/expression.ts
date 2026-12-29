@@ -132,9 +132,8 @@ export function parseRegion(text: string): Region | null {
  * (too wide to point to genes). Returns null for cM positions.
  */
 export function recordRegion(chromosome?: string, ...fields: (string | undefined)[]): Region | null {
-  const cm = String(chromosome ?? '').match(/(\d{1,2})\s*$/)
-  if (!cm || +cm[1] < 1 || +cm[1] > 20) return null
-  const chr = normChr(cm[1])!
+  const chr = normChr(String(chromosome ?? ''))   // keeps the A or B of the subgenome
+  if (!chr) return null
   for (const raw of fields) {
     const s = String(raw ?? '').replace(/,/g, '').trim()
     if (!s) continue

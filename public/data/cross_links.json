@@ -1,29 +1,12 @@
 {
  "crosses": {
-  "Huayu28 x P76": {
+  "SunOleic 97R x NC94022": {
    "parents": [
     {
-     "name": "Huayu28",
-     "node": "Huayu28",
+     "name": "SunOleic 97R",
+     "node": "SunOleic 97R",
      "found": true,
-     "parentage_known": false
-    },
-    {
-     "name": "P76",
-     "node": "P76",
-     "found": true,
-     "parentage_known": false
-    }
-   ],
-   "records": 104
-  },
-  "SunOleic97R x NC94022": {
-   "parents": [
-    {
-     "name": "SunOleic97R",
-     "node": "SunOleic97R",
-     "found": true,
-     "parentage_known": false
+     "parentage_known": true
     },
     {
      "name": "NC94022",
@@ -32,41 +15,7 @@
      "parentage_known": false
     }
    ],
-   "records": 2
-  },
-  "TAG24 x GPBD4": {
-   "parents": [
-    {
-     "name": "TAG24",
-     "node": "TAG24",
-     "found": true,
-     "parentage_known": false
-    },
-    {
-     "name": "GPBD4",
-     "node": "GPBD4",
-     "found": true,
-     "parentage_known": true
-    }
-   ],
-   "records": 20
-  },
-  "TG26 x GPBD4": {
-   "parents": [
-    {
-     "name": "TG26",
-     "node": "TG26",
-     "found": true,
-     "parentage_known": false
-    },
-    {
-     "name": "GPBD4",
-     "node": "GPBD4",
-     "found": true,
-     "parentage_known": true
-    }
-   ],
-   "records": 44
+   "records": 91
   },
   "Tifrunner x GT-C20": {
    "parents": [
@@ -83,49 +32,253 @@
      "parentage_known": false
     }
    ],
-   "records": 154
+   "records": 218
   },
-  "VG9514 x TAG24": {
+  "TAG 24 x GPBD 4": {
    "parents": [
     {
-     "name": "VG9514",
-     "node": "VG9514",
+     "name": "TAG 24",
+     "node": "TAG 24",
      "found": true,
-     "parentage_known": false
+     "parentage_known": true
     },
     {
-     "name": "TAG24",
-     "node": "TAG24",
+     "name": "GPBD 4",
+     "node": "GPBD 4",
      "found": true,
-     "parentage_known": false
+     "parentage_known": true
     }
    ],
-   "records": 24
+   "records": 49
   },
-  "Yuanza9102 \u00d7 Xuzhou68-4; RIL": {
+  "TG 26 x GPBD 4": {
    "parents": [
     {
-     "name": "Yuanza9102",
-     "node": "Yuanza9102",
+     "name": "TG 26",
+     "node": "TG 26",
      "found": true,
      "parentage_known": false
     },
     {
-     "name": "Xuzhou68-4",
-     "node": "Xuzhou68-4",
+     "name": "GPBD 4",
+     "node": "GPBD 4",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 22
+  },
+  "VG 9514 x TAG 24": {
+   "parents": [
+    {
+     "name": "VG 9514",
+     "node": "VG 9514",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "TAG 24",
+     "node": "TAG 24",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 12
+  },
+  "Chico x ICGV 02251": {
+   "parents": [
+    {
+     "name": "Chico",
+     "node": "Chico",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ICGV 02251",
+     "node": "ICGV 02251",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 59
+  },
+  "Yuanza 9102 x wt09-0023": {
+   "parents": [
+    {
+     "name": "Yuanza 9102",
+     "node": "Yuanza 9102",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "wt09-0023",
+     "node": "wt09-0023",
      "found": true,
      "parentage_known": false
     }
    ],
    "records": 12
   },
-  "Luhua11 \u00d7 06B16; F2:6\u20137 RIL": {
+  "Yueyou 18 x Weihua 8": {
    "parents": [
     {
-     "name": "Luhua11",
-     "node": "Luhua11",
+     "name": "Yueyou 18",
+     "node": "Yueyou 18",
      "found": true,
      "parentage_known": false
+    },
+    {
+     "name": "Weihua 8",
+     "node": "Weihua 8",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
+  },
+  "ZH05 x ICGV 86699": {
+   "parents": [
+    {
+     "name": "ZH05",
+     "node": "ZH05",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ICGV 86699",
+     "node": "ICGV 86699",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 257
+  },
+  "QH243C x NAMA": {
+   "parents": [
+    {
+     "name": "QH243C",
+     "node": "QH243C",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "NAMA",
+     "node": "NAMA",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
+  },
+  "Jihuatian 1 x PI 478819": {
+   "parents": [
+    {
+     "name": "Jihuatian 1",
+     "node": "Jihuatian 1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "PI 478819",
+     "node": "PI 478819",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "Zhonghua 16 x J 11": {
+   "parents": [
+    {
+     "name": "Zhonghua 16",
+     "node": "Zhonghua 16",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "J 11",
+     "node": "J 11",
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 34
+  },
+  "Huayu 44 x DF12": {
+   "parents": [
+    {
+     "name": "Huayu 44",
+     "node": "Huayu 44",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "DF12",
+     "node": "DF12",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
+  },
+  "JL 24 x 55-437": {
+   "parents": [
+    {
+     "name": "JL 24",
+     "node": "JL 24",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "55-437",
+     "node": "55-437",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 167
+  },
+  "JH5 x M130": {
+   "parents": [
+    {
+     "name": "JH5",
+     "node": "JH5",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "M130",
+     "node": "M130",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 43
+  },
+  "Valencia-C x JUG-03": {
+   "parents": [
+    {
+     "name": "Valencia-C",
+     "node": "Valencia-C",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "JUG-03",
+     "node": "JUG-03",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 17
+  },
+  "Luhua 11 x 06B16": {
+   "parents": [
+    {
+     "name": "Luhua 11",
+     "node": "Luhua 11",
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "06B16",
@@ -134,9 +287,77 @@
      "parentage_known": false
     }
    ],
-   "records": 16
+   "records": 42
   },
-  "Silihong \u00d7 Jinonghei3; RIL": {
+  "Xuhua 13 x Zhonghua 6": {
+   "parents": [
+    {
+     "name": "Xuhua 13",
+     "node": "Xuhua 13",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Zhonghua 6",
+     "node": "Zhonghua 6",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 39
+  },
+  "Hanoch x Harari": {
+   "parents": [
+    {
+     "name": "Hanoch",
+     "node": "Hanoch",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Harari",
+     "node": "Harari",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 33
+  },
+  "Fleur 11 x IpaCor1": {
+   "parents": [
+    {
+     "name": "Fleur 11",
+     "node": "Fleur 11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IpaCor1",
+     "node": "IpaCor1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 43
+  },
+  "Hanoch x IGC99": {
+   "parents": [
+    {
+     "name": "Hanoch",
+     "node": "Hanoch",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IGC99",
+     "node": "IGC99",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 75
+  },
+  "Silihong x Jinonghei 3": {
    "parents": [
     {
      "name": "Silihong",
@@ -145,21 +366,208 @@
      "parentage_known": false
     },
     {
-     "name": "Jinonghei3",
-     "node": "Jinonghei3",
+     "name": "Jinonghei 3",
+     "node": "Jinonghei 3",
      "found": true,
      "parentage_known": false
     }
    ],
-   "records": 45
+   "records": 50
+  },
+  "Jihua 7 x Kainong 1715": {
+   "parents": [
+    {
+     "name": "Jihua 7",
+     "node": "Jihua 7",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kainong 1715",
+     "node": "Kainong 1715",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 129
+  },
+  "Zhonghua 5 x ICGV 86699": {
+   "parents": [
+    {
+     "name": "Zhonghua 5",
+     "node": "Zhonghua 5",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ICGV 86699",
+     "node": "ICGV 86699",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 72
+  },
+  "Satonoka x Kintoki": {
+   "parents": [
+    {
+     "name": "Satonoka",
+     "node": "Satonoka",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kintoki",
+     "node": "Kintoki",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 23
+  },
+  "Zhonghua 10 x ICG 12625": {
+   "parents": [
+    {
+     "name": "Zhonghua 10",
+     "node": "Zhonghua 10",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ICG 12625",
+     "node": "ICG 12625",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 79
+  },
+  "Yuanza 9102 x Xuzhou 68-4": {
+   "parents": [
+    {
+     "name": "Yuanza 9102",
+     "node": "Yuanza 9102",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "Xuzhou 68-4",
+     "node": "Xuzhou 68-4",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 136
+  },
+  "Fuchuan Dahuasheng x ICG 6375": {
+   "parents": [
+    {
+     "name": "Fuchuan Dahuasheng",
+     "node": "Fuchuan Dahuasheng",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ICG 6375",
+     "node": "ICG 6375",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 345
+  },
+  "Huayu 28 x P76": {
+   "parents": [
+    {
+     "name": "Huayu 28",
+     "node": "Huayu 28",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "P76",
+     "node": "P76",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 52
+  },
+  "Florida-07 x GP-NC WS 16": {
+   "parents": [
+    {
+     "name": "Florida-07",
+     "node": "Florida-07",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GP-NC WS 16",
+     "node": "GP-NC WS 16",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 15
+  },
+  "Tifrunner x NC 3033": {
+   "parents": [
+    {
+     "name": "Tifrunner",
+     "node": "Tifrunner",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "NC 3033",
+     "node": "NC 3033",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 25
+  },
+  "TAG 24 x ICGV 86031": {
+   "parents": [
+    {
+     "name": "TAG 24",
+     "node": "TAG 24",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "ICGV 86031",
+     "node": "ICGV 86031",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 18
+  },
+  "Zhonghua 6 x Xuhua 13": {
+   "parents": [
+    {
+     "name": "Zhonghua 6",
+     "node": "Zhonghua 6",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Xuhua 13",
+     "node": "Xuhua 13",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 20
   }
  },
- "n_crosses_seen": 13,
- "n_crosses_linked": 9,
- "n_parents": 18,
- "n_resolved": 18,
+ "n_crosses_seen": 35,
+ "n_crosses_linked": 33,
+ "n_parents": 66,
+ "n_resolved": 66,
  "coverage_percent": 100.0,
- "n_parentage_known": 2,
- "parentage_known_percent": 11.1,
+ "n_parentage_known": 14,
+ "parentage_known_percent": 21.2,
  "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
 }

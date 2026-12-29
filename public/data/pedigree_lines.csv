@@ -1,142 +1,765 @@
 line,parent1,parent2,generation,n_children,is_founder,pedigree_string,source,top_founders
-(CT 7–1 × SB11),,,0,1,yes,,named as a parent only,
+((72-R × Chico) × Chico) × (72-R × Chico),(72-R × Chico) × Chico,72-R × Chico,3,1,,,open-access literature (PMC6904303),Chico 0.62; 72-R 0.38
+((Ah 2105 × Chico) × (TMV 10 × Chico)) × ((Shulamit × Chico) × PI 337409),(Ah 2105 × Chico) × (TMV 10 × Chico),(Shulamit × Chico) × PI 337409,3,1,,,open-access literature (PMC6904303),Chico 0.38; PI 337409 0.25; Shulamit 0.12; Ah 2105 0.12
+((Comet × NC Ac 17090) × (ICGS 17 × (TMV 10 × Chico))) × 92 R/75,(Comet × NC Ac 17090) × (ICGS 17 × (TMV 10 × Chico)),92 R/75,4,1,,,open-access literature (PMC6904303),92 R/75 0.50; NC Ac 17090 0.12; Comet 0.12; ICGS 17 0.12
+((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24,(F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343),JL 24,3,1,,,open-access literature (PMC6904303),EC 94943 0.50; NC Ac 343 0.12; NC 17 0.12; NC Ac 2214 0.12
+((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(F 334 A-B-14 × NC Ac 2214) × ICG 2241,ICGMS 42 × Kadiri 3,3,11,,,open-access literature (PMC6904303),ICGMS 42 0.25; Kadiri 3 0.25; ICG 2241 0.25; NC Ac 2214 0.12
+((ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63) × (Chalimbana × (ICG 5996 × ICGS 21)),(ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63,Chalimbana × (ICG 5996 × ICGS 21),4,2,,,open-access literature (PMC6904303),Chalimbana 0.25; USA 63 0.25; ICG 5996 0.12; ICGS 21 0.12
+((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,15,,,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+((MH 2 × NC Ac 2731) × Chico) × ((72-R × Chico) × CS 29),(MH 2 × NC Ac 2731) × Chico,(72-R × Chico) × CS 29,3,1,,,open-access literature (PMC6904303),Chico 0.38; CS 29 0.25; MH 2 0.12; NC Ac 2731 0.12
+((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,(Robut 33-1 × L.No. 95-A) × (Manfredi × M 13),Kadiri 134,3,5,,,open-access literature (PMC6904303),Kadiri 134 0.50; L.No. 95-A 0.12; Robut 33-1 0.12; M 13 0.12
+((Robut 33-1 × NC Ac 2698) × CS 30-1) × ICG 8666,(Robut 33-1 × NC Ac 2698) × CS 30-1,ICG 8666,3,1,,,open-access literature (PMC6904303),ICG 8666 0.50; CS 30-1 0.25; NC Ac 2698 0.12; Robut 33-1 0.12
+((Robut 33-1 × NC Ac 316) × (Robut 33-1 × CS 9)) × ((Robut 33-1 × NC Ac 2214) × Cyto 213-2),(Robut 33-1 × NC Ac 316) × (Robut 33-1 × CS 9),(Robut 33-1 × NC Ac 2214) × Cyto 213-2,3,1,,,open-access literature (PMC6904303),Robut 33-1 0.38; Cyto 213-2 0.25; NC Ac 2214 0.12; CS 9 0.12
+((Shulamit × Chico) × (NC Ac 1107 × Robut 33-1)) × (TMV 10 × Chico),(Shulamit × Chico) × (NC Ac 1107 × Robut 33-1),TMV 10 × Chico,3,1,,,open-access literature (PMC6904303),Chico 0.38; TMV 10 0.25; NC Ac 1107 0.12; Robut 33-1 0.12
+((Shulamit × Chico) × PI 337409) × Simputangkong,(Shulamit × Chico) × PI 337409,Simputangkong,3,1,,,open-access literature (PMC6904303),Simputangkong 0.50; PI 337409 0.25; Shulamit 0.12; Chico 0.12
+((T 64 × NC Ac 1107) × ICG 6440) × JL 24,(T 64 × NC Ac 1107) × ICG 6440,JL 24,3,1,,,open-access literature (PMC6904303),EC 94943 0.50; ICG 6440 0.25; NC Ac 1107 0.12; T 64 0.12
+(72-R × Chico) × (Ah 65 × NC Ac 17090),72-R × Chico,Ah 65 × NC Ac 17090,2,2,,,open-access literature (PMC6904303),Chico 0.25; 72-R 0.25; NC Ac 17090 0.25; Ah 65 0.25
+(72-R × Chico) × (ICGS 36 × NC Ac 1705),72-R × Chico,ICGS 36 × NC Ac 1705,2,3,,,open-access literature (PMC6904303),Chico 0.25; 72-R 0.25; NC Ac 1705 0.25; ICGS 36 0.25
+(72-R × Chico) × Chico,72-R × Chico,Chico,2,1,,,open-access literature (PMC6904303),Chico 0.75; 72-R 0.25
+(72-R × Chico) × CS 29,72-R × Chico,CS 29,2,1,,,open-access literature (PMC6904303),CS 29 0.50; Chico 0.25; 72-R 0.25
+(Ah 114 × NC Ac 1107) × ICG 5998,Ah 114 × NC Ac 1107,ICG 5998,2,1,,,open-access literature (PMC6904303),ICG 5998 0.50; Ah 114 0.25; NC Ac 1107 0.25
+(Ah 2105 × Chico) × (JL 24 × (Dh. 3-20 × Robut 33-1)),Ah 2105 × Chico,JL 24 × (Dh. 3-20 × Robut 33-1),3,1,,,open-access literature (PMC6904303),Ah 2105 0.25; Chico 0.25; EC 94943 0.25; Dh. 3-20 0.12
+(Ah 2105 × Chico) × (TMV 10 × Chico),Ah 2105 × Chico,TMV 10 × Chico,2,3,,,open-access literature (PMC6904303),Chico 0.50; Ah 2105 0.25; TMV 10 0.25
+(Ah 65 × Robut 33-1) × (ICGS 21 × NC Ac 1113),Ah 65 × Robut 33-1,ICGS 21 × NC Ac 1113,2,1,,,open-access literature (PMC6904303),ICGS 21 0.25; NC Ac 1113 0.25; Robut 33-1 0.25; Ah 65 0.25
+(Chico × JL 24) × Sedulotankong,Chico × JL 24,Sedulotankong,3,1,,,open-access literature (PMC6904303),Sedulotankong 0.50; Chico 0.25; EC 94943 0.25
+(Chico × JL 24) × Sinpulangkong,Chico × JL 24,Sinpulangkong,3,1,,,open-access literature (PMC6904303),Sinpulangkong 0.50; Chico 0.25; EC 94943 0.25
+(Comet × NC Ac 17090) × (ICGS 17 × (TMV 10 × Chico)),Comet × NC Ac 17090,ICGS 17 × (TMV 10 × Chico),3,1,,,open-access literature (PMC6904303),NC Ac 17090 0.25; Comet 0.25; ICGS 17 0.25; Chico 0.12
+(CS 39 × (Dh. 3-20 × Robut 33-1)) × ((FSB 7-2 × G 201) × (Ah 65 × Robut 33-1)),CS 39 × (Dh. 3-20 × Robut 33-1),(FSB 7-2 × G 201) × (Ah 65 × Robut 33-1),3,1,,,open-access literature (PMC6904303),CS 39 0.25; Robut 33-1 0.25; Dh. 3-20 0.12; Ah 65 0.12
+(Dh. 3-20 × Robut 33-1) × (Robut 33-1 × CS 9),Dh. 3-20 × Robut 33-1,Robut 33-1 × CS 9,2,3,,,open-access literature (PMC6904303),Robut 33-1 0.50; CS 9 0.25; Dh. 3-20 0.25
+(F 334 A-B-14 × NC Ac 2214) × (Ah 65 × NC Ac 17090),F 334 A-B-14 × NC Ac 2214,Ah 65 × NC Ac 17090,2,1,,,open-access literature (PMC6904303),NC Ac 17090 0.25; Ah 65 0.25; NC Ac 2214 0.25; F 334 A-B-14 0.25
+(F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343),F 334 A-B-14 × NC Ac 2214,NC 17 × NC Ac 343,2,1,,,open-access literature (PMC6904303),NC Ac 343 0.25; NC 17 0.25; NC Ac 2214 0.25; F 334 A-B-14 0.25
+(F 334 A-B-14 × NC Ac 2214) × ICG 2241,F 334 A-B-14 × NC Ac 2214,ICG 2241,2,2,,,open-access literature (PMC6904303),ICG 2241 0.50; NC Ac 2214 0.25; F 334 A-B-14 0.25
+(Faizpur 1-5 × JL 24) × J 11,Faizpur 1-5 × JL 24,J 11,3,1,,,open-access literature (PMC6904303),Faizpur 1-5 0.25; EC 94943 0.25; Ah 4354 0.25; Ah 4213 0.25
+(FESR 13 × Chico) × (CS 9 × ICGS 5),FESR 13 × Chico,CS 9 × ICGS 5,2,9,,,open-access literature (PMC6904303),Chico 0.25; FESR 13 0.25; ICGS 5 0.25; CS 9 0.25
+(FSB 7-2 × G 201) × (Ah 65 × Robut 33-1),FSB 7-2 × G 201,Ah 65 × Robut 33-1,2,1,,,open-access literature (PMC6904303),Robut 33-1 0.25; Ah 65 0.25; G 201 0.25; FSB-7-2 0.25
+(ICGS 103 × (TMV 10 × Robut 33-1)) × ((ICGS 6 × NC Ac 2214) × (Dh. 3-20 × Robut 33-1)),ICGS 103 × (TMV 10 × Robut 33-1),(ICGS 6 × NC Ac 2214) × (Dh. 3-20 × Robut 33-1),3,1,,,open-access literature (PMC6904303),ICGS 103 0.25; Robut 33-1 0.25; TMV 10 0.12; NC Ac 2214 0.12
+(ICGS 11 × ICG 4790) × (JL 24 × ICG 5728),ICGS 11 × ICG 4790,JL 24 × ICG 5728,3,1,,,open-access literature (PMC6904303),ICG 5728 0.25; EC 94943 0.25; ICG 4790 0.25; Robut 33-1 0.25
+(ICGS 11 × ICG 4790) × JL 24,ICGS 11 × ICG 4790,JL 24,3,1,,,open-access literature (PMC6904303),EC 94943 0.50; ICG 4790 0.25; Robut 33-1 0.25
+(ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63,ICGS 30 × (Ah 65 × NC Ac 17090),USA 63,3,2,,,open-access literature (PMC6904303),USA 63 0.50; ICGS 30 0.25; NC Ac 17090 0.12; Ah 65 0.12
+(ICGS 30 × (TMV 10 × Chico)) × ((Shulamit × Chico) × PI 337409),ICGS 30 × (TMV 10 × Chico),(Shulamit × Chico) × PI 337409,3,2,,,open-access literature (PMC6904303),PI 337409 0.25; Chico 0.25; ICGS 30 0.25; Shulamit 0.12
+(ICGS 30 × (TMV 10 × Chico)) × CS 29,ICGS 30 × (TMV 10 × Chico),CS 29,3,2,,,open-access literature (PMC6904303),CS 29 0.50; ICGS 30 0.25; Chico 0.12; TMV 10 0.12
+(ICGS 35 × NC Ac 1705) × CS 16,ICGS 35 × NC Ac 1705,CS 16,2,6,,,open-access literature (PMC6904303),CS 16 0.50; NC Ac 1705 0.25; ICGS 35 0.25
+(ICGS 44 × TG 2E) × (B4 × ICGMS 2),ICGS 44 × TG 2E,B4 × ICGMS 2,3,1,,,open-access literature (PMC6904303),Robut 33-1 0.25; TG 2E 0.25; ICGMS 2 0.25; B4 0.25
+(ICGS 6 × NC Ac 2214) × (Dh. 3-20 × Robut 33-1),ICGS 6 × NC Ac 2214,Dh. 3-20 × Robut 33-1,2,1,,,open-access literature (PMC6904303),NC Ac 2214 0.25; ICGS 6 0.25; Dh. 3-20 0.25; Robut 33-1 0.25
+(J 11 × CS 52) × (Robut 33-1-1-5 × TG 2E),J 11 × CS 52,Robut 33-1-1-5 × TG 2E,3,1,,,open-access literature (PMC6904303),CS 52 0.25; Robut 33-1-1-5 0.25; TG 2E 0.25; Ah 4354 0.12
+(JL 24 × (GP NC 343 × NC 17367)) × JL 24,JL 24 × (GP NC 343 × NC 17367),JL 24,3,1,,,open-access literature (PMC6904303),EC 94943 0.75; GP NC 343 0.12; NC 17367 0.12
+(JL 24 × (Robut 33-1 × NC Ac 2821)) × Chico,JL 24 × (Robut 33-1 × NC Ac 2821),Chico,3,2,,,open-access literature (PMC6904303),Chico 0.50; EC 94943 0.25; NC Ac 2821 0.12; Robut 33-1 0.12
+(JL 24 × (TMV 10 × Chico)) × Chico,JL 24 × (TMV 10 × Chico),Chico,3,1,,,open-access literature (PMC6904303),Chico 0.62; EC 94943 0.25; TMV 10 0.12
+(JL 24 × ICGS 76) × JL 24,JL 24 × ICGS 76,JL 24,3,1,,,open-access literature (PMC6904303),EC 94943 0.75; Chico 0.12; TMV 10 0.12
+(MH 2 × NC Ac 2731) × Chico,MH 2 × NC Ac 2731,Chico,2,3,,,open-access literature (PMC6904303),Chico 0.50; MH 2 0.25; NC Ac 2731 0.25
+(Robut 33-1 × L.No. 95-A) × (Manfredi × M 13),Robut 33-1 × L.No. 95-A,Manfredi × M 13,2,1,,,open-access literature (PMC6904303),L.No. 95-A 0.25; Robut 33-1 0.25; M 13 0.25; Manfredi 0.25
+(Robut 33-1 × NC Ac 2214) × Cyto 213-2,Robut 33-1 × NC Ac 2214,Cyto 213-2,2,2,,,open-access literature (PMC6904303),Cyto 213-2 0.50; NC Ac 2214 0.25; Robut 33-1 0.25
+(Robut 33-1 × NC Ac 2698) × CS 30-1,Robut 33-1 × NC Ac 2698,CS 30-1,2,2,,,open-access literature (PMC6904303),CS 30-1 0.50; NC Ac 2698 0.25; Robut 33-1 0.25
+(Robut 33-1 × NC Ac 316) × (Robut 33-1 × CS 9),Robut 33-1 × NC Ac 316,Robut 33-1 × CS 9,2,2,,,open-access literature (PMC6904303),Robut 33-1 0.50; CS 9 0.25; NC Ac 316 0.25
+(Robut 33-1 × PI 414331) × (Robut 33-1 × CS 9),Robut 33-1 × PI 414331,Robut 33-1 × CS 9,2,1,,,open-access literature (PMC6904303),Robut 33-1 0.50; PI 414331 0.25; CS 9 0.25
+(Shulamit × Chico) × (NC Ac 1107 × Robut 33-1),Shulamit × Chico,NC Ac 1107 × Robut 33-1,2,1,,,open-access literature (PMC6904303),NC Ac 1107 0.25; Robut 33-1 0.25; Shulamit 0.25; Chico 0.25
+(Shulamit × Chico) × PI 337409,Shulamit × Chico,PI 337409,2,4,,,open-access literature (PMC6904303),PI 337409 0.50; Shulamit 0.25; Chico 0.25
+(T 64 × NC Ac 1107) × ICG 6440,T 64 × NC Ac 1107,ICG 6440,2,2,,,open-access literature (PMC6904303),ICG 6440 0.50; NC Ac 1107 0.25; T 64 0.25
+(USA 40 × TMV 10) × Kadiri 3,USA 40 × TMV 10,Kadiri 3,2,1,,,open-access literature (PMC6904303),Kadiri 3 0.50; TMV 10 0.25; USA 40 0.25
+(V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24)) × (ICGS 21 × ICG 8325),V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24),ICGS 21 × ICG 8325,5,3,,,open-access literature (PMC6904303),ICG 8325 0.25; ICGS 21 0.25; V 79 0.25; EC 94943 0.12
 06B16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-A. duranensis,,,0,1,yes,,named as a parent only,
+14-4-13-19-B,,,0,1,yes,,named as a parent only,
+24 M-86,TG 24,M 28-2,1,0,,24 M-86: TG 24 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 24 0.50
+26 M 156-2,TG 26,M 28-2,1,0,,26 M 156-2: TG 26 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 26 0.50
+26 M- 119-1,TG 26,M 28-2,1,0,,26 M- 119-1: TG 26 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 26 0.50
+49 M- 1-1,TG 49,M 28-2,2,0,,49 M- 1-1: TG 49 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 26 0.25; TG 28A 0.25
+49 M-16,TG 49,M 28-2,2,0,,49 M-16: TG 49 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 26 0.25; TG 28A 0.25
+49 M-2-2,TG 49,M 28-2,2,0,,49 M-2-2: TG 49 × M 28-2,open-access literature (PMC6904303),M 28-2 0.50; TG 26 0.25; TG 28A 0.25
+534-211,,,0,1,yes,,named as a parent only,
+55-437,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+72-R,,,0,1,yes,,named as a parent only,
+72-R × Chico,72-R,Chico,1,6,,,open-access literature (PMC6904303),Chico 0.50; 72-R 0.50
+8130,,,0,1,yes,,named as a parent only,
+92 R/75,,,0,1,yes,,named as a parent only,
+A. cardenasii,,,0,1,yes,,named as a parent only,
+A. chacoense,,,0,1,yes,,named as a parent only,
+A. duranensis,,,0,2,yes,,named as a parent only,
 A. kempffmercadoii,,,0,1,yes,,named as a parent only,
 A. kretschmeri,,,0,1,yes,,named as a parent only,
-ALR2,ICGV86011,,1,0,,,open-access literature (PMC4457858),ICGV86011 1.00
-AP-3,OKFH15,NC3033,1,0,,,open-access literature (PMC13119915),OKFH15 0.50; NC3033 0.50
+A. pusilla,,,0,2,yes,,named as a parent only,
+A. stenosperma,,,0,1,yes,,named as a parent only,
+Ah 114,,,0,2,yes,,named as a parent only,
+Ah 114 × NC Ac 1107,Ah 114,NC Ac 1107,1,5,,,open-access literature (PMC6904303),Ah 114 0.50; NC Ac 1107 0.50
+Ah 2105,,,0,1,yes,,named as a parent only,
+Ah 2105 × Chico,Ah 2105,Chico,1,2,,,open-access literature (PMC6904303),Ah 2105 0.50; Chico 0.50
+Ah 4213,,,0,1,yes,,named as a parent only,
+Ah 4354,,,0,1,yes,,named as a parent only,
+Ah 65,,,0,4,yes,,named as a parent only,
+Ah 65 × Chico,Ah 65,Chico,1,1,,,open-access literature (PMC6904303),Chico 0.50; Ah 65 0.50
+Ah 65 × NC Ac 17090,Ah 65,NC Ac 17090,1,4,,,open-access literature (PMC6904303),NC Ac 17090 0.50; Ah 65 0.50
+Ah 65 × Robut 33-1,Ah 65,Robut 33-1,1,2,,,open-access literature (PMC6904303),Robut 33-1 0.50; Ah 65 0.50
+ALR2,ICGV 86011,,3,0,,ALR2: Selection from ICGV86011,open-access literature (PMC4457858),NC Ac 2232 0.50; Dh. 3-20 0.25; USA 20 0.25
+AP-3,OKFH15,NC 3033,1,0,,AP-3: OKFH15 × NC3033,open-access literature (PMC13119915),OKFH15 0.50; NC 3033 0.50
+Argentine,,,0,2,yes,,named as a parent only,
+ASHFORD,,,0,1,yes,,named as a parent only,
 AT-3085-RO,,,0,1,yes,,named as a parent only,
-AU-NPL-17,Tifguard,York,1,0,,,open-access literature (PMC13119915),York 0.50; Tifguard 0.50
-AU16-28,C76-16,AT-3085-RO,1,0,,,open-access literature (PMC13119915),AT-3085-RO 0.50; C76-16 0.50
-Brantley,,,0,1,yes,,named as a parent only,
+AU-NPL-17,Tifguard,York,1,0,,AU-NPL-17: Tifguard × York,open-access literature (PMC13119915),Tifguard 0.50; York 0.50
+AU16-28,C76-16,AT-3085-RO,1,0,,AU16-28: C76-16 × AT-3085-RO,open-access literature (PMC13119915),AT-3085-RO 0.50; C76-16 0.50
+B4,,,0,2,yes,,named as a parent only,
+B4 × (Tifspan × Robut 33-1),B4,Tifspan × Robut 33-1,2,1,,,open-access literature (PMC6904303),B4 0.50; Robut 33-1 0.25; Tifspan 0.25
+B4 × ICGMS 2,B4,ICGMS 2,1,2,,,open-access literature (PMC6904303),ICGMS 2 0.50; B4 0.50
+Baisha 1016,Shitouqi,Fuhuasheng,2,1,,"bred from cross between Shitouqi and Fuhuashen at Baisha farms of Denghai County, Guangdong Province in 1963","Peanut Genome Resource, cultivar pages",Fushan landrace (Liangjiashanzhuang) 0.50; Shitouqi 0.50
+Baisha 171,,,0,1,yes,,named as a parent only,
+BAU 13,BAU 6,M 13,1,0,,BAU 13: BAU 6 x M 13,open-access literature (PMC6904303),BAU 6 0.50; M 13 0.50
+BAU 6,,,0,1,yes,,named as a parent only,
+BPI Pn9,,,0,1,yes,,named as a parent only,
+BPI Pn9 × (Chalimbana × (ICG 5996 × ICGS 21)),BPI Pn9,Chalimbana × (ICG 5996 × ICGS 21),3,1,,,open-access literature (PMC6904303),BPI Pn9 0.50; Chalimbana 0.25; ICG 5996 0.12; ICGS 21 0.12
+BPI PnG,,,0,1,yes,,named as a parent only,
+BPI PnG × (Chalimbana × (ICG 5996 × ICGS 21)),BPI PnG,Chalimbana × (ICG 5996 × ICGS 21),3,1,,,open-access literature (PMC6904303),BPI PnG 0.50; Chalimbana 0.25; ICG 5996 0.12; ICGS 21 0.12
+Brantley,,,0,2,yes,,named as a parent only,
 C-99R,,,0,4,yes,,named as a parent only,
 C76-16,,,0,2,yes,,named as a parent only,
-CO3,,,0,1,yes,,named as a parent only,
+CG 2187,,,0,1,yes,,named as a parent only,
+CGC-1,,,0,1,yes,,named as a parent only,
+Chalimbana,,,0,2,yes,,named as a parent only,
+Chalimbana × ((Ah 114 × NC Ac 1107) × ICG 5998),Chalimbana,(Ah 114 × NC Ac 1107) × ICG 5998,3,1,,,open-access literature (PMC6904303),Chalimbana 0.50; ICG 5998 0.25; Ah 114 0.12; NC Ac 1107 0.12
+Chalimbana × (ICG 5996 × ICGS 21),Chalimbana,ICG 5996 × ICGS 21,2,8,,,open-access literature (PMC6904303),Chalimbana 0.50; ICG 5996 0.25; ICGS 21 0.25
+Chico,,,0,15,yes,,mapping parent in QTL records; parentage not recorded,
+Chico × (ICGS 36 × NC Ac 1705),Chico,ICGS 36 × NC Ac 1705,2,2,,,open-access literature (PMC6904303),Chico 0.50; NC Ac 1705 0.25; ICGS 36 0.25
+Chico × JL 24,Chico,JL 24,2,2,,,open-access literature (PMC6904303),Chico 0.50; EC 94943 0.50
+CO 1,,,0,1,yes,,named as a parent only,
+CO 3,,,0,1,yes,,named as a parent only,
+CO 7,,,0,1,yes,,named as a parent only,
+COAN,,,0,1,yes,,named as a parent only,
 Col. No. 146,,,0,1,yes,,named as a parent only,
-Colorado Manfredi,,,0,1,yes,,named as a parent only,
-Contender,Brantley,Red River Runner,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Brantley 0.50; Red River Runner 0.50
-CS16,,,0,1,yes,,named as a parent only,
-"Dixie Giant, 210–4/Virginia Runner",,,0,1,yes,,named as a parent only,
-Dixie Spanish,Col. No. 146,,1,0,,,open-access literature (PMC12807293),Col. No. 146 1.00
-EC 95953,,,0,1,yes,,named as a parent only,
-Florida-07,,,0,4,yes,,named as a parent only,
-Florunner (comp. line),,,0,1,yes,,named as a parent only,
+Comet,,,0,1,yes,,named as a parent only,
+Comet × NC Ac 17090,Comet,NC Ac 17090,1,1,,,open-access literature (PMC6904303),NC Ac 17090 0.50; Comet 0.50
+Contender,Brantley,Red River Runner,1,0,,Contender (tested as ARSOK V85-377) is the result of a cross between the high-oleic virginia cultivar Brantley and high-oleic runner cultivar Red River Runner,open-access literature (10.3198/jpr2018.09.0060crc),Brantley 0.50; Red River Runner 0.50
+CS 13,,,0,1,yes,,named as a parent only,
+CS 16,,,0,1,yes,,named as a parent only,
+CS 29,,,0,4,yes,,named as a parent only,
+CS 29 × (ICGS 44 × TG 2E),CS 29,ICGS 44 × TG 2E,3,5,,,open-access literature (PMC6904303),CS 29 0.50; Robut 33-1 0.25; TG 2E 0.25
+CS 29 × (Robut 33-1-1-5 × TG 2E),CS 29,Robut 33-1-1-5 × TG 2E,2,4,,,open-access literature (PMC6904303),CS 29 0.50; Robut 33-1-1-5 0.25; TG 2E 0.25
+CS 30-1,,,0,1,yes,,named as a parent only,
+CS 34,,,0,1,yes,,named as a parent only,
+CS 34 × PI 393527B,CS 34,PI 393527B,1,1,,,open-access literature (PMC6904303),PI 393527B 0.50; CS 34 0.50
+CS 39,,,0,2,yes,,named as a parent only,
+CS 39 × (Dh. 3-20 × Robut 33-1),CS 39,Dh. 3-20 × Robut 33-1,2,1,,,open-access literature (PMC6904303),CS 39 0.50; Dh. 3-20 0.25; Robut 33-1 0.25
+CS 39 × CS 13,CS 39,CS 13,1,1,,,open-access literature (PMC6904303),CS 13 0.50; CS 39 0.50
+CS 52,,,0,1,yes,,named as a parent only,
+CS 9,,,0,4,yes,,named as a parent only,
+CS 9 × (Robut 33-1 × NC Ac 316),CS 9,Robut 33-1 × NC Ac 316,2,1,,,open-access literature (PMC6904303),CS 9 0.50; Robut 33-1 0.25; NC Ac 316 0.25
+CS 9 × ICGS 5,CS 9,ICGS 5,1,3,,,open-access literature (PMC6904303),ICGS 5 0.50; CS 9 0.50
+CSMG 84-1,MA 10,,1,3,,CSMG 84-1: Selection from MA 10,open-access literature (PMC6904303),MA 10 1.00
+CT 7-1 × SB11,CT 7-1,SB11,1,1,,,open-access literature (PMC4457858),CT7-1 0.50; SB11 0.50
+CT7-1,,,0,2,yes,,named as a parent only,
+Cyto 213-2,,,0,1,yes,,named as a parent only,
+DER,Dh 3-20,CGC-1,1,1,,DER: Dh 3-20 × CGC-1,open-access literature (PMC6947992),Dh. 3-20 0.50; CGC-1 0.50
+DF12,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+DH 86,Dh-40,Dh-8,1,0,,DH 86: Dh-40 × Dh-8,open-access literature (PMC6904303),Dh-40 0.50; Dh-8 0.50
+Dh-40,,,0,1,yes,,named as a parent only,
+Dh-8,,,0,1,yes,,named as a parent only,
+Dh. 3-20,,,0,3,yes,,named as a parent only,
+Dh. 3-20 × Robut 33-1,Dh. 3-20,Robut 33-1,1,8,,,open-access literature (PMC6904303),Dh. 3-20 0.50; Robut 33-1 0.50
+Dh. 3-20 × USA 20,Dh. 3-20,USA 20,1,1,,,open-access literature (PMC6904303),Dh. 3-20 0.50; USA 20 0.50
+Dixie Spanish,Col. No. 146,,1,0,,Dixie Spanish: selection from Col. No. 146,open-access literature (PMC12807293),Col. No. 146 1.00
+DTG 15,TG 26,GPBD 4,2,0,,DTG 15: TG 26 × GPBD 4,open-access literature (PMC6904303),TG 26 0.50; ICGV 86855 0.25; KRG 1 0.25
+DTG 3,TAG 24,GPBD 4,2,0,,DTG 3: TAG 24 × GPBD 4,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; ICGV 86855 0.25; KRG 1 0.25
+EC 76445,,,0,2,yes,,named as a parent only,
+EC 94943,,,0,1,yes,,named as a parent only,
+F 334 A-B-14,,,0,1,yes,,named as a parent only,
+F 334 A-B-14 × NC Ac 2214,F 334 A-B-14,NC Ac 2214,1,6,,,open-access literature (PMC6904303),NC Ac 2214 0.50; F 334 A-B-14 0.50
+F-7,,,0,1,yes,,named as a parent only,
+Faizpur 1-5,,,0,3,yes,,named as a parent only,
+Faizpur 1-5 × JL 24,Faizpur 1-5,JL 24,2,1,,,open-access literature (PMC6904303),Faizpur 1-5 0.50; EC 94943 0.50
+Faizpur 1-5 × UF 71513-1,Faizpur 1-5,UF 71513-1,1,1,,,open-access literature (PMC6904303),Faizpur 1-5 0.50; UF 71513-1 0.50
+FESR 13,,,0,1,yes,,named as a parent only,
+FESR 13 × Chico,FESR 13,Chico,1,2,,,open-access literature (PMC6904303),Chico 0.50; FESR 13 0.50
+FESR-12P6,,,0,2,yes,,named as a parent only,
+Fleur 11,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Florida-07,,,0,3,yes,,mapping parent in QTL records; parentage not recorded,
+FSB 7-2 × G 201,FSB 7-2,G 201,1,1,,,open-access literature (PMC6904303),G 201 0.50; FSB-7-2 0.50
+FSB-7-2,,,0,2,yes,,named as a parent only,
+FSB-7-2 × NC Ac 2232,FSB-7-2,NC Ac 2232,1,2,,,open-access literature (PMC6904303),NC Ac 2232 0.50; FSB-7-2 0.50
+Fuchuan Dahuasheng,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Fuhuasheng,Fushan landrace (Liangjiashanzhuang),,1,1,,"Selected from local landrace at Liangjia shanzhuang in Fushan County, Shandong Province by a local woman in 1944.","Peanut Genome Resource, cultivar pages",Fushan landrace (Liangjiashanzhuang) 1.00
+Fushan landrace (Liangjiashanzhuang),,,0,1,yes,,named as a parent only,
+G 201,,,0,2,yes,,named as a parent only,
 GA 032517,,,0,1,yes,,named as a parent only,
+GA 032913,,,0,1,yes,,named as a parent only,
 GA 062711,,,0,1,yes,,named as a parent only,
 GA 072515,,,0,1,yes,,named as a parent only,
 GA 082524,,,0,1,yes,,named as a parent only,
+GA 112702,Georgia-06G,GA 032913,3,0,,"GA 112702, which was developed from a cross between 'Georgia-06G' and GA 032913",open-access literature (10.1002/plr2.20062),GA 032913 0.50; C-99R 0.25; Sunbelt Runner 0.12; Southern Runner 0.12
 GA 122704,,,0,1,yes,,named as a parent only,
+GA 942004,,,0,1,yes,,named as a parent only,
 GA 942010,,,0,1,yes,,named as a parent only,
+GA-C330A,,,0,1,yes,,named as a parent only,
+GA-T2636M,,,0,2,yes,,named as a parent only,
+Gajah,,,0,2,yes,,named as a parent only,
+GAUG 1,,,0,1,yes,,named as a parent only,
 GAUG 10,,,0,1,yes,,named as a parent only,
-GA‐C330A,,,0,1,yes,,named as a parent only,
-GA‐T2636M,,,0,2,yes,,named as a parent only,
 Georganic,,,0,1,yes,,named as a parent only,
-Georgia 119–20,Southeastern Runner,"Dixie Giant, 210–4/Virginia Runner",1,0,,,open-access literature (PMC12807293),"Southeastern Runner 0.50; Dixie Giant, 210–4/Virginia Runner 0.50"
-Georgia Bold,Southern Runner/Sunbelt Runner,Sunbelt Runner,1,0,,,open-access literature (PMC12807293),Sunbelt Runner 0.50; Southern Runner/Sunbelt Runner 0.50
-Georgia Browne,Southern Runner,Sunbelt Runner,1,3,,,open-access literature (PMC12807293),Southern Runner 0.50; Sunbelt Runner 0.50
-Georgia Browne/UF 435‐OL‐2,,,0,1,yes,,named as a parent only,
-Georgia Green,Southern Runner,Sunbelt Runner,1,6,,,open-access literature (PMC12807293),Southern Runner 0.50; Sunbelt Runner 0.50
-Georgia Green/GA 942004,,,0,1,yes,,named as a parent only,
-Georgia Greener,Georgia Green,C‐99R,2,0,,,open-access literature (PMC12807293),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia Hi-O/L,GA‐C330A,GA‐T2636M,1,1,,,open-access literature (PMC12807293),GA‐T2636M 0.50; GA‐C330A 0.50
-Georgia Red,Florunner (comp. line),New Mexico Valencia A,1,1,,,open-access literature (PMC12807293),New Mexico Valencia A 0.50; Florunner (comp. line) 0.50
-Georgia Runner,Krinkle‐leaf,PI 331334,1,0,,,open-access literature (PMC12807293),PI 331334 0.50; Krinkle‐leaf 0.50
-Georgia Valencia,Georgia Red,UF85I79,2,0,,,open-access literature (PMC12807293),UF85I79 0.50; New Mexico Valencia A 0.25; Florunner (comp. line) 0.25
-Georgia-01R,PI 203395,Georgia Browne,2,2,,,open-access literature (PMC12807293),PI 203395 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-02C,Southern Runner,GA‐T2636M,1,4,,,open-access literature (PMC12807293),Southern Runner 0.50; GA‐T2636M 0.50
-Georgia-03L,Georgia Browne,VA‐C 92R,2,1,,,open-access literature (PMC12807293),VA‐C 92R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-05E,Georgia‐01R,GA 942010,3,1,,,open-access literature (PMC12807293),GA 942010 0.50; PI 203395 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
-Georgia-06G,Georgia Green,C‐99R,2,1,,,open-access literature (PMC12807293),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-07W,C-99R,Georgia Green,2,1,,,Cultivar and germplasm registration abstracts (Crossref),C-99R 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-08V,C-99R,Georgia Hi-O/L,2,0,,,Cultivar and germplasm registration abstracts (Crossref),C-99R 0.50; GA‐T2636M 0.25; GA‐C330A 0.25
-Georgia-09B,Georgia Green,Georgia Green/GA 942004,2,3,,,open-access literature (PMC12807293),Georgia Green/GA 942004 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-10T,Georgia-02C,Georgia-01R,3,2,,,Cultivar and germplasm registration abstracts (Crossref),Southern Runner 0.38; GA‐T2636M 0.25; PI 203395 0.25; Sunbelt Runner 0.12
-Georgia-11J,Georgia-05E,Georgia-03L,4,0,,,Cultivar and germplasm registration abstracts (Crossref),VA‐C 92R 0.25; GA 942010 0.25; Southern Runner 0.19; Sunbelt Runner 0.19
-Georgia-12Y,Georgia-09B,Georganic,3,0,,,Cultivar and germplasm registration abstracts (Crossref),Georganic 0.50; Georgia Green/GA 942004 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
-Georgia-16HO,Georgia-07W,Florida-07,3,0,,,Cultivar and germplasm registration abstracts (Crossref),Florida-07 0.50; C-99R 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
-Georgia-17SP,Georgia-02C,,2,0,,,Cultivar and germplasm registration abstracts (Crossref),Southern Runner 0.50; GA‐T2636M 0.50
-GEORGIA-19HP,GA 072515,Tifguard,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; GA 072515 0.50
-Georgia-21GR,Georgia-10T,GA 062711,4,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 062711 0.50; Southern Runner 0.19; GA‐T2636M 0.12; PI 203395 0.12
-Georgia-23RKN,Tifguard,Georgia Green,2,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia-24NHO,Georgia-06G,GA 122704,3,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 122704 0.50; C-99R 0.25; Southern Runner 0.12; Sunbelt Runner 0.12
-GEORGIA-25NV,GA 082524,GA 032517,1,0,,,Cultivar and germplasm registration abstracts (Crossref),GA 082524 0.50; GA 032517 0.50
-Georgia‐01R/COAN,,,0,1,yes,,named as a parent only,
-Georgia‐04S,Georgia Browne/UF 435‐OL‐2,Georgia Browne,2,0,,,open-access literature (PMC12807293),Georgia Browne/UF 435‐OL‐2 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Georgia‐13M,Georgia‐02C,Georgia‐09B,3,0,,,open-access literature (PMC12807293),Southern Runner 0.38; Georgia Green/GA 942004 0.25; GA‐T2636M 0.25; Sunbelt Runner 0.12
-Georgia‐14N,Georgia‐02C,Georgia‐01R/COAN,2,0,,,open-access literature (PMC12807293),Georgia‐01R/COAN 0.50; Southern Runner 0.25; GA‐T2636M 0.25
-Georgia‐18RU,Georgia‐10T,Georgia‐09B,4,0,,,open-access literature (PMC12807293),Southern Runner 0.31; Georgia Green/GA 942004 0.25; Sunbelt Runner 0.19; GA‐T2636M 0.12
-GFA Spanish,Small Spanish,,1,0,,,open-access literature (PMC12807293),Small Spanish 1.00
-GG20,GAUG 10,Robut 33–1,1,0,,,open-access literature (PMC4457858),GAUG 10 0.50; Robut 33–1 0.50
-GPBD4,KRG1,CS16,1,0,,,open-access literature (PMC4457858),KRG1 0.50; CS16 0.50
+Georgia Bold,Southern Runner × Sunbelt Runner,Sunbelt Runner,2,0,,Georgia Bold: Southern Runner/Sunbelt Runner//Sunbelt Runner,open-access literature (PMC12807293),Sunbelt Runner 0.75; Southern Runner 0.25
+Georgia Browne,Southern Runner,Sunbelt Runner,1,4,,Georgia Browne: Southern Runner/Sunbelt Runner,open-access literature (PMC12807293),Sunbelt Runner 0.50; Southern Runner 0.50
+Georgia Browne × UF 435-OL-2,Georgia Browne,UF 435-OL-2,2,1,,,open-access literature (PMC12807293),UF 435-OL-2 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia Green,Southern Runner,Sunbelt Runner,1,7,,Georgia Green: Southern Runner/Sunbelt Runner,open-access literature (PMC12807293),Sunbelt Runner 0.50; Southern Runner 0.50
+Georgia Green × GA 942004,Georgia Green,GA 942004,2,1,,,open-access literature (PMC12807293),GA 942004 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia Greener,Georgia Green,C-99R,2,0,,Georgia Greener: Georgia Green/C‐99R,open-access literature (PMC12807293),C-99R 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia Hi-O/L,GA-C330A,GA-T2636M,1,1,,Georgia Hi-O/L: GA‐C330A/GA‐T2636M,open-access literature (PMC12807293),GA-C330A 0.50; GA-T2636M 0.50
+Georgia Red,,,0,1,yes,,named as a parent only,
+Georgia Runner,Krinkle-leaf,PI 331334,1,0,,Georgia Runner: Krinkle‐leaf/PI 331334,open-access literature (PMC12807293),Krinkle-leaf 0.50; PI 331334 0.50
+Georgia Valencia,Georgia Red,UF85I79,1,0,,Georgia Valencia: Georgia Red/UF85I79,open-access literature (PMC12807293),Georgia Red 0.50; UF85I79 0.50
+Georgia-01R,PI 203395,Georgia Browne,2,3,,Georgia-01R: PI 203395/Georgia Browne,open-access literature (PMC12807293),PI 203395 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia-01R × COAN,Georgia-01R,COAN,3,2,,,open-access literature (PMC12807293),COAN 0.50; PI 203395 0.25; Sunbelt Runner 0.12; Southern Runner 0.12
+Georgia-02C,Southern Runner,GA-T2636M,1,4,,Georgia-02C: Southern Runner/GA‐T2636M,open-access literature (PMC12807293),Southern Runner 0.50; GA-T2636M 0.50
+Georgia-03L,Georgia Browne,VA-C 92R,2,1,,Georgia-03L: Georgia Browne/VA‐C 92R,open-access literature (PMC12807293),VA-C 92R 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia-04S,Georgia Browne × UF 435-OL-2,Georgia Browne,3,0,,Georgia-04S: Georgia Browne/UF 435‐OL‐2//Georgia Browne,open-access literature (PMC12807293),Sunbelt Runner 0.38; Southern Runner 0.38; UF 435-OL-2 0.25
+Georgia-05E,Georgia-01R,GA 942010,3,1,,Georgia-05E: Georgia‐01R/GA 942010,open-access literature (PMC12807293),GA 942010 0.50; PI 203395 0.25; Sunbelt Runner 0.12; Southern Runner 0.12
+Georgia-06G,Georgia Green,C-99R,2,2,,Georgia-06G: Georgia Green/C‐99R,open-access literature (PMC12807293),C-99R 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia-07W,C-99R,Georgia Green,2,1,,Georgia-07W originated from a cross made between 'C-99R' × 'Georgia Green',open-access literature (10.3198/jpr2007.12.0682crc),C-99R 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia-08V,C-99R,Georgia Hi-O/L,2,0,,GA. Georgia-08V originated from a cross made between 'C-99R' × 'Georgia Hi-O/L',open-access literature (10.3198/jpr2008.11.0657crc),C-99R 0.50; GA-C330A 0.25; GA-T2636M 0.25
+Georgia-09B,Georgia Green,Georgia Green × GA 942004,3,3,,Georgia-09B: Georgia Green//Georgia Green/GA 942004,open-access literature (PMC12807293),Sunbelt Runner 0.38; Southern Runner 0.38; GA 942004 0.25
+Georgia-10T,Georgia-02C,Georgia-01R,3,2,,GA. Georgia-10T originated from a cross made between 'Georgia-02C' and 'Georgia-01R',open-access literature (10.3198/jpr2010.11.0635crc),Southern Runner 0.38; PI 203395 0.25; GA-T2636M 0.25; Sunbelt Runner 0.12
+Georgia-11J,Georgia-05E,Georgia-03L,4,0,,GA. Georgia-11J originated from a cross made between 'Georgia-05E' and 'Georgia-03L',open-access literature (10.3198/jpr2011.11.0604crc),GA 942010 0.25; VA-C 92R 0.25; Sunbelt Runner 0.19; Southern Runner 0.19
+Georgia-12Y,Georgia-09B,Georganic,4,0,,GA. Georgia-12Y originated from a cross made between 'Georgia-09B' and 'Georganic',open-access literature (10.3198/jpr2012.11.0048crc),Georganic 0.50; Sunbelt Runner 0.19; Southern Runner 0.19; GA 942004 0.12
+Georgia-13M,Georgia-02C,Georgia-09B,4,0,,GA. Georgia-13M originated from a cross made between 'Georgia-02C' × 'Georgia-09B',open-access literature (10.3198/jpr2013.11.0071crc),Southern Runner 0.44; GA-T2636M 0.25; Sunbelt Runner 0.19; GA 942004 0.12
+Georgia-14N,Georgia-02C,Georgia-01R × COAN,4,0,,Georgia-14N: Georgia‐02C//Georgia‐01R/COAN,open-access literature (PMC12807293),Southern Runner 0.31; COAN 0.25; GA-T2636M 0.25; PI 203395 0.12
+Georgia-16HO,Georgia-07W,Florida-07,3,0,,GA. Georgia-16HO originated from a cross made between 'Georgia-07W' and 'Florida-07',open-access literature (10.3198/jpr2016.11.0062crc),Florida-07 0.50; C-99R 0.25; Sunbelt Runner 0.12; Southern Runner 0.12
+Georgia-17SP,Georgia-02C,Georgia-01R × COAN,4,0,,Georgia-17SP: Georgia‐02C//Georgia‐01R/COAN,open-access literature (PMC12807293),Southern Runner 0.31; COAN 0.25; GA-T2636M 0.25; PI 203395 0.12
+Georgia-18RU,Georgia-10T,Georgia-09B,4,0,,GA. Georgia-18RU originated from a cross made between two sister lines of 'Georgia-10T' and 'Georgia-09B',open-access literature (10.3198/jpr2018.11.0073crc),Southern Runner 0.38; Sunbelt Runner 0.25; PI 203395 0.12; GA-T2636M 0.12
+Georgia-19HP,GA 072515,Tifguard,1,0,,"eriment Station, Tifton, GA. Georgia-19HP originated from a cross made between an advanced Georgia breeding line, GA 072515 × ‘Tifguard’. Pedigree selection w",open-access literature (10.1002/plr2.20037),GA 072515 0.50; Tifguard 0.50
+Georgia-21GR,Georgia-10T,GA 062711,4,0,,"eriment Station, Tifton, GA. Georgia-21GR originated from a cross made between a Georgia runner-type cultivar, ‘Georgia-10T’, and GA 062711, an advanced runner-type Georgia breeding line. Pedigree selection w",open-access literature (10.1002/plr2.20227),GA 062711 0.50; Southern Runner 0.19; PI 203395 0.12; GA-T2636M 0.12
+Georgia-23RKN,Tifguard,Georgia Green,2,0,,Tifton Campus. Georgia-23RKN originated from a cross made between 'Tifguard' × 'Georgia Green',open-access literature (10.1002/plr2.20359),Tifguard 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Georgia-24NHO,Georgia-06G,GA 122704,3,0,,Tifton Campus. Georgia-24NHO originated from a cross made between 'Georgia-06G' × GA 122704,open-access literature (10.1002/plr2.20421),GA 122704 0.50; C-99R 0.25; Sunbelt Runner 0.12; Southern Runner 0.12
+Georgia-25NV,GA 082524,GA 032517,1,0,,"y of Georgia, Tifton Campus. Georgia-25NV originated from a cross between two advanced Georgia breeding lines: GA 082524 × GA 032517. GA 082524 is a high-",open-access literature (10.1002/plr2.70064),GA 082524 0.50; GA 032517 0.50
+GFA Spanish,Small Spanish,,1,0,,GFA Spanish: selection from Small Spanish,open-access literature (PMC12807293),Small Spanish 1.00
+GG 2,,,0,3,yes,,named as a parent only,
+GG 20,GAUG 10,Robut 33-1,1,3,,GG 20: GAUG 10 × Robut 33–1,open-access literature (PMC4457858),GAUG 10 0.50; Robut 33-1 0.50
+GG 21,,,0,1,yes,,named as a parent only,
+GG 41,GG 21,TPG 41,2,0,,Variety GG 41 was developed from the cross GG 21 and TPG 41,open-access literature (10.56739/jor.v37ispecialissue.139275),GG 21 0.50; TG 28A 0.25; TG 22 0.25
+GG HPS 2,JVB HPS 2,GG 20,2,0,,GG HPS 2 was developed from the cross JVB HPS 2 and GG 20,open-access literature (10.56739/31b76m86),JVB HPS 2 0.50; GAUG 10 0.25; Robut 33-1 0.25
+Girnar 1,,,0,6,yes,,named as a parent only,
+Girnar 2,,,0,1,yes,,named as a parent only,
+GIZA 3,,,0,1,yes,,named as a parent only,
+GP NC 343,,,0,2,yes,,named as a parent only,
+GP NC 343 × NC 17367,GP NC 343,NC 17367,1,1,,,open-access literature (PMC6904303),GP NC 343 0.50; NC 17367 0.50
+GP-NC WS 16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+GPBD 4,KRG 1,ICGV 86855,1,3,,GPBD 4: KRG 1 × ICGV 86855,open-access literature (PMC6904303),ICGV 86855 0.50; KRG 1 0.50
 GT-C20,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-Huayu28,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-ICG311,,,0,1,yes,,named as a parent only,
-ICG4728,,,0,1,yes,,named as a parent only,
+Gudhiyatham Bunch,,,0,1,yes,,named as a parent only,
+Guihua 26,,,0,1,yes,,named as a parent only,
+Haihua 1,Linhua 1,Baisha 171,1,0,,derived from Linhua 1 and Baisha 171 by Shandong Peanut Institute and Haiyang agricultural bureau; released in 1984,"Peanut Genome Resource, cultivar pages",Baisha 171 0.50; Linhua 1 0.50
+Hanoch,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Harari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+HFS 32,GG 20,SunOleic 95R,2,0,,HFS 32: GG 20 × SunOleic 95R,open-access literature (PMC9372547),SunOleic 95R 0.50; GAUG 10 0.25; Robut 33-1 0.25
+HFS 38,GG 20,SunOleic 95R,2,0,,HFS 38: GG 20 × SunOleic 95R,open-access literature (PMC9372547),SunOleic 95R 0.50; GAUG 10 0.25; Robut 33-1 0.25
+HFS 57,TKG 19 A,SunOleic 95R,2,0,,HFS 57: TKG 19 A × SunOleic 95R,open-access literature (PMC9372547),SunOleic 95R 0.50; TG 1 0.25; TG 17 0.25
+HFS 59,TKG 19 A,SunOleic 95R,2,0,,HFS 59: TKG 19 A × SunOleic 95R,open-access literature (PMC9372547),SunOleic 95R 0.50; TG 1 0.25; TG 17 0.25
+Hua 28,,,0,1,yes,,named as a parent only,
+Huayu 28,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Huayu 44,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICG 12348,,,0,1,yes,,named as a parent only,
+ICG 12625,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICG 1841,,,0,1,yes,,named as a parent only,
+ICG 1841 × ICG 1944,ICG 1841,ICG 1944,1,2,,,open-access literature (PMC6904303),ICG 1841 0.50; ICG 1944 0.50
+ICG 1944,,,0,1,yes,,named as a parent only,
+ICG 2241,,,0,1,yes,,named as a parent only,
+ICG 311,,,0,1,yes,,named as a parent only,
+ICG 4728,,,0,1,yes,,named as a parent only,
+ICG 4790,,,0,2,yes,,named as a parent only,
+ICG 5728,,,0,1,yes,,named as a parent only,
+ICG 5996,,,0,1,yes,,named as a parent only,
+ICG 5996 × ICGS 21,ICG 5996,ICGS 21,1,1,,,open-access literature (PMC6904303),ICG 5996 0.50; ICGS 21 0.50
+ICG 5998,,,0,1,yes,,named as a parent only,
+ICG 6150,,,0,1,yes,,named as a parent only,
+ICG 6375,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICG 6440,,,0,1,yes,,named as a parent only,
+ICG 7360,,,0,1,yes,,named as a parent only,
+ICG 8325,,,0,1,yes,,named as a parent only,
+ICG 8666,,,0,2,yes,,named as a parent only,
 ICGM 522,,,0,1,yes,,named as a parent only,
-ICGV 93437,,,0,1,yes,,named as a parent only,
+ICGMS 2,,,0,1,yes,,named as a parent only,
+ICGMS 42,,,0,1,yes,,named as a parent only,
+ICGMS 42 × Kadiri 3,ICGMS 42,Kadiri 3,1,1,,,open-access literature (PMC6904303),ICGMS 42 0.50; Kadiri 3 0.50
+ICGS 103,,,0,1,yes,,named as a parent only,
+ICGS 103 × (TMV 10 × Robut 33-1),ICGS 103,TMV 10 × Robut 33-1,2,1,,,open-access literature (PMC6904303),ICGS 103 0.50; TMV 10 0.25; Robut 33-1 0.25
+ICGS 11,Robut 33-1,,1,8,,ICGS 11: Selection from Robut 33-1,open-access literature (PMC6904303),Robut 33-1 1.00
+ICGS 11 × ICG 4790,ICGS 11,ICG 4790,2,2,,,open-access literature (PMC6904303),ICG 4790 0.50; Robut 33-1 0.50
+ICGS 17,,,0,1,yes,,named as a parent only,
+ICGS 17 × (TMV 10 × Chico),ICGS 17,TMV 10 × Chico,2,1,,,open-access literature (PMC6904303),ICGS 17 0.50; Chico 0.25; TMV 10 0.25
+ICGS 21,,,0,3,yes,,named as a parent only,
+ICGS 21 × ICG 8325,ICGS 21,ICG 8325,1,1,,,open-access literature (PMC6904303),ICG 8325 0.50; ICGS 21 0.50
+ICGS 21 × NC Ac 1113,ICGS 21,NC Ac 1113,1,1,,,open-access literature (PMC6904303),ICGS 21 0.50; NC Ac 1113 0.50
+ICGS 30,,,0,2,yes,,named as a parent only,
+ICGS 30 × (Ah 65 × NC Ac 17090),ICGS 30,Ah 65 × NC Ac 17090,2,1,,,open-access literature (PMC6904303),ICGS 30 0.50; NC Ac 17090 0.25; Ah 65 0.25
+ICGS 30 × (TMV 10 × Chico),ICGS 30,TMV 10 × Chico,2,2,,,open-access literature (PMC6904303),ICGS 30 0.50; Chico 0.25; TMV 10 0.25
+ICGS 35,,,0,1,yes,,named as a parent only,
+ICGS 35 × NC Ac 1705,ICGS 35,NC Ac 1705,1,1,,,open-access literature (PMC6904303),NC Ac 1705 0.50; ICGS 35 0.50
+ICGS 36,,,0,1,yes,,named as a parent only,
+ICGS 36 × NC Ac 1705,ICGS 36,NC Ac 1705,1,2,,,open-access literature (PMC6904303),NC Ac 1705 0.50; ICGS 36 0.50
+ICGS 44,Robut 33-1,,1,5,,ICGS 44: Selection from Robut 33-1,open-access literature (PMC6904303),Robut 33-1 1.00
+ICGS 44 × ICGS 76,ICGS 44,ICGS 76,2,4,,,open-access literature (PMC6904303),Robut 33-1 0.50; Chico 0.25; TMV 10 0.25
+ICGS 44 × TG 2E,ICGS 44,TG 2E,2,2,,,open-access literature (PMC6904303),Robut 33-1 0.50; TG 2E 0.50
+ICGS 5,,,0,1,yes,,named as a parent only,
+ICGS 6,,,0,1,yes,,named as a parent only,
+ICGS 6 × NC Ac 2214,ICGS 6,NC Ac 2214,1,1,,,open-access literature (PMC6904303),NC Ac 2214 0.50; ICGS 6 0.50
+ICGS 76,TMV 10,Chico,1,6,,ICGS 76: TMV10 x Chico,open-access literature (PMC6904303),Chico 0.50; TMV 10 0.50
+ICGS 76 × (B4 × ICGMS 2),ICGS 76,B4 × ICGMS 2,2,1,,,open-access literature (PMC6904303),Chico 0.25; TMV 10 0.25; ICGMS 2 0.25; B4 0.25
+ICGV 00308,ICGV 95244,ICGV 96223,1,0,,ICGV 00308: (ICGV 95244 × ICGV 96223),open-access literature (PMC12771853),ICGV 96223 0.50; ICGV 95244 0.50
+ICGV 00440,ICGV 88386 × ASHFORD,ICGV 95172,2,0,,ICGV 00440: (ICGV 88386 × ASHFORD) × ICGV 95172,open-access literature (PMC12771853),ICGV 95172 0.50; ASHFORD 0.25; ICGV 88386 0.25
+ICGV 01060,J 11 × (Faizpur 1-5 × UF 71513-1),FSB-7-2 × NC Ac 2232,3,0,,ICGV 01060: (((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1) x ((FSB-7-2 x NC Ac 2232) F2-B1-B1-B1-B3-B1)) F2-P20-B2-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),NC Ac 2232 0.25; FSB-7-2 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12
+ICGV 01124,J 11,Var. 2-5 × NC Ac 17090,2,0,,ICGV 01124: (J 11 x ((Var. 2-5 x NC Ac 17090) F2-B1-B1-B1-B1-B1-B2-B2)) F2-P41-P3-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),NC Ac 17090 0.25; Var. 2-5 0.25; Ah 4354 0.25; Ah 4213 0.25
+ICGV 01263,(JL 24 × ICGS 76) × JL 24,(MH 2 × NC Ac 2731) × Chico,4,0,,ICGV 01263: (([(JL 24 x ICGS 76)F1 x JL 24] F2-SSD-SSD-P1-B5-B1VB-B1-B1) x ((((MH 2 x NC Ac 2731) F2-B1-B1-B1-B1-EB1-B1-B1) x Chico) F2-B1-P28-P2-B1-B1-B1)) F2-SSD-SSD-P1-B1-B1-B1,open-access literature (PMC6904303),EC 94943 0.38; Chico 0.31; MH 2 0.12; NC Ac 2731 0.12
+ICGV 01265,(Dh. 3-20 × Robut 33-1) × (Robut 33-1 × CS 9),(JL 24 × (Robut 33-1 × NC Ac 2821)) × Chico,4,0,,ICGV 01265: (((((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x CS 9) F2-B2-B1-B1-B1)) F2-SSD-B3-P4-B1-B1-B1) x ((([JL 24 x (Robut 33-1 x NC Ac 2821) F8] P3-B1-B1-B1) x Chico) 23-B1-B1-B1-B1-B1)) F2-SSD-SSD-B4-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.31; Chico 0.25; EC 94943 0.12; CS 9 0.12
+ICGV 01273,(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,0,,ICGV 01273: (((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B1-B2-B1,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+ICGV 01274,(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,0,,ICGV 01274: (((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B2-B1-B1,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+ICGV 01276,(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,0,,ICGV 01276: (((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B2-B3-B1,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+ICGV 01361,CS 29 × (ICGS 44 × TG 2E),((Shulamit × Chico) × PI 337409) × Simputangkong,4,0,,ICGV 01361: ((((CS 29/1-B2-B1) x ((ICGS 44 x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((([(Shulamit x Chico) x PI 337409] F2-B2-B1-B2-B1-B1-B1-B1) x Simputangkong) F2-B1-P1-P1-B1-B1-B1)) F2-P11-B1-B1-B1-B2-B1-B1-B1,open-access literature (PMC6904303),Simputangkong 0.25; CS 29 0.25; PI 337409 0.12; Robut 33-1 0.12
+ICGV 01393,(T 64 × NC Ac 1107) × ICG 6440,JL 24,3,0,,ICGV 01393: (((((T 64 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B4-B1) x ICG 6440) F2-B2-B3-B3-B3) x JL 24) F2-SSD-B2-B1-B1-B1-B2-B1-B1-B1-B1-B1-B2-B1-B1,open-access literature (PMC6904303),EC 94943 0.50; ICG 6440 0.25; NC Ac 1107 0.12; T 64 0.12
+ICGV 01478,Chalimbana × (ICG 5996 × ICGS 21),USA 14 × (Ah 114 × NC Ac 1107),3,0,,ICGV 01478: (((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1) x ((USA 14 x ((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B2-B2-B1-B1-B1-B1-B1)) F2-SSD-B1-B2-B1-B2-B1-B1-B2-B1,open-access literature (PMC6904303),USA 14 0.25; Chalimbana 0.25; Ah 114 0.12; NC Ac 1107 0.12
+ICGV 01495,Chalimbana × (ICG 5996 × ICGS 21),CS 29 × (ICGS 44 × TG 2E),4,0,,ICGV 01495: (((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B1) x (((CS 29/1-B2-B1) x ((ICGS 44 x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1)) F2-SSD-B1-B1-B1-B1-B1-B2-B2-B1-B1-B1,open-access literature (PMC6904303),CS 29 0.25; Chalimbana 0.25; Robut 33-1 0.12; TG 2E 0.12
+ICGV 02038,(Ah 2105 × Chico) × (JL 24 × (Dh. 3-20 × Robut 33-1)),Chico × (ICGS 36 × NC Ac 1705),4,0,,ICGV 02038: (([(Ah 2105 x Chico) x ([JL 24 x (Dh. 3-20 x Robut 33-1) F8] P6-B1-B1-B1)] F2-B1-B3-B1-B1-B1-B1-B1-B1-B1-B1-B1) x ((Chico x ((ICGS 36 x NC Ac 1705) F2-B3-B1-B3-B3)) F2-P11-B1-B1-B1-B2-B1-B1)) F2-P2-B1-B1-B1-B1-B1-B1-B2,open-access literature (PMC6904303),Chico 0.38; Ah 2105 0.12; EC 94943 0.12; NC Ac 1705 0.12
+ICGV 02125,((72-R × Chico) × Chico) × (72-R × Chico),ICG 1841 × ICG 1944,4,0,,ICGV 02125: (([(((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x Chico) x ((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1)] F2-P2-P1-P1-B1-B1-B1-B1-B1-B1) x ((ICG 1841 x ICG 1944) F2-P6-B1-B1-B1-P3-B1-B1-B1)) F2-P31-P1-B1-B1-B1,open-access literature (PMC6904303),Chico 0.31; ICG 1841 0.25; ICG 1944 0.25; 72-R 0.19
+ICGV 02144,(JL 24 × (GP NC 343 × NC 17367)) × JL 24,U 4-7-5,4,0,,ICGV 02144: (([(JL 24 x ((GP NC 343 x NC 17367))) x JL 24] F2-B1-B1-B1-B1-B1-B1-B1-B1-B1) x U 4-7-5) F2-SSD-SSD-B1-P1-B1-B1,open-access literature (PMC6904303),U4-7-5 0.50; EC 94943 0.38; GP NC 343 0.06; NC 17367 0.06
+ICGV 02189,J 11 × (Faizpur 1-5 × UF 71513-1),U4-7-5 × JL 24,3,0,,ICGV 02189: (((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1) x ((U4-7-5 x JL 24) F2-B1-B1-B1-B1-B1-B1)) F2-P80-P4-P5-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),U4-7-5 0.25; EC 94943 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12
+ICGV 02194,J 11 × U1-2-1,(Ah 65 × Robut 33-1) × (ICGS 21 × NC Ac 1113),3,0,,ICGV 02194: (((J 11 x U1-2-1) F2-2-B1-B1-B6-B1) x ((((Ah 65 x Robut 33-1) F2-B1-NIB1-B1-B2-B1-B1-B1-B1-B1-B1-B1) x ((ICGS 21 x NC Ac 1113) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1SB-B1SB-B1-B1SB)) F2-P2-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),U1-2-1 0.25; ICGS 21 0.12; NC Ac 1113 0.12; Robut 33-1 0.12
+ICGV 02206,(Faizpur 1-5 × JL 24) × J 11,PI 337409 × FESR-12P6,4,0,,ICGV 02206: [(((Faizpur 1-5 x JL 24) F2-B1-B1-B1-B1-B1-B1-B2-P3-B1-B1-B1) x J 11)F1 x ((PI 337409 x FESR-12P6-B1-B1-B1-B1)-14-B1-B1-B1-B1-B1-B1)] F2-P5-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),PI 337409 0.25; FESR-12P6 0.25; Faizpur 1-5 0.12; EC 94943 0.12
+ICGV 02242,(ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63,Chalimbana × (ICG 5996 × ICGS 21),4,0,,ICGV 02242: [(((ICGS 30 x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-B1-B3-B3-B3) x USA 63) x ((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1)] F2-SSD-B2-B2-B3-B1-B2-B1-B1-B1-B1,open-access literature (PMC6904303),Chalimbana 0.25; USA 63 0.25; ICG 5996 0.12; ICGS 21 0.12
+ICGV 02251,Chalimbana × (ICG 5996 × ICGS 21),USA 14 × (Ah 114 × NC Ac 1107),3,0,,ICGV 02251: (((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1) x ((USA 14 x ((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B2-B2-B1-B1-B1-B1-B1)) F2-SSD-B1-B2-B1-B2-B1-B1-B1-B2-B1-B1,open-access literature (PMC6904303),USA 14 0.25; Chalimbana 0.25; Ah 114 0.12; NC Ac 1107 0.12
+ICGV 02266,ICGV 94143,ICGV 94136,1,0,,ICGV 02266: ICGV 94143 × ICGV 94136,open-access literature (PMC12771853),ICGV 94136 0.50; ICGV 94143 0.50
+ICGV 02271,TAG 24,F 334 A-B-14 × NC Ac 2214,2,0,,ICGV 02271: (TAG 24 x ((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3)) F2-P7-P1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; NC Ac 2214 0.25; F 334 A-B-14 0.25
+ICGV 02286,FESR 13 × Chico,CS 9 × ICGS 5,2,0,,ICGV 02286: (((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P61-B1-B1-B1-B1-B1-B1-B2-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Chico 0.25; FESR 13 0.25; ICGS 5 0.25; CS 9 0.25
+ICGV 02287,(Robut 33-1 × PI 414331) × (Robut 33-1 × CS 9),(ICGS 11 × ICG 4790) × (JL 24 × ICG 5728),4,0,,ICGV 02287: (((((Robut 33-1 x PI 414331) F2-B2-B1-B1-B2 S2) x ((Robut 33-1 x CS 9) F2-B2-B1-B1-B1)) F2-B1-SSD-P12-B1-B1-B1-B1-B1-B1-B1) x ((((ICGS 11 x ICG 4790) F3-SSD-B2) x ((JL 24 x ICG 5728) P1-B2-B1)) F2-B1A-SSD-B1-B1RF-B1-B1-B1-B1-B1)) F2-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.38; ICG 5728 0.12; EC 94943 0.12; ICG 4790 0.12
+ICGV 02290,ICGS 76,CSMG 84-1,2,0,,ICGV 02290: (ICGS 76 x CSMG 84-1) F2-P12-P2-B1-B1-B1-B1-B1,open-access literature (PMC6904303),MA 10 0.50; Chico 0.25; TMV 10 0.25
+ICGV 02298,ICGS 44,ICGS 76,2,0,,ICGV 02298: (ICGS 44 x ICGS 76) F2-P19-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.50; Chico 0.25; TMV 10 0.25
+ICGV 02317,(ICGS 11 × ICG 4790) × JL 24,JL 24,4,0,,ICGV 02317: ((((ICGS 11 x ICG 4790) F3-SSD-B2) x JL 24)-P30 x JL 24) F2-P49-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),EC 94943 0.75; ICG 4790 0.12; Robut 33-1 0.12
+ICGV 02321,(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,0,,ICGV 02321: (((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+ICGV 02323,(ICGS 35 × NC Ac 1705) × CS 16,NC Ac 343 × (Dh. 3-20 × Robut 33-1),3,0,,ICGV 02323: (((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B2-B1-B2-B2-B1,open-access literature (PMC6904303),CS 16 0.25; NC Ac 343 0.25; NC Ac 1705 0.12; ICGS 35 0.12
+ICGV 02411,CS 29 × (ICGS 44 × TG 2E),JL 24 × CG 2187,4,0,,ICGV 02411: ((((CS 29/1-B2-B1) x ((ICGS 44 x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((JL 24 x CG 2187) F2-P10-B1-B1-B1-B1-B1-B1)) F2-P17-B2-B1-B2-P4-B1-B1-B1-B1-B1,open-access literature (PMC6904303),CS 29 0.25; CG 2187 0.25; EC 94943 0.25; Robut 33-1 0.12
+ICGV 02434,(Robut 33-1 × NC Ac 316) × (Robut 33-1 × CS 9),(Robut 33-1 × NC Ac 2214) × Cyto 213-2,3,0,,ICGV 02434: [(((Robut 33-1 x NC Ac 316) F2-B2-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x CS 9) F2-B2-B1-B1-B1)) x ((((Robut 33-1 x NC Ac 2214) F2-B1-B2-B3-B3) x Cyto 213-2) F2-B3-B1-B1-B1-B1-B1)] F2-P24-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.38; Cyto 213-2 0.25; NC Ac 2214 0.12; CS 9 0.12
+ICGV 02446,CS 29 × (ICGS 44 × TG 2E),(ICGS 30 × (TMV 10 × Chico)) × ((Shulamit × Chico) × PI 337409),4,0,,ICGV 02446: ((((CS 29/1-B2-B1) x ((ICGS 44 x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((([ICGS 30 x (TMV 10 x Chico) F6] P23-B1-B1-B1) x ([(Shulamit x Chico) x PI 337409] F2-B2-B1-B2-B1-B1-B1-B1)) F2-B1-B1-B1-B2-B1-B1)) F2-P30-B1-B1-B1-P5-B1-B1-B1-B1-B1,open-access literature (PMC6904303),CS 29 0.25; Robut 33-1 0.12; TG 2E 0.12; PI 337409 0.12
+ICGV 03042,ICGV 99160,ICGV 93124 × (LI × ICGS 44),4,0,,ICGV 03042: ICGV 99160 × (ICGV 93124 × (LI × ICGS 44)),open-access literature (PMC12771853),ICGV 93124 0.25; LI 0.12; Robut 33-1 0.12; Kadiri 3 0.12
+ICGV 03043,ICGV 99160,ICGV 93124 × (Li × ICGS 44),4,0,,ICGV 03043: ICGV 99160 × (ICGV 93124 × (Li × ICGS 44)),open-access literature (PMC12771853),ICGV 93124 0.25; LI 0.12; Robut 33-1 0.12; Kadiri 3 0.12
+ICGV 03056,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 03056: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 03064,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 03064: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 03128,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 03128: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 03136,Chalimbana × (ICG 5996 × ICGS 21),M 13,3,0,,ICGV 03136: (((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1) x M 13) F2-SSD-B1-B1-B1-B1-P1-B1-B1-P1-B1-B1-B1,open-access literature (PMC6904303),M 13 0.50; Chalimbana 0.25; ICG 5996 0.12; ICGS 21 0.12
+ICGV 03184,(JL 24 × (TMV 10 × Chico)) × Chico,Chico × (ICGS 36 × NC Ac 1705),4,0,,ICGV 03184: (((([JL 24 x (TMV 10 x Chico) F6] P11-B1-B1-B1) x Chico) F2-B1-P7-P1-B1-B1-B1) x ((Chico x ((ICGS 36 x NC Ac 1705) F2-B3-B1-B3-B3)) F2-P11-B1-B1-B1-B2-B1-B1)) F2-P33-P1-B1-B1-B1-B1,open-access literature (PMC6904303),Chico 0.56; EC 94943 0.12; NC Ac 1705 0.12; ICGS 36 0.12
+ICGV 03397,U4-7-5 × JL 24,J 11,3,0,,ICGV 03397: (((U4-7-5 x JL 24) F2-B1-B1-B1-B1-B1-B1) x J 11) F2-B1-B1-P3-P12-B1-B1,open-access literature (PMC6904303),U4-7-5 0.25; EC 94943 0.25; Ah 4354 0.25; Ah 4213 0.25
+ICGV 03398,U4-7-5 × JL 24,J 11,3,0,,ICGV 03398: (((U4-7-5 x JL 24) F2-B1-B1-B1-B1-B1-B1) x J 11) F2-B1-B1-P3-P14-B1-B1,open-access literature (PMC6904303),U4-7-5 0.25; EC 94943 0.25; Ah 4354 0.25; Ah 4213 0.25
+ICGV 04018,ICG 1841 × ICG 1944,(MH 2 × NC Ac 2731) × Chico,3,0,,ICGV 04018: (((ICG 1841 x ICG 1944) F2-P6-B1-B1-B1-P3-B1-B1-B2) x ((((MH 2 x NC Ac 2731) F2-B1-B1-B1-B1-EB1-B1-B1) x Chico) F2-B1-P28-P2-B1-B1-B1)) F2-P21-P1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Chico 0.25; ICG 1841 0.25; ICG 1944 0.25; MH 2 0.12
+ICGV 04044,LY × (CS 39 × CS 13),J 11 × (Faizpur 1-5 × UF 71513-1),3,0,,ICGV 04044: (((LY x ((CS 39 x CS 13) F2-B1-B1-B2)) F2-SSD-B1-P1-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P9-P6-B1-B1-B1,open-access literature (PMC6904303),LY 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 04087,CS 29 × (ICGS 44 × TG 2E),(ICGS 30 × (TMV 10 × Chico)) × ((Shulamit × Chico) × PI 337409),4,0,,ICGV 04087: ((((CS 29/1-B2-B1) x ((ICGS 44 x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((([ICGS 30 x (TMV 10 x Chico) F6] P23-B1-B1-B1) x ([(Shulamit x Chico) x PI 337409] F2-B2-B1-B2-B1-B1-B1-B1)) F2-B1-B1-B1-B2-B1-B1)) F2-P30-B1-B1-B1-P5-B1-B1-B2-B1-B1-B1-B1-B1,open-access literature (PMC6904303),CS 29 0.25; Robut 33-1 0.12; TG 2E 0.12; PI 337409 0.12
+ICGV 04115,(ICGS 103 × (TMV 10 × Robut 33-1)) × ((ICGS 6 × NC Ac 2214) × (Dh. 3-20 × Robut 33-1)),ICGS 76 × (B4 × ICGMS 2),4,0,,ICGV 04115: (([(ICGS 103 x ((TMV 10 x Robut 33-1) F2-B2-B1-B1-B2-B1-B1-B1-B1-B1-B2-B1-B1-B1)) x (((ICGS 6 x NC Ac 2214) F2-B2-B2-B1-B3) x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))] F2-SSD-B3NI-B1-B2-B1) x ([ICGS 76 x (B4 x ICGMS 2)] F2-SSD-B1-P1-P1-B9-B1)) F2-SSD-SSD-B2-B1-B1-B,open-access literature (PMC6904303),TMV 10 0.19; ICGS 103 0.12; Robut 33-1 0.12; Chico 0.12
+ICGV 04149,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),(ICGS 30 × (TMV 10 × Chico)) × CS 29,4,0,,ICGV 04149: [((((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))) x ((([ICGS 30 x (TMV 10 x Chico)] F2-B1-B2-B3-B1-B1-B1-B1-B1-B1-B1-P1-B2-B1-B1) x ,open-access literature (PMC6904303),CS 29 0.25; CS 16 0.12; NC Ac 343 0.12; ICGS 30 0.12
+ICGV 05032,(CS 39 × (Dh. 3-20 × Robut 33-1)) × ((FSB 7-2 × G 201) × (Ah 65 × Robut 33-1)),(ICGS 30 × (TMV 10 × Chico)) × CS 29,4,0,,ICGV 05032: [(((CS 39 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B1-B1-B2-B1-B1-B1-B1-B1) x ((((FSB 7-2 x G 201) F2-B1-B1-B2-B1-B1-B1) x ((Ah 65 x Robut 33-1) F2-B1-NIB1-B1-B2-B1-B1-B1-B1-B1-B1-B1)) F2-B1-B1-B1-B1-B2-B1-B1)) x ((([ICGS 30 x (TMV 10 x Chico)] F2-B1-B2-B3-B1-,open-access literature (PMC6904303),CS 29 0.25; CS 39 0.12; Robut 33-1 0.12; ICGS 30 0.12
+ICGV 05057,(ICGS 44 × TG 2E) × (B4 × ICGMS 2),((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),4,0,,ICGV 05057: {[((ICGS 44 x TG 2E) F2-B1-B2-B1) x (B4 x ICGMS 2)] x (((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1))} F2-SSD-SSD-B1-B1-B1-B1-B1-B1-B1-B2,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Robut 33-1 0.12
+ICGV 05141,((Robut 33-1 × NC Ac 316) × (Robut 33-1 × CS 9)) × ((Robut 33-1 × NC Ac 2214) × Cyto 213-2),((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),4,0,,ICGV 05141: {{[(Robut 33-1 x NC Ac 316) F12 x (Robut 33-1 x CS 9) F6] x ((((Robut 33-1 x NC Ac 2214) F2-B1-B2-B3-B3) x Cyto 213-2) F2-B3-B1-B1-B1-B1-B1)} x ((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-,open-access literature (PMC6904303),Robut 33-1 0.19; ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12
+ICGV 05155,ICGV 99160,ICGV 99240,4,0,,ICGV 05155: (ICGV 99160 × ICGV 99240),open-access literature (PMC12771853),ICGV 99240 0.50; Kadiri 3 0.12; ICG 2241 0.12; TMV 10 0.06
+ICGV 05161,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 05161: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 05163,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 05163: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 05198,BPI PnG × (Chalimbana × (ICG 5996 × ICGS 21)),((ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63) × (Chalimbana × (ICG 5996 × ICGS 21)),5,0,,ICGV 05198: {(BPI PnG x ((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1)) x [(((ICGS 30 x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-B1-B3-B3-B3) x USA 63) x ((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1)]} F2-SSD-SSD-B1-B1-B5,open-access literature (PMC6904303),Chalimbana 0.25; BPI PnG 0.25; ICG 5996 0.12; ICGS 21 0.12
+ICGV 06040,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NC Ac 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 06040: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))S23] F,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 06042,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NC Ac 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 06042: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))S23] F,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 06049,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NC Ac 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 06049: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))S23] F,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 06099,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NC Ac 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 06099: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))S23] F,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 06100,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NC Ac 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 06100: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))S23] F,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 06110,(V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24)) × (ICGS 21 × ICG 8325),ICG 12348,6,0,,ICGV 06110: [{[V 79 x [(((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ((NC 17 x NC Ac 343) F2-B2-B2-B3-B2-B2-B2-B3-B3)) x JL 24]] x ((ICGS 21 x ICG 8325) F2-B1-B2-B2-B2)} x ICG 12348] F2-SSD-SSD-P13-B1-B1-B1,open-access literature (PMC6904303),ICG 12348 0.50; ICG 8325 0.12; ICGS 21 0.12; V 79 0.12
+ICGV 06142,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),((Comet × NC Ac 17090) × (ICGS 17 × (TMV 10 × Chico))) × 92 R/75,5,0,,ICGV 06142: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (((((Comet x NC Ac 17090) F2-B2-B1-B2-B1-B1-B1-B2) x ([ICGS 17 x (TMV 10 x Chico)],open-access literature (PMC6904303),92 R/75 0.25; CS 16 0.12; NC Ac 343 0.12; NC Ac 1705 0.06
+ICGV 06188,BPI Pn9 × (Chalimbana × (ICG 5996 × ICGS 21)),((ICGS 30 × (Ah 65 × NC Ac 17090)) × USA 63) × (Chalimbana × (ICG 5996 × ICGS 21)),5,0,,ICGV 06188: {(BPI Pn9 x ((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1)) x [(((ICGS 30 x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-B1-B3-B3-B3) x USA 63) x ((Chalimbana x ((ICG 5996 x ICGS 21) F2-B2-B3-B2-B2)) F2-B1-B1-B1-B1-B2-B2-B1)]} F2-SSD-SSD-B1-B1-B1-B1,open-access literature (PMC6904303),Chalimbana 0.25; BPI Pn9 0.25; ICG 5996 0.12; ICGS 21 0.12
+ICGV 06234,((Robut 33-1 × NC Ac 2698) × CS 30-1) × ICG 8666,Ah 114 × NC Ac 1107,4,0,,ICGV 06234: (((((((Robut 33-1 x NC Ac 2698) F2-B2-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1) x CS 30-1) F2-B1-B2-B1-B2-B2-B3-B3) x ICG 8666) F2-B1-B1-B2-B1-B1-B1-B1) x ((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1)) F2-SSD-SSD-P7-B1-B1-B1,open-access literature (PMC6904303),ICG 8666 0.25; Ah 114 0.25; NC Ac 1107 0.25; CS 30-1 0.12
+ICGV 06347,((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,J 11 × (Faizpur 1-5 × UF 71513-1),4,0,,ICGV 06347: (([(((Robut 33-1 x L.No. 95-A) F2-B1-B1-B1-B1-B1-B1-B1) x ((Manfredi x M 13))) x Kadiri 134] F2-SSD-SSD-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P3-P9-B1-B1-B1-B1,open-access literature (PMC6904303),Kadiri 134 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 06420,ICGV 87846,ICGV 99240,3,0,,ICGV 06420: ICGV 87846 × ICGV 99240,open-access literature (PMC12771853),ICGV 99240 0.50; CS 9 0.25; Robut 33-1 0.12; NC Ac 316 0.12
+ICGV 06422,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 06422: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 06423,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 06423: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 06424,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 06424: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 06431,((F 334 A-B-14 × NC Ac 2214) × ICG 2241) × (ICGMS 42 × Kadiri 3),(FESR 13 × Chico) × (CS 9 × ICGS 5),4,0,,ICGV 06431: (((((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((ICGMS 42 x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1) x ((((FESR 13-P14-B1-B2-B1-B1 x Chico) F2-B3-B1-B3-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-P29-B1-B1-,open-access literature (PMC6904303),ICGMS 42 0.12; Kadiri 3 0.12; ICG 2241 0.12; Chico 0.12
+ICGV 07023,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),NCAc 343 × (Dh. 3-20 × Robut 33-1),4,0,,ICGV 07023: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x (NCAc 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1))] F2-SS,open-access literature (PMC6904303),NC Ac 343 0.38; Dh. 3-20 0.19; Robut 33-1 0.19; CS 16 0.12
+ICGV 07145,((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,J 11 × (Faizpur 1-5 × UF 71513-1),4,0,,ICGV 07145: (([(((Robut 33-1 x L.No. 95-A) F2-B1-B1-B1-B1-B1-B1-B1) x ((Manfredi x M 13))) x Kadiri 134] F2-SSD-SSD-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P3-P8-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Kadiri 134 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 07148,((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,J 11 × (Faizpur 1-5 × UF 71513-1),4,0,,ICGV 07148: (([(((Robut 33-1 x L.No. 95-A) F2-B1-B1-B1-B1-B1-B1-B1) x ((Manfredi x M 13))) x Kadiri 134] F2-SSD-SSD-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P3-P4-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Kadiri 134 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 07166,((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,J 11 × (Faizpur 1-5 × UF 71513-1),4,0,,ICGV 07166: (([(((Robut 33-1 x L.No. 95-A) F2-B1-B1-B1-B1-B1-B1-B1) x ((Manfredi x M 13))) x Kadiri 134] F2-SSD-SSD-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P9-P10-B1-B1-B2-B1-B1,open-access literature (PMC6904303),Kadiri 134 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 07168,((Robut 33-1 × L.No. 95-A) × (Manfredi × M 13)) × Kadiri 134,J 11 × (Faizpur 1-5 × UF 71513-1),4,0,,ICGV 07168: (([(((Robut 33-1 x L.No. 95-A) F2-B1-B1-B1-B1-B1-B1-B1) x ((Manfredi x M 13))) x Kadiri 134] F2-SSD-SSD-B1-B1-B1) x ((J 11 x ((Faizpur 1-5 x UF 71513-1) F2-B1-B2-B1-B1)) F2-B1-B1-B1-B1-B1-B1)) F2-P12-P1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Kadiri 134 0.25; Faizpur 1-5 0.12; UF 71513-1 0.12; Ah 4354 0.12
+ICGV 07220,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),ICGS 44 × ICGS 76,4,0,,ICGV 07220: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))SIL 4 x (ICGS 44 x ICGS 76)] F2-SSD-SSD-P5-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.31; CS 16 0.12; NC Ac 343 0.12; Chico 0.12
+ICGV 07223,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),ICGS 44 × ICGS 76,4,0,,ICGV 07223: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))SIL 4 x (ICGS 44 x ICGS 76)] F2-SSD-SSD-P22-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.31; CS 16 0.12; NC Ac 343 0.12; Chico 0.12
+ICGV 07227,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),(Dh. 3-20 × Robut 33-1) × (Robut 33-1 × CS 9),4,0,,ICGV 07227: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) x ((((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x ,open-access literature (PMC6904303),Robut 33-1 0.31; Dh. 3-20 0.19; CS 16 0.12; NC Ac 343 0.12
+ICGV 07235,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),(Dh. 3-20 × Robut 33-1) × (Robut 33-1 × CS 9),4,0,,ICGV 07235: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))SIL 4 x ((((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33,open-access literature (PMC6904303),Robut 33-1 0.31; Dh. 3-20 0.19; CS 16 0.12; NC Ac 343 0.12
+ICGV 07246,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),ICGS 44 × ICGS 76,4,0,,ICGV 07246: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))SIL 4 x (ICGS 44 x ICGS 76)] F2-SSD-SSD-P11-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.31; CS 16 0.12; NC Ac 343 0.12; Chico 0.12
+ICGV 07247,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),ICGS 44 × ICGS 76,4,0,,ICGV 07247: [(((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1))SIL 4 x (ICGS 44 x ICGS 76)] F2-SSD-SSD-P12-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.31; CS 16 0.12; NC Ac 343 0.12; Chico 0.12
+ICGV 07268,ICGS 76,TCGS 647,2,0,,ICGV 07268: (ICGS 76 x TCGS 647) F2-SSD-SSD-P17-B1-B1,open-access literature (PMC6904303),TCGS 647 0.50; Chico 0.25; TMV 10 0.25
+ICGV 07273,((ICGS 35 × NC Ac 1705) × CS 16) × (NC Ac 343 × (Dh. 3-20 × Robut 33-1)),CS 9 × ICGS 5,4,0,,ICGV 07273: (((((((ICGS 35 x NC Ac 1705) F2-B2-B1-B1-B3-B2) x (CS 16-B2-B2)) F2-B4-P1-B1-B1VB-B3VB-B1-B1VB) x ((NC Ac 343 x ((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1)) F2-B2-B1-B1-B1-B1-B1-B2-B1)) F2-SSD-B3-B1-B2-B3-B1-B1-B1-B1-B1-B1) x ((CS 9 x ICGS 5) F2-B1-B2-B2-B1)) F2-SSD-SS,open-access literature (PMC6904303),ICGS 5 0.25; CS 9 0.25; CS 16 0.12; NC Ac 343 0.12
+ICGV 07359,(V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24)) × (ICGS 21 × ICG 8325),Ah 114 × NC Ac 1107,6,0,,ICGV 07359: (({{V 79 x [(((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ((NC 17 x NC Ac 343) F2-B2-B2-B3-B2-B2-B2-B3-B3)) x JL 24]} x ((ICGS 21 x ICG 8325) F2-B1-B2-B2-B2)} F2-SSD-B5-B1-P8-P3-B1-B1-B1) x ((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1)) F2-SSD-SSD-P1-B1-B1-B1,open-access literature (PMC6904303),Ah 114 0.25; NC Ac 1107 0.25; ICG 8325 0.12; ICGS 21 0.12
+ICGV 07368,(V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24)) × (ICGS 21 × ICG 8325),Ah 114 × NC Ac 1107,6,0,,ICGV 07368: (({{V 79 x [(((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ((NC 17 x NC Ac 343) F2-B2-B2-B3-B2-B2-B2-B3-B3)) x JL 24]} x ((ICGS 21 x ICG 8325) F2-B1-B2-B2-B2)} F2-SSD-B5-B1-P8-P3-B1-B1-B1) x ((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1)) F2-SSD-SSD-P5-B1-B1-B1,open-access literature (PMC6904303),Ah 114 0.25; NC Ac 1107 0.25; ICG 8325 0.12; ICGS 21 0.12
+ICGV 13241,(72-R × Chico) × (ICGS 36 × NC Ac 1705),JL 24 × EC 76445,3,0,,ICGV 13241: (((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((ICGS 36 x NC Ac 1705) F2-B3-B1-B3-B3)) 8-B1-B1-B1-B1) x ((JL 24 x EC 76445) B1-B1-B1-B1)) F2-SSD-SSD-P16-B1-B1-B1-B1-B1-B1-B2-B2,open-access literature (PMC6904303),EC 76445 0.25; EC 94943 0.25; Chico 0.12; 72-R 0.12
+ICGV 13242,(72-R × Chico) × (ICGS 36 × NC Ac 1705),JL 24 × EC 76445,3,0,,ICGV 13242: (((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((ICGS 36 x NC Ac 1705) F2-B3-B1-B3-B3)) 8-B1-B1-B1-B1) x ((JL 24 x EC 76445) B1-B1-B1-B1)) F2-SSD-SSD-P16-B1-B1-B1-B1-B1-B1-B2-B3,open-access literature (PMC6904303),EC 76445 0.25; EC 94943 0.25; Chico 0.12; 72-R 0.12
+ICGV 13245,(72-R × Chico) × (ICGS 36 × NC Ac 1705),TCGS 888,3,0,,ICGV 13245: (((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((ICGS 36 x NC Ac 1705) F2-B3-B1-B3-B3)) 8-B1-B1-B1-B1) x TCGS 888) F2-SSD-SSD-P20-B1-B1-B1-B1-B1-B5,open-access literature (PMC6904303),TCGS 888 0.50; Chico 0.12; 72-R 0.12; NC Ac 1705 0.12
+ICGV 14421,ICGV 91114,GPBD 4,2,0,,ICGV 14421: ICGV 91114 × GPBD 4,open-access literature (PMC12771853),ICGV 86055 0.25; ICGV 86533 0.25; ICGV 86855 0.25; KRG 1 0.25
+ICGV 76,,,0,1,yes,,named as a parent only,
+ICGV 86011,Dh. 3-20 × USA 20,NC Ac 2232,2,1,,ICGV 86011: [(Dh. 3-20 x USA 20) x NC Ac 2232] F2-B3-B2-B2-B2,open-access literature (PMC6904303),NC Ac 2232 0.50; Dh. 3-20 0.25; USA 20 0.25
+ICGV 86015,Robut 33-1-1-5,TG 2E,1,0,,ICGV 86015: ((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1,open-access literature (PMC6904303),Robut 33-1-1-5 0.50; TG 2E 0.50
+ICGV 86031,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICGV 86055,,,0,1,yes,,named as a parent only,
+ICGV 86072,Robut 33-1 × NC Ac 2821,TG 2E,2,0,,ICGV 86072: (((Robut 33-1 x NC Ac 2821) EF2-P5-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B3-B2,open-access literature (PMC6904303),TG 2E 0.50; NC Ac 2821 0.25; Robut 33-1 0.25
+ICGV 86143,Robut 33-1-1-5,Robut 33-1 × NC Ac 2821,2,0,,ICGV 86143: [(Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (Robut 33-1 x NC Ac 2821) F8] P23-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1-1-5 0.50; NC Ac 2821 0.25; Robut 33-1 0.25
+ICGV 86187,,,0,1,yes,,named as a parent only,
+ICGV 86325,TMV 10 × Robut 33-1,G 201,2,0,,ICGV 86325: (((TMV 10 x Robut 33-1) F2-B1-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1)x G 201) F2-B2-B1,open-access literature (PMC6904303),G 201 0.50; TMV 10 0.25; Robut 33-1 0.25
+ICGV 86352,Mani Pintar,Robut 33-1 × NC Ac 2232,2,0,,ICGV 86352: [Mani Pintar x (Robut 33-1 x NC Ac 2232)] F2-B1-B2-B1-B2-B2,open-access literature (PMC6904303),Mani Pintar 0.50; NC Ac 2232 0.25; Robut 33-1 0.25
+ICGV 86533,,,0,1,yes,,named as a parent only,
+ICGV 86564,Ah 114,NC Ac 1107,1,0,,ICGV 86564: (Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Ah 114 0.50; NC Ac 1107 0.50
+ICGV 86590,14-4-13-19-B,PI 259747,1,0,,ICGV 86590: 14-4-13-19-B X PJ 259747,open-access literature (PMC6904303),14-4-13-19-B 0.50; PI 259747 0.50
+ICGV 86699,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ICGV 86855,,,0,1,yes,,named as a parent only,
+ICGV 87157,Argentine,PI 259747,1,0,,ICGV 87157 originated from a single-plant selection in an F 3 population of a cross between Argentine (a Spanish cultivar) and PI 259747,open-access literature (PMC10815183),Argentine 0.50; PI 259747 0.50
+ICGV 87160,Ah 65,NC Ac 17090,1,0,,ICGV 87160: (Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2,open-access literature (PMC6904303),NC Ac 17090 0.50; Ah 65 0.50
+ICGV 87354,Argentine,PI 259747,1,0,,ICGV 87354: (Argentine x PI 259747) F2-B2-B1-B1-B1-B1-B2-B1-B1-B1-B1,open-access literature (PMC6904303),Argentine 0.50; PI 259747 0.50
+ICGV 87846,CS 9,Robut 33-1 × NC Ac 316,2,1,,ICGV 87846: (CS 9 x ((Robut 33-1 x NC Ac 316) F2-B2-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1)) F2-B1-B2-B2-B1,open-access literature (PMC6904303),CS 9 0.50; Robut 33-1 0.25; NC Ac 316 0.25
+ICGV 87921,Robut 33-1 × NC Ac 2698,TMV 2 × Chico,3,0,,ICGV 87921: [((Robut 33-1 x NC Ac 2698) F2-B2-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (TMV 2 x Chico)] P30-B3-B2-B1-B2-B1,open-access literature (PMC6904303),NC Ac 2698 0.25; Robut 33-1 0.25; Chico 0.25; Gudhiyatham Bunch 0.25
+ICGV 88145,PI 337409,FESR-12P6,1,0,,ICGV 88145: (PI 337409 x FESR-12P6-B1-B1-B1-B1)-14-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),PI 337409 0.50; FESR-12P6 0.50
+ICGV 88386,,,0,1,yes,,named as a parent only,
+ICGV 88386 × ASHFORD,ICGV 88386,ASHFORD,1,1,,,open-access literature (PMC12771853),ASHFORD 0.50; ICGV 88386 0.50
+ICGV 88438,GP NC 343,NC 17367,1,0,,ICGV 88438: (GP NC 343 x NC 17367),open-access literature (PMC6904303),GP NC 343 0.50; NC 17367 0.50
+ICGV 89104,J 11,U 4-7-5,2,0,,ICGV 89104: (J 11 x U 4-7-5)-B1-B1-B1-B1,open-access literature (PMC6904303),U4-7-5 0.50; Ah 4354 0.25; Ah 4213 0.25
+ICGV 90320,ICG 7360,ICG 6150,1,0,,ICGV 90320: (ICG 7360 x ICG 6150) F2-B2-B2-B2-B2-B3-B1,open-access literature (PMC6904303),ICG 6150 0.50; ICG 7360 0.50
+ICGV 91114,ICGV 86055,ICGV 86533,1,1,,ICGV 91114: ICGV 86055 × ICGV 86533,open-access literature (PMC12771853),ICGV 86055 0.50; ICGV 86533 0.50
+ICGV 91116,JL 24,EC 76445,2,0,,ICGV 91116: (JL 24 x EC 76445) B1-B1-B1-B1,open-access literature (PMC6904303),EC 76445 0.50; EC 94943 0.50
+ICGV 92069,,,0,1,yes,,named as a parent only,
+ICGV 92069 × ICGV 93184,ICGV 92069,ICGV 93184,1,0,,,open-access literature (PMC12771853),ICGV 93184 0.50; ICGV 92069 0.50
+ICGV 92195,72-R × Chico,Ah 65 × NC Ac 17090,2,0,,ICGV 92195: (((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-P12-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Chico 0.25; 72-R 0.25; NC Ac 17090 0.25; Ah 65 0.25
+ICGV 92267,(Ah 2105 × Chico) × (TMV 10 × Chico),(Shulamit × Chico) × PI 337409,3,0,,ICGV 92267: (([((Ah 2105 x Chico) F2-P1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (TMV 10 x Chico) F6] P23-B1-B1-B1) x ([(Shulamit x Chico) x PI 337409] F2-B2-B1-B2-B1-B1-B1-B1)) F2-B1-B1-B1-B2-B1-B1,open-access literature (PMC6904303),Chico 0.38; PI 337409 0.25; Shulamit 0.12; Ah 2105 0.12
+ICGV 93124,,,0,1,yes,,named as a parent only,
+ICGV 93124 × (LI × ICGS 44),ICGV 93124,LI × ICGS 44,3,2,,,open-access literature (PMC12771853),ICGV 93124 0.50; LI 0.25; Robut 33-1 0.25
+ICGV 93184,,,0,1,yes,,named as a parent only,
+ICGV 93216,PI 405132 × PI 341879,F 334 A-B-14 × NC Ac 2214,2,0,,ICGV 93216: (((PI 405132 x PI 341879) F2-P1-B2-B1-B3-B1) x ((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3)) F2-B1-B1-B2-B1-B1-B1,open-access literature (PMC6904303),PI 341879 0.25; PI 405132 0.25; NC Ac 2214 0.25; F 334 A-B-14 0.25
+ICGV 93280,Faizpur 1-5,JL 24,2,0,,ICGV 93280: (Faizpur 1-5 x JL 24) F2-B1-B1-B1-B1-B1-B1-B2-P3-B1-B1-B1,open-access literature (PMC6904303),Faizpur 1-5 0.50; EC 94943 0.50
+ICGV 93437,Ah 65 × Chico,Var. 2-5 × Robut 33-1,2,2,,ICGV 93437: (((Ah 65 x Chico) EF2-B1-B1-B1-EB1-B3-NIB1-B1-B1-B1-B1) x ((Var. 2-5 x Robut 33-1) F2-P1-B1-B1-EB1-B2-B1-NIB1-B3-B1-B1)) F2-P30-B1-B1-B1,open-access literature (PMC6904303),Chico 0.25; Ah 65 0.25; Robut 33-1 0.25; Var. 2-5 0.25
+ICGV 93470,Robut 33-1-1-5 × TG 2E,(Ah 2105 × Chico) × (TMV 10 × Chico),3,0,,ICGV 93470: ((((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1) x ([((Ah 2105 x Chico) F2-P1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (TMV 10 x Chico) F6] P23-B1-B1-B1)) F2-P46-P2-B1-B1,open-access literature (PMC6904303),Robut 33-1-1-5 0.25; TG 2E 0.25; Chico 0.25; Ah 2105 0.12
+ICGV 94118,J 11 × CS 52,Robut 33-1-1-5 × TG 2E,3,0,,ICGV 94118: [(J 11 x CS 52) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)] F2-B1-B1-B1-B2-B1-B1,open-access literature (PMC6904303),CS 52 0.25; Robut 33-1-1-5 0.25; TG 2E 0.25; Ah 4354 0.12
+ICGV 94136,,,0,1,yes,,named as a parent only,
+ICGV 94143,,,0,1,yes,,named as a parent only,
+ICGV 94169,Dh. 3-20 × Robut 33-1,Robut 33-1 × CS 9,2,0,,ICGV 94169: (((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x CS 9) F2-B2-B1-B1-B1)) F2-B2-B1-P2-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.50; CS 9 0.25; Dh. 3-20 0.25
+ICGV 95058,Gajah,TMV 10 × Chico,2,0,,ICGV 95058: (Gajah x ((TMV 10 x Chico) F2-B2-NIB1-B1-B1-B1-B1-B1-B1-B1-B1-B1)) F2-SSD-SSD-P13-B1SB-B2SB-B1-B1-B1,open-access literature (PMC6904303),Gajah 0.50; Chico 0.25; TMV 10 0.25
+ICGV 95070,F 334 A-B-14 × NC Ac 2214,Robut 33-1 × NC Ac 2232,2,0,,ICGV 95070: (((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ((Robut 33-1 x NC Ac 2232) F2-B1-B3-B1-B2-B3-B1)) F4-B1-B1-B1,open-access literature (PMC6904303),NC Ac 2232 0.25; Robut 33-1 0.25; NC Ac 2214 0.25; F 334 A-B-14 0.25
+ICGV 95172,,,0,1,yes,,named as a parent only,
+ICGV 95244,,,0,1,yes,,named as a parent only,
+ICGV 95290,Chico,Gajah,1,0,,ICGV 95290: (Chico x Gajah) F2-P7-B1-B2-B1-B1-B1,open-access literature (PMC6904303),Gajah 0.50; Chico 0.50
+ICGV 95377,Robut 33-1-18-8 × ICG 4790,JL 24 × ICG 5728,3,0,,ICGV 95377: ((((Robut 33-1-18-8 F2-B2-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1)x ICG 4790) F3-SSD-B2) x ((JL 24 x ICG 5728) P1-B2-B1)) F2-B1A-B1-B1-B1RF-B1-B1-B1-B1-B1,open-access literature (PMC6904303),ICG 5728 0.25; EC 94943 0.25; Robut 33-1-18-8 0.25; ICG 4790 0.25
+ICGV 96223,,,0,1,yes,,named as a parent only,
+ICGV 97092,Robut 33-1 × NC Ac 2232,JL 24,2,0,,ICGV 97092: (((Robut 33-1 x NC Ac 2232) F2-B1-B3-B1-B2-B3-B1) x JL 24) F2-B1-B3-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),EC 94943 0.50; NC Ac 2232 0.25; Robut 33-1 0.25
+ICGV 97115,Robut 33-1 × NC AC 2821,CSMG 84-1,2,0,,ICGV 97115: (((Robut 33-1 x NC AC 2821) F2-B3-B2-B1-B1-B1) x CSMG 84-1) F2-SSD-B1-B1-B1-B1-B1,open-access literature (PMC6904303),MA 10 0.50; NC Ac 2821 0.25; Robut 33-1 0.25
+ICGV 97116,Robut 33-1 × NC AC 2821,CSMG 84-1,2,0,,ICGV 97116: (((Robut 33-1 x NC AC 2821) F2-B3-B2-B1-B1-B1) x CSMG 84-1) F2-SSD-B1-B1-B1-B2-B1,open-access literature (PMC6904303),MA 10 0.50; NC Ac 2821 0.25; Robut 33-1 0.25
+ICGV 97120,FSB-7-2 × NC Ac 2232,JL 24,2,0,,ICGV 97120: (((FSB-7-2 x NC Ac 2232) F2-B1-B1-B1-B3-B1) x JL 24) F2-SSD-B1-B1-B1-B1-B1,open-access literature (PMC6904303),EC 94943 0.50; NC Ac 2232 0.25; FSB-7-2 0.25
+ICGV 97128,TMV 10 × Chico,B4 × (Tifspan × Robut 33-1),3,0,,ICGV 97128: [((TMV 10 x Chico) F2-B2-NIB1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (B4 x ((Tifspan x Robut 33-1) F2E-B1-B1-B1-B1-B1-B1-B1))] F2-SSD-B1-P1-P1-B3-B1,open-access literature (PMC6904303),Chico 0.25; TMV 10 0.25; B4 0.25; Robut 33-1 0.12
+ICGV 97182,Dh. 3-20 × Robut 33-1,Robut 33-1 × PI 414331,2,0,,ICGV 97182: (((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x PI 414331) F2-B2-B1-B1-B2 S2)) F2-SSD-B3-P2-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.50; PI 414331 0.25; Dh. 3-20 0.25
+ICGV 97183,Dh. 3-20 × Robut 33-1,Robut 33-1 × NC Ac 316,2,0,,ICGV 97183: (((Dh. 3-20 x Robut 33-1) F2-P5-B1-B1-EB2-B1-B1-B1-B1-B1-B1-B1) x ((Robut 33-1 x NC Ac 316) F2-B2-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1)) F2-B1-B2-P4-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.50; NC Ac 316 0.25; Dh. 3-20 0.25
+ICGV 97232,Robut 33-1 × PI 414331,Robut 33-1 × CS 9,2,0,,ICGV 97232: (((Robut 33-1 x PI 414331) F2-B2-B1-B1-B2 S2) x ((Robut 33-1 x CS 9) F2-B2-B1-B1-B1)) F2-SSD-B3-P17-B1-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1 0.50; PI 414331 0.25; CS 9 0.25
+ICGV 97261,(JL 24 × (Robut 33-1 × NC Ac 2821)) × Chico,Robut 33-1-1-5 × TG 2E,4,0,,ICGV 97261: (((([JL 24 x (Robut 33-1 x NC Ac 2821) F8] P3-B1-B1-B1) x Chico) 23-B1-B1-B1-B1-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-P5-P1-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1-1-5 0.25; TG 2E 0.25; Chico 0.25; EC 94943 0.12
+ICGV 97262,((MH 2 × NC Ac 2731) × Chico) × ((72-R × Chico) × CS 29),(Chico × JL 24) × Sedulotankong,4,0,,ICGV 97262: [(((((MH 2 x NC Ac 2731) F2-B1-B1-B1-B1-EB1-B1-B1) x Chico) F2-P19-B1-B1-B1-B1-B1-B1) x ((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x (CS 29/1-B2-B1)) F2-B2-B2-B1-B1-B1))F1 x ((((Chico x JL 24) P5-B1-B1-B1-B1) x Sedulotankong) F2-B1-P2-P3-B1-B1-B1)] F2-P3-B1-B1-B1,open-access literature (PMC6904303),Chico 0.31; Sedulotankong 0.25; EC 94943 0.12; CS 29 0.12
+ICGV 98163,JL 24,(F 334 A-B-14 × NC Ac 2214) × (Ah 65 × NC Ac 17090),3,0,,ICGV 98163: [JL 24 x (((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2))] F2-B1-B1-B1-B1-B2-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),EC 94943 0.50; NC Ac 17090 0.12; Ah 65 0.12; NC Ac 2214 0.12
+ICGV 98184,((Shulamit × Chico) × (NC Ac 1107 × Robut 33-1)) × (TMV 10 × Chico),Robut 33-1-1-5 × TG 2E,4,0,,ICGV 98184: (([(((Shulamit x Chico) F2-EP5-B1-B1-EB1-B2-B2-B1-B1-B5-B1-B1) x ((NC Ac 1107 x Robut 33-1) F2-P2-B1-B1-B1-NIB1-B1-B1-B1-B1-B1-B1)) x (TMV 10 x Chico)F5] F2-P1-B1-B1-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-SSD-SSD-B1NI-B1-B1-B1,open-access literature (PMC6904303),Robut 33-1-1-5 0.25; TG 2E 0.25; Chico 0.19; TMV 10 0.12
+ICGV 98294,(72-R × Chico) × (Ah 65 × NC Ac 17090),CS 29 × (Robut 33-1-1-5 × TG 2E),3,0,,ICGV 98294: (((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-P12-B1-B1-B1-B1-B1-B1-B1-B1-B1) x (((CS 29/1-B2-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1)) F2-P1-P26-B1-B1,open-access literature (PMC6904303),CS 29 0.25; Chico 0.12; 72-R 0.12; NC Ac 17090 0.12
+ICGV 98373,CS 34 × PI 393527B,TAG 24,2,0,,ICGV 98373: (((CS 34 x PI 393527B) F2-B1-B2-B1-B2-B1-B1-B1) x TAG 24) F2-P6-B1-B1-B1,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; PI 393527B 0.25; CS 34 0.25
+ICGV 98432,((T 64 × NC Ac 1107) × ICG 6440) × JL 24,NC 7,4,0,,ICGV 98432: [(((((T 64 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B4-B1) x ICG 6440) F2-B2-B3-B3-B3) x JL 24) x NC 7] F2-SSD-B2-B1-B1-B2-B1-B1-B1,open-access literature (PMC6904303),NC 7 0.50; EC 94943 0.25; ICG 6440 0.12; NC Ac 1107 0.06
+ICGV 99001,,,0,1,yes,,named as a parent only,
+ICGV 99002,,,0,1,yes,,named as a parent only,
+ICGV 99003,,,0,1,yes,,named as a parent only,
+ICGV 99004,,,0,1,yes,,named as a parent only,
+ICGV 99005,,,0,1,yes,,named as a parent only,
+ICGV 99006,,,0,1,yes,,named as a parent only,
+ICGV 99007,,,0,1,yes,,named as a parent only,
+ICGV 99008,,,0,1,yes,,named as a parent only,
+ICGV 99009,,,0,1,yes,,named as a parent only,
+ICGV 99010,,,0,1,yes,,named as a parent only,
+ICGV 99011,,,0,1,yes,,named as a parent only,
+ICGV 99012,,,0,1,yes,,named as a parent only,
+ICGV 99013,,,0,1,yes,,named as a parent only,
+ICGV 99014,,,0,1,yes,,named as a parent only,
+ICGV 99015,,,0,1,yes,,named as a parent only,
+ICGV 99029,(J 11 × CS 52) × (Robut 33-1-1-5 × TG 2E),(Chico × JL 24) × Sinpulangkong,4,0,,ICGV 99029: (([(J 11 x CS 52) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)] F2-B1-B1-B1-B2-B1-B1) x ((((Chico x JL 24) P5-B1-B1-B1-B1) x Sinpulangkong) F2-B1-P1-P1-B1-B1-B1)) F2-P12-B1-B1-B1,open-access literature (PMC6904303),Sinpulangkong 0.25; CS 52 0.12; Robut 33-1-1-5 0.12; TG 2E 0.12
+ICGV 99051,CS 29 × (Robut 33-1-1-5 × TG 2E),JL 24 × CG 2187,3,0,,ICGV 99051: ((((CS 29/1-B2-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((JL 24 x CG 2187) F2-P10-B1-B1-B1-B1-B1-B1)) F2-P15-B1-B1-B1,open-access literature (PMC6904303),CS 29 0.25; CG 2187 0.25; EC 94943 0.25; Robut 33-1-1-5 0.12
+ICGV 99052,CS 29 × (Robut 33-1-1-5 × TG 2E),JL 24 × CG 2187,3,0,,ICGV 99052: ((((CS 29/1-B2-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2-B1-B1-B1) x ((JL 24 x CG 2187) F2-P10-B1-B1-B1-B1-B1-B1)) F2-P15-B2-B1-B1,open-access literature (PMC6904303),CS 29 0.25; CG 2187 0.25; EC 94943 0.25; Robut 33-1-1-5 0.12
+ICGV 99083,Chalimbana × ((Ah 114 × NC Ac 1107) × ICG 5998),GIZA 3,4,0,,ICGV 99083: (((Chalimbana x ((((Ah 114 x NC Ac 1107) F2-B1-B1-B1-B1-B1-B1-B1-B1) x ICG 5998) F2-B2-B2-B2-B3)) F2-B1-B1-B1-B1-B1-B1-B1-B2) x GIZA 3) F2-B1-SSD-B1-B2-B1-B1,open-access literature (PMC6904303),GIZA 3 0.50; Chalimbana 0.25; ICG 5998 0.12; Ah 114 0.06
+ICGV 99085,(Robut 33-1 × NC Ac 2698) × CS 30-1,ICG 8666,3,0,,ICGV 99085: (((((Robut 33-1 x NC Ac 2698) F2-B2-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1) x CS 30-1) F2-B1-B2-B1-B2-B2-B3-B3) x ICG 8666) F2-B1-B1-B2-B1-B1-B1-B1,open-access literature (PMC6904303),ICG 8666 0.50; CS 30-1 0.25; NC Ac 2698 0.12; Robut 33-1 0.12
+ICGV 99160,(F 334 A-B-14 × NC Ac 2214) × ICG 2241,(USA 40 × TMV 10) × Kadiri 3,3,3,,ICGV 99160: (((((F 334 A-B-14 x NC Ac 2214) F2-B1-B3-B2-B3-B2-B3) x ICG 2241) F2-B3-B1-B1-B2SB-B1SB-B2-B1SB) x ((((USA 40 x TMV 10) F2-P3-B1-B1-B1-B1-B1-B1-B1-B1)x Kadiri 3) F2-B1-B2-B2-B2-B1-B1-B1)) F2-SSD-B3NI-B1-B1-P2-B1-B1,open-access literature (PMC6904303),Kadiri 3 0.25; ICG 2241 0.25; TMV 10 0.12; USA 40 0.12
+ICGV 99181,(72-R × Chico) × (Ah 65 × NC Ac 17090),NU,3,0,,ICGV 99181: (((((72-R x Chico) F2-P1-B1-NIB1-B1-B1-NIB1-B1-B1-B1-B1-B1) x ((Ah 65 x NC Ac 17090) F2-B1-B1-B2-B1-B1-B1-B2)) F2-P10-B1-B1-B1-B1-B1-B1-B1-B1-B1) x NU) F2-P38-B1-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),NU 0.50; Chico 0.12; 72-R 0.12; NC Ac 17090 0.12
+ICGV 99195,((Ah 2105 × Chico) × (TMV 10 × Chico)) × ((Shulamit × Chico) × PI 337409),CS 29 × (Robut 33-1-1-5 × TG 2E),4,0,,ICGV 99195: (((([((Ah 2105 x Chico) F2-P1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x (TMV 10 x Chico) F6] P23-B1-B1-B1) x ([(Shulamit x Chico) x PI 337409] F2-B2-B1-B2-B1-B1-B1-B1)) F2-B1-B1-B1-B2-B1-B1) x (((CS 29/1-B2-B1) x (((Robut 33-1-1-5 B1-B1-B1-B1-B1-B1-B1-B1-B1-B1)x TG 2E) F2-B1-B2-B1)) F2-B2-B1-B1-B2,open-access literature (PMC6904303),CS 29 0.25; Chico 0.19; Robut 33-1-1-5 0.12; TG 2E 0.12
+ICGV 99233,CS 9 × (Robut 33-1 × NC Ac 316),JL 24 × CG 2187,3,0,,ICGV 99233: (((CS 9 x ((Robut 33-1 x NC Ac 316) F2-B2-B1-B1-NIB1-B1-B1-B1-B1-B1-B1-B1)) F2-B1-B2-B2-B1) x ((JL 24 x CG 2187) F2-P10-B1-B1-B1-B1-B1-B1)) F2-P15-B1-B1-B1-B1-B1-B1-B1,open-access literature (PMC6904303),CS 9 0.25; CG 2187 0.25; EC 94943 0.25; Robut 33-1 0.12
+ICGV 99240,,,0,2,yes,,named as a parent only,
 ICGV-SM 86715,,,0,1,yes,,named as a parent only,
 ICGV-SM 90704,,,0,1,yes,,named as a parent only,
-ICGV-SM 93561,,,0,1,yes,,named as a parent only,
-ICGV86011,,,0,1,yes,,named as a parent only,
-ICGV86590,X 14-4-B-19-B,PI 259747,1,0,,,open-access literature (PMC4457858),X 14-4-B-19-B 0.50; PI 259747 0.50
-J11,,,0,1,yes,,named as a parent only,
-Jinonghei3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-JL24,EC 95953,,1,0,,,open-access literature (PMC4457858),EC 95953 1.00
+ICGV-SM 93561,,,0,2,yes,,named as a parent only,
+ICGV-SM 99566,ICGV 93437,ICGV-SM 93561,3,0,,"ICGV-SM 99566, which originated from a cross made between 'ICGV 93437' and 'ICGV-SM 93561'",open-access literature (10.3198/jpr2017.03.0016crc),ICGV-SM 93561 0.50; Chico 0.12; Ah 65 0.12; Robut 33-1 0.12
+ICR 48,ICGS 44,ICGV 76,2,0,,ICR 48: ICGS 44 X ICGV 76,open-access literature (PMC6904303),ICGV 76 0.50; Robut 33-1 0.50
+IGC99,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IpaCor1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+J 11,Ah 4213,Ah 4354,1,13,,J 11: Ah 4213 x Ah 4354,open-access literature (PMC6904303),Ah 4354 0.50; Ah 4213 0.50
+J 11 × (Faizpur 1-5 × UF 71513-1),J 11,Faizpur 1-5 × UF 71513-1,2,8,,,open-access literature (PMC6904303),Faizpur 1-5 0.25; UF 71513-1 0.25; Ah 4354 0.25; Ah 4213 0.25
+J 11 × CS 52,J 11,CS 52,2,2,,,open-access literature (PMC6904303),CS 52 0.50; Ah 4354 0.25; Ah 4213 0.25
+J 11 × U1-2-1,J 11,U1-2-1,2,1,,,open-access literature (PMC6904303),U1-2-1 0.50; Ah 4354 0.25; Ah 4213 0.25
+JH5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jihua 7,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jihuatian 1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jinonghei 3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+JL 24,EC 94943,,1,23,,JL 24: Selection from EC 94943(Introduction from  Taiwan ) ,open-access literature (PMC6904303),EC 94943 1.00
+JL 24 × (Dh. 3-20 × Robut 33-1),JL 24,Dh. 3-20 × Robut 33-1,2,1,,,open-access literature (PMC6904303),EC 94943 0.50; Dh. 3-20 0.25; Robut 33-1 0.25
+JL 24 × (GP NC 343 × NC 17367),JL 24,GP NC 343 × NC 17367,2,1,,,open-access literature (PMC6904303),EC 94943 0.50; GP NC 343 0.25; NC 17367 0.25
+JL 24 × (Robut 33-1 × NC Ac 2821),JL 24,Robut 33-1 × NC Ac 2821,2,1,,,open-access literature (PMC6904303),EC 94943 0.50; NC Ac 2821 0.25; Robut 33-1 0.25
+JL 24 × (TMV 10 × Chico),JL 24,TMV 10 × Chico,2,1,,,open-access literature (PMC6904303),EC 94943 0.50; Chico 0.25; TMV 10 0.25
+JL 24 × CG 2187,JL 24,CG 2187,2,4,,,open-access literature (PMC6904303),CG 2187 0.50; EC 94943 0.50
+JL 24 × EC 76445,JL 24,EC 76445,2,2,,,open-access literature (PMC6904303),EC 76445 0.50; EC 94943 0.50
+JL 24 × ICG 5728,JL 24,ICG 5728,2,2,,,open-access literature (PMC6904303),ICG 5728 0.50; EC 94943 0.50
+JL 24 × ICGS 76,JL 24,ICGS 76,2,1,,,open-access literature (PMC6904303),EC 94943 0.50; Chico 0.25; TMV 10 0.25
 JSP14,,,0,1,yes,,named as a parent only,
-JSP39 (GG16),JSP14,JSSP4,1,0,,,open-access literature (PMC4457858),JSSP4 0.50; JSP14 0.50
+JSP39 (GG16),JSP14,JSSP4,1,0,,JSP39 (GG16): JSP14 × JSSP4,open-access literature (PMC4457858),JSP14 0.50; JSSP4 0.50
 JSSP4,,,0,1,yes,,named as a parent only,
-KRG1,,,0,1,yes,,named as a parent only,
-Krinkle‐leaf,,,0,1,yes,,named as a parent only,
-Lariat,Red River Runner,PI 274193,1,0,,,Cultivar and germplasm registration abstracts (Crossref),PI 274193 0.50; Red River Runner 0.50
-Line-8,C76-16,Georgia Green,2,0,,,open-access literature (PMC13119915),C76-16 0.50; Southern Runner 0.25; Sunbelt Runner 0.25
-Luhua11,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-Naronut 2T,ICGV-SM 86715,ICGV-SM 90704,1,0,,,Cultivar and germplasm registration abstracts (Crossref),ICGV-SM 86715 0.50; ICGV-SM 90704 0.50
-NC3033,,,0,1,yes,,named as a parent only,
+JUG-03,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+JVB HPS 2,,,0,1,yes,,named as a parent only,
+Kadiri 134,,,0,1,yes,,named as a parent only,
+Kadiri 3,,,0,2,yes,,named as a parent only,
+Kainong 1715,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kintoki,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+KRG 1,,,0,1,yes,,named as a parent only,
+Krinkle-leaf,,,0,1,yes,,named as a parent only,
+L.No. 95-A,,,0,1,yes,,named as a parent only,
+Lariat,Red River Runner,PI 274193,1,0,,Lariat (experimental designation ARSOK-R35) is the result of a cross between cultivar Red River Runner × PI 274193,open-access literature (10.3198/jpr2017.02.0009crc),PI 274193 0.50; Red River Runner 0.50
+LI,,,0,1,yes,,named as a parent only,
+LI × ICGS 44,LI,ICGS 44,2,1,,,open-access literature (PMC12771853),LI 0.50; Robut 33-1 0.50
+Line-8,C76-16,Georgia Green,2,0,,Line-8: C76-16 × Georgia Green,open-access literature (PMC13119915),C76-16 0.50; Sunbelt Runner 0.25; Southern Runner 0.25
+Linhua 1,,,0,1,yes,,named as a parent only,
+Luhua 11,Hua 28,534-211,1,0,,derived from hua 28 and 534-211 and released in 1992,"Peanut Genome Resource, cultivar pages",Hua 28 0.50; 534-211 0.50
+LY,,,0,1,yes,,named as a parent only,
+LY × (CS 39 × CS 13),LY,CS 39 × CS 13,2,1,,,open-access literature (PMC6904303),LY 0.50; CS 13 0.25; CS 39 0.25
+M 13,,,0,16,yes,,named as a parent only,
+M 28-2,,,0,7,yes,,named as a parent only,
+M 3,,,0,3,yes,,named as a parent only,
+M 335,M 13,F-7,1,0,,M 335: M-13 × F-7,open-access literature (PMC12771853),F-7 0.50; M 13 0.50
+M130,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+MA 10,,,0,1,yes,,named as a parent only,
+Manfredi,,,0,1,yes,,named as a parent only,
+Manfredi × M 13,Manfredi,M 13,1,1,,,open-access literature (PMC6904303),M 13 0.50; Manfredi 0.50
+Mani Pintar,,,0,1,yes,,named as a parent only,
+MH 2,,,0,1,yes,,named as a parent only,
+MH 2 × NC Ac 2731,MH 2,NC Ac 2731,1,1,,,open-access literature (PMC6904303),MH 2 0.50; NC Ac 2731 0.50
+Minhua 6,Shanyou 523,Q6,1,0,,from cross between Shanyou 523×Q6; released in 2006 and 2009,"Peanut Genome Resource, cultivar pages",Q6 0.50; Shanyou 523 0.50
+Minhua 8,Quanhua 10,,1,0,,from cross of Quanhua 10 and Yueyou (the number of the Yueyou parent is missing in the source); released in 2009,"Peanut Genome Resource, cultivar pages",Quanhua 10 1.00
+MN1-35,M 28-2,NCAC 343,1,0,,MN1-35: M 28-2 × NCAC 343,open-access literature (PMC6904303),M 28-2 0.50; NC Ac 343 0.50
+NAMA,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Naronut 2T,ICGV-SM 86715,ICGV-SM 90704,1,0,,"Institute, Serere, Uganda. The cultivar was selected from a cross between ICRISAT advanced lines ICGV-SM 86715 and ICGV-SM 90704. Naronut 2T was devel",open-access literature (10.1002/plr2.20086),ICGV-SM 86715 0.50; ICGV-SM 90704 0.50
+NC 17,,,0,1,yes,,named as a parent only,
+NC 17 × NC Ac 343,NC 17,NC Ac 343,1,1,,,open-access literature (PMC6904303),NC Ac 343 0.50; NC 17 0.50
+NC 17367,,,0,2,yes,,named as a parent only,
+NC 3033,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+NC 7,,,0,1,yes,,named as a parent only,
+NC Ac 1107,,,0,4,yes,,named as a parent only,
+NC Ac 1107 × Robut 33-1,NC Ac 1107,Robut 33-1,1,1,,,open-access literature (PMC6904303),NC Ac 1107 0.50; Robut 33-1 0.50
+NC Ac 1113,,,0,1,yes,,named as a parent only,
+NC Ac 1705,,,0,3,yes,,named as a parent only,
+NC Ac 17090,,,0,4,yes,,named as a parent only,
+NC Ac 2214,,,0,3,yes,,named as a parent only,
+NC Ac 2232,,,0,3,yes,,named as a parent only,
+NC Ac 2698,,,0,1,yes,,named as a parent only,
+NC Ac 2731,,,0,1,yes,,named as a parent only,
+NC Ac 2821,,,0,1,yes,,named as a parent only,
+NC Ac 316,,,0,1,yes,,named as a parent only,
+NC Ac 343,,,0,4,yes,,named as a parent only,
+NC Ac 343 × (Dh. 3-20 × Robut 33-1),NC Ac 343,Dh. 3-20 × Robut 33-1,2,12,,,open-access literature (PMC6904303),NC Ac 343 0.50; Dh. 3-20 0.25; Robut 33-1 0.25
+NC Ac 343 × ICGV 86187,NC Ac 343,ICGV 86187,1,0,,,open-access literature (PMC12771853),NC Ac 343 0.50; ICGV 86187 0.50
 NC94022,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 New Mexico Valencia A,,,0,1,yes,,named as a parent only,
-NRCGCS319,J11,A. duranensis,1,0,,,open-access literature (PMC4457858),J11 0.50; A. duranensis 0.50
-NRCGCS85,(CT 7–1 × SB11),A. kretschmeri,1,0,,,open-access literature (PMC4457858),(CT 7–1 × SB11) 0.50; A. kretschmeri 0.50
+NRCG 7323,,,0,2,yes,,named as a parent only,
+NRCG CS 254,J 11,A. stenosperma,2,0,,NRCG CS 254: J 11 × A. stenosperma,open-access literature (PMC10128977),A. stenosperma 0.50; Ah 4354 0.25; Ah 4213 0.25
+NRCG CS 313,J 11,A. duranensis,2,0,,NRCG CS 313: J 11 × A. duranensis,open-access literature (PMC10128977),A. duranensis 0.50; Ah 4354 0.25; Ah 4213 0.25
+NRCG CS 445,J 11,A. pusilla,2,0,,NRCG CS 445: J 11 × A. pusilla,open-access literature (PMC10128977),A. pusilla 0.50; Ah 4354 0.25; Ah 4213 0.25
+NRCG CS 446,J 11,A. pusilla,2,0,,NRCG CS 446: J 11 × A. pusilla,open-access literature (PMC10128977),A. pusilla 0.50; Ah 4354 0.25; Ah 4213 0.25
+NRCG CS 62,CT7-1,SB XI,1,0,,NRCG CS 62: CT7-1 × SB XI,open-access literature (PMC10128977),CT7-1 0.50; SBXI 0.50
+NRCGCS319,J11,A. duranensis,2,0,,NRCGCS319: J11 x A. duranensis,open-access literature (PMC4457858),A. duranensis 0.50; Ah 4354 0.25; Ah 4213 0.25
+NRCGCS85,CT 7-1 × SB11,A. kretschmeri,2,0,,NRCGCS85: (CT 7–1 × SB11) × A. kretschmeri,open-access literature (PMC4457858),A. kretschmeri 0.50; CT7-1 0.25; SB11 0.25
+NU,,,0,1,yes,,named as a parent only,
+NuMex 01,New Mexico Valencia A,Brantley,1,0,,Sept. 2013. NuMex 01 originated from a cross made between 'New Mexico Valencia A' (NM Valencia A) and 'Brantley',open-access literature (10.3198/jpr2013.11.0070crc),Brantley 0.50; New Mexico Valencia A 0.50
 OKFH15,,,0,1,yes,,named as a parent only,
 P76,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+PBS 15044,TAG 24,TMV 2NLM,3,0,,PBS 15044: TAG 24 X TMV 2NLM,open-access literature (PMC11217502),Gudhiyatham Bunch 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16004,GAUG 1,GG 2,1,0,,PBS 16004: GAUG 1 X GG 2,open-access literature (PMC11217502),GG 2 0.50; GAUG 1 0.50
+PBS 16013,Girnar 1,PBS 190,1,0,,PBS 16013: Girnar 1 X PBS 190,open-access literature (PMC11217502),PBS 190 0.50; Girnar 1 0.50
+PBS 16015,Girnar 1,PBS 190,1,0,,PBS 16015: Girnar 1 X PBS 190,open-access literature (PMC11217502),PBS 190 0.50; Girnar 1 0.50
+PBS 16016,Girnar 1,PBS 190,1,0,,PBS 16016: Girnar 1 X PBS 190,open-access literature (PMC11217502),PBS 190 0.50; Girnar 1 0.50
+PBS 16017,Girnar 1,PBS 190,1,0,,PBS 16017: Girnar 1 X PBS 190,open-access literature (PMC11217502),PBS 190 0.50; Girnar 1 0.50
+PBS 16020,Girnar 1,NRCG 7323,1,0,,PBS 16020: Girnar 1 X NRCG 7323,open-access literature (PMC11217502),NRCG 7323 0.50; Girnar 1 0.50
+PBS 16021,Girnar 1,NRCG 7323,1,0,,PBS 16021: Girnar 1 X NRCG 7323,open-access literature (PMC11217502),NRCG 7323 0.50; Girnar 1 0.50
+PBS 16024,GG 2,PBS 190,1,0,,PBS 16024: GG 2 X PBS 190,open-access literature (PMC11217502),GG 2 0.50; PBS 190 0.50
+PBS 16025,M 13,TAG 24,2,0,,PBS 16025: M 13 X TAG 24,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16026,M 13,TAG 24,2,0,,PBS 16026: M 13 X TAG 24,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16027,M 13,TAG 24,2,0,,PBS 16027: M 13 X TAG 24,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16028,M 13,TAG 24,2,0,,PBS 16028: M 13 X TAG 24,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16029,M 13,TAG 24,2,0,,PBS 16029: M 13 X TAG 24,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16031,TAG 24,M 13,2,0,,PBS 16031: TAG 24 X M 13,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16032,TAG 24,M 13,2,0,,PBS 16032: TAG 24 X M 13,open-access literature (PMC11217502),M 13 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16035,TAG 24,PBS 191,2,0,,PBS 16035: TAG 24 X PBS 191,open-access literature (PMC11217502),PBS 191 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16037,TAG 24,PBS 191,2,0,,PBS 16037: TAG 24 X PBS 191,open-access literature (PMC11217502),PBS 191 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16038,ICGS 11,M 13,2,0,,PBS 16038: ICGS 11 X M 13,open-access literature (PMC11217502),Robut 33-1 0.50; M 13 0.50
+PBS 16039,ICGS 11,M 13,2,0,,PBS 16039: ICGS 11 X M 13,open-access literature (PMC11217502),Robut 33-1 0.50; M 13 0.50
+PBS 16041,ICGS 11,M 13,2,0,,PBS 16041: ICGS 11 X M 13,open-access literature (PMC11217502),Robut 33-1 0.50; M 13 0.50
+PBS 16042,ICGS 11,M 13,2,0,,PBS 16042: ICGS 11 X M 13,open-access literature (PMC11217502),Robut 33-1 0.50; M 13 0.50
+PBS 16044,TAG 24,ICGS 11,2,0,,PBS 16044: TAG 24 X ICGS 11,open-access literature (PMC11217502),Robut 33-1 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16045,TAG 24,ICGS 11,2,0,,PBS 16045: TAG 24 X ICGS 11,open-access literature (PMC11217502),Robut 33-1 0.50; TGE 1 0.25; Selection from TGE 2 0.25
+PBS 16046,M 13,SBXI,1,0,,PBS 16046: M 13 X SBXI,open-access literature (PMC11217502),M 13 0.50; SBXI 0.50
+PBS 16047,SB XI,ICGS 11,2,0,,PBS 16047: SB XI X ICGS 11,open-access literature (PMC11217502),Robut 33-1 0.50; SBXI 0.50
+PBS 16051,GG 2,SG 99,1,0,,PBS 16051: GG 2 X SG 99,open-access literature (PMC11217502),GG 2 0.50; SG 99 0.50
+PBS 16052,TG 37A,SG 99,2,0,,PBS 16052: TG 37A X SG 99,open-access literature (PMC11217502),SG 99 0.50; TG 26 0.25; TG 25 0.25
+PBS 16053,Girnar 2,SG 99,1,0,,PBS 16053: Girnar 2 X SG 99,open-access literature (PMC11217502),Girnar 2 0.50; SG 99 0.50
+PBS 190,,,0,5,yes,,named as a parent only,
+PBS 191,,,0,2,yes,,named as a parent only,
 PI 203395,,,0,1,yes,,named as a parent only,
-PI 259747,,,0,1,yes,,named as a parent only,
+PI 259747,,,0,3,yes,,named as a parent only,
 PI 274193,,,0,1,yes,,named as a parent only,
 PI 331334,,,0,1,yes,,named as a parent only,
-R2001-3,ICG311,ICG4728,1,0,,,open-access literature (PMC4457858),ICG4728 0.50; ICG311 0.50
+PI 337409,,,0,3,yes,,named as a parent only,
+PI 337409 × FESR-12P6,PI 337409,FESR-12P6,1,1,,,open-access literature (PMC6904303),PI 337409 0.50; FESR-12P6 0.50
+PI 341879,,,0,1,yes,,named as a parent only,
+PI 393527B,,,0,1,yes,,named as a parent only,
+PI 405132,,,0,1,yes,,named as a parent only,
+PI 405132 × PI 341879,PI 405132,PI 341879,1,1,,,open-access literature (PMC6904303),PI 341879 0.50; PI 405132 0.50
+PI 414331,,,0,1,yes,,named as a parent only,
+PI 478819,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Q6,,,0,1,yes,,named as a parent only,
+QH243C,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Quanhua 10,,,0,1,yes,,named as a parent only,
+R2001-3,ICG 311,ICG 4728,1,0,,R2001-3: ICG311 × ICG4728,open-access literature (PMC4457858),ICG 4728 0.50; ICG 311 0.50
 Red River Runner,,,0,2,yes,,named as a parent only,
 RG 1,,,0,1,yes,,named as a parent only,
-Robut 33–1,,,0,1,yes,,named as a parent only,
-SE Runner 56‐15,Southeastern Runner,,1,0,,,open-access literature (PMC12807293),Southeastern Runner 1.00
-Serenut 5R,ICGM 522,RG 1,1,0,,,Cultivar and germplasm registration abstracts (Crossref),RG 1 0.50; ICGM 522 0.50
-Serenut 6T,ICGV 93437,ICGV-SM 93561,1,0,,,Cultivar and germplasm registration abstracts (Crossref),ICGV-SM 93561 0.50; ICGV 93437 0.50
+Robut 33-1,,,0,17,yes,,named as a parent only,
+Robut 33-1 × CS 9,Robut 33-1,CS 9,1,5,,,open-access literature (PMC6904303),Robut 33-1 0.50; CS 9 0.50
+Robut 33-1 × L.No. 95-A,Robut 33-1,L.No. 95-A,1,1,,,open-access literature (PMC6904303),L.No. 95-A 0.50; Robut 33-1 0.50
+Robut 33-1 × NC Ac 2214,Robut 33-1,NC Ac 2214,1,1,,,open-access literature (PMC6904303),NC Ac 2214 0.50; Robut 33-1 0.50
+Robut 33-1 × NC Ac 2232,Robut 33-1,NC Ac 2232,1,3,,,open-access literature (PMC6904303),NC Ac 2232 0.50; Robut 33-1 0.50
+Robut 33-1 × NC Ac 2698,Robut 33-1,NC Ac 2698,1,2,,,open-access literature (PMC6904303),NC Ac 2698 0.50; Robut 33-1 0.50
+Robut 33-1 × NC Ac 2821,Robut 33-1,NC Ac 2821,1,5,,,open-access literature (PMC6904303),NC Ac 2821 0.50; Robut 33-1 0.50
+Robut 33-1 × NC Ac 316,Robut 33-1,NC Ac 316,1,4,,,open-access literature (PMC6904303),Robut 33-1 0.50; NC Ac 316 0.50
+Robut 33-1 × PI 414331,Robut 33-1,PI 414331,1,3,,,open-access literature (PMC6904303),PI 414331 0.50; Robut 33-1 0.50
+Robut 33-1-1-5,,,0,3,yes,,named as a parent only,
+Robut 33-1-1-5 × TG 2E,Robut 33-1-1-5,TG 2E,1,6,,,open-access literature (PMC6904303),Robut 33-1-1-5 0.50; TG 2E 0.50
+Robut 33-1-18-17,,,0,1,yes,,named as a parent only,
+Robut 33-1-18-17 × NC Ac 1705,Robut 33-1-18-17,NC Ac 1705,1,0,,,open-access literature (PMC6904303),NC Ac 1705 0.50; Robut 33-1-18-17 0.50
+Robut 33-1-18-8,,,0,1,yes,,named as a parent only,
+Robut 33-1-18-8 × ICG 4790,Robut 33-1-18-8,ICG 4790,1,1,,,open-access literature (PMC6904303),Robut 33-1-18-8 0.50; ICG 4790 0.50
+Satonoka,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SB11,,,0,1,yes,,named as a parent only,
+SBXI,,,0,3,yes,,named as a parent only,
+SE Runner 56-15,Southeastern Runner,,1,0,,SE Runner 56-15: selection from Southeastern Runner,open-access literature (PMC12807293),Southeastern Runner 1.00
+Sedulotankong,,,0,1,yes,,named as a parent only,
+Selection from TGE 2,,,0,1,yes,,named as a parent only,
+Serenut 5R,ICGM 522,RG 1,1,0,,ICGV-SM 93535. Serenut 5R originated from a cross made between ICGM 522 and 'RG 1',open-access literature (10.3198/jpr2015.07.0041crc),ICGM 522 0.50; RG 1 0.50
+Serenut 6T,ICGV 93437,ICGV-SM 93561,3,0,,"RISAT) advanced line ICGV-SM 99566, which originated from a cross made between ‘ICGV 93437’ and ‘ICGV-SM 93561’. ICGV-SM 99566 was de",open-access literature (10.3198/jpr2017.03.0016crc),ICGV-SM 93561 0.50; Chico 0.12; Ah 65 0.12; Robut 33-1 0.12
+SG 99,,,0,3,yes,,named as a parent only,
+Shanyou 27,Yuexuan 58,Yueyou 320-14,1,0,,derived from Yuexuan 58 and Yueyou 320-14 and released in 1987,"Peanut Genome Resource, cultivar pages",Yueyou 320-14 0.50; Yuexuan 58 0.50
+Shanyou 523,,,0,1,yes,,named as a parent only,
+Shitouqi,,,0,1,yes,,named as a parent only,
+Shiyouhong 4,,,0,1,yes,,named as a parent only,
+Shulamit,,,0,1,yes,,named as a parent only,
+Shulamit × Chico,Shulamit,Chico,1,2,,,open-access literature (PMC6904303),Shulamit 0.50; Chico 0.50
 Silihong,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Simputangkong,,,0,1,yes,,named as a parent only,
+Sinpulangkong,,,0,1,yes,,named as a parent only,
 Small Spanish,,,0,1,yes,,named as a parent only,
-Southeastern Runner,,,0,2,yes,,named as a parent only,
-Southern Runner,,,0,3,yes,,named as a parent only,
-Southern Runner/Sunbelt Runner,,,0,1,yes,,named as a parent only,
-Sunbelt Runner,,,0,3,yes,,named as a parent only,
-SunOleic97R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-TAG24,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-TG25,,,0,1,yes,,named as a parent only,
-TG26,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
-TG37A,TG25,TG26,1,0,,,open-access literature (PMC4457858),TG25 0.50; TG26 0.50
+Southeastern Runner,,,0,1,yes,,named as a parent only,
+Southern Runner,,,0,4,yes,,named as a parent only,
+Southern Runner × Sunbelt Runner,Southern Runner,Sunbelt Runner,1,1,,,open-access literature (PMC12807293),Sunbelt Runner 0.50; Southern Runner 0.50
+SPS 1,ICGV 99001,,1,0,,SPS 1: Selection from ICGV 99001,open-access literature (PMC6904303),ICGV 99001 1.00
+SPS 10,ICGV 99002,,1,0,,SPS 10: Selection from ICGV 99002,open-access literature (PMC6904303),ICGV 99002 1.00
+SPS 11,ICGV 99003,,1,0,,SPS 11: Selection from ICGV 99003,open-access literature (PMC6904303),ICGV 99003 1.00
+SPS 13,ICGV 99004,,1,0,,SPS 13: Selection from ICGV 99004,open-access literature (PMC6904303),ICGV 99004 1.00
+SPS 14,ICGV 99005,,1,0,,SPS 14: Selection from ICGV 99005,open-access literature (PMC6904303),ICGV 99005 1.00
+SPS 15,ICGV 99006,,1,0,,SPS 15: Selection from ICGV 99006,open-access literature (PMC6904303),ICGV 99006 1.00
+SPS 17,ICGV 99007,,1,0,,SPS 17: Selection from ICGV 99007,open-access literature (PMC6904303),ICGV 99007 1.00
+SPS 2,ICGV 99008,,1,0,,SPS 2: Selection from ICGV 99008,open-access literature (PMC6904303),ICGV 99008 1.00
+SPS 20,ICGV 99009,,1,0,,SPS 20: Selection from ICGV 99009,open-access literature (PMC6904303),ICGV 99009 1.00
+SPS 21,ICGV 99010,,1,0,,SPS 21: Selection from ICGV 99010,open-access literature (PMC6904303),ICGV 99010 1.00
+SPS 3,ICGV 99011,,1,0,,SPS 3: Selection from ICGV 99011,open-access literature (PMC6904303),ICGV 99011 1.00
+SPS 6,ICGV 99012,,1,0,,SPS 6: Selection from ICGV 99012,open-access literature (PMC6904303),ICGV 99012 1.00
+SPS 7,ICGV 99013,,1,0,,SPS 7: Selection from ICGV 99013,open-access literature (PMC6904303),ICGV 99013 1.00
+SPS 8,ICGV 99014,,1,0,,SPS 8: Selection from ICGV 99014,open-access literature (PMC6904303),ICGV 99014 1.00
+SPS 9,ICGV 99015,,1,0,,SPS 9: Selection from ICGV 99015,open-access literature (PMC6904303),ICGV 99015 1.00
+Sunbelt Runner,,,0,4,yes,,named as a parent only,
+SunOleic 95R,,,0,5,yes,,named as a parent only,
+SunOleic 97R,SunOleic 95R,Sunrunner,1,0,,'SunOleic 97R' was developed from the cross 'SunOleic 95R' × 'Sunrunner' ,open-access literature (PMC4278341),Sunrunner 0.50; SunOleic 95R 0.50
+Sunrunner,,,0,1,yes,,named as a parent only,
+T 64,,,0,1,yes,,named as a parent only,
+T 64 × NC Ac 1107,T 64,NC Ac 1107,1,1,,,open-access literature (PMC6904303),NC Ac 1107 0.50; T 64 0.50
+TAG 24,Selection from TGE 2,TGE 1,1,18,,TAG 24: Selection from TGE 2 × TGE 1,open-access literature (PMC10128977),TGE 1 0.50; Selection from TGE 2 0.50
+TCGS 647,,,0,1,yes,,named as a parent only,
+TCGS 888,,,0,1,yes,,named as a parent only,
+TDG 10,TG 26,M 3,1,0,,TDG 10: TG 26 × M3,open-access literature (PMC6904303),M 3 0.50; TG 26 0.50
+TDG 13,TG 26,M 3,1,0,,TDG 13: TG 26 × M3,open-access literature (PMC6904303),M 3 0.50; TG 26 0.50
+TDG 14,TG 26,M 3,1,0,,TDG 14: TG 26 × M3,open-access literature (PMC6904303),M 3 0.50; TG 26 0.50
+TG 1,,,0,2,yes,,named as a parent only,
+TG 17,,,0,2,yes,,named as a parent only,
+TG 19,TG 17,TG 1,1,5,,TG 19: TG 17 × TG 1,open-access literature (PMC6904303),TG 1 0.50; TG 17 0.50
+TG 22,,,0,2,yes,,named as a parent only,
+TG 24,,,0,1,yes,,named as a parent only,
+TG 25,,,0,1,yes,,named as a parent only,
+TG 26,,,0,10,yes,,mapping parent in QTL records; parentage not recorded,
+TG 28A,,,0,3,yes,,named as a parent only,
+TG 2E,,,0,4,yes,,named as a parent only,
+TG 37A,TG 25,TG 26,1,1,,TG 37A: TG25 × TG26,open-access literature (PMC4457858),TG 26 0.50; TG 25 0.50
+TG 39,TAG 24,TG 19,2,0,,TG 39: TAG 24 × TG 19,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; TG 1 0.25; TG 17 0.25
+TG 41,TG 28A,TG 22,1,0,,TG 41: TG 28A × TG 22,open-access literature (PMC6904303),TG 28A 0.50; TG 22 0.50
+TG 42,TG 19,TG 26,2,0,,TG 42: TG 19 × TG 26,open-access literature (PMC6904303),TG 26 0.50; TG 1 0.25; TG 17 0.25
+TG 49,TG 28A,TG 26,1,3,,TG 49: TG 28A × TG 26,open-access literature (PMC6904303),TG 26 0.50; TG 28A 0.50
+TG LPS 3,TAG 24,TG 19,2,0,,TG LPS 3: TAG 24 × TG 19,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; TG 1 0.25; TG 17 0.25
+TG LPS 4,TAG 24,TG 19,2,0,,TG LPS 4: TAG 24 × TG 19,open-access literature (PMC6904303),TGE 1 0.25; Selection from TGE 2 0.25; TG 1 0.25; TG 17 0.25
+TG LPS 7,TG 19,TG 26,2,0,,TG LPS 7: TG 19 × TG 26,open-access literature (PMC6904303),TG 26 0.50; TG 1 0.25; TG 17 0.25
+TGE 1,,,0,1,yes,,named as a parent only,
 Tifguard,,,0,5,yes,,named as a parent only,
-TifJumbo,Tifguard,Florida-07,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Florida-07 0.50
-TifNV-HG,Tifguard,Florida-07,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Tifguard 0.50; Florida-07 0.50
+TifJumbo,Tifguard,Florida-07,1,0,,082olJCT. C1805-2-9-16 is a breeding line selected from the cross of Tifguard × ‘Florida-07’. N08082olJCT is a ‘Ba,open-access literature (10.1002/plr2.20285),Florida-07 0.50; Tifguard 0.50
+TifNV-HG,Tifguard,Florida-07,1,0,,rgia-06G’. C1805-617-2 is a breeding line selected from the cross of ‘Tifguard’ × ‘Florida-07’. Marker-assisted sele,open-access literature (10.1002/plr2.20295),Florida-07 0.50; Tifguard 0.50
 Tifrunner,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
-TifTB,Florida-07,,1,0,,,Cultivar and germplasm registration abstracts (Crossref),Florida-07 1.00
+Tifspan,,,0,1,yes,,named as a parent only,
+Tifspan × Robut 33-1,Tifspan,Robut 33-1,1,1,,,open-access literature (PMC6904303),Robut 33-1 0.50; Tifspan 0.50
+TKG 19A,TG 17,TG 1,1,2,,TKG 19A: TG-17 × TG-1,open-access literature (PMC9372547),TG 1 0.50; TG 17 0.50
+TMV 10,,,0,4,yes,,named as a parent only,
+TMV 10 × Chico,TMV 10,Chico,1,7,,,open-access literature (PMC6904303),Chico 0.50; TMV 10 0.50
+TMV 10 × Robut 33-1,TMV 10,Robut 33-1,1,2,,,open-access literature (PMC6904303),TMV 10 0.50; Robut 33-1 0.50
+TMV 2,Gudhiyatham Bunch,,1,2,,TMV 2: Selection from Gudhiyatham Bunch,open-access literature (PMC6904303),Gudhiyatham Bunch 1.00
+TMV 2 NLM,TMV 2,,2,1,,TMV 2 NLM: Mutant of TMV 2,open-access literature (PMC6904303),Gudhiyatham Bunch 1.00
+TMV 2 × Chico,TMV 2,Chico,2,1,,,open-access literature (PMC6904303),Chico 0.50; Gudhiyatham Bunch 0.50
+TPG 41,TG 28A,TG 22,1,1,,TPG 41: TG 28A x TG 22,open-access literature (PMC6904303),TG 28A 0.50; TG 22 0.50
+U1-2-1,,,0,1,yes,,named as a parent only,
+U4-7-5,,,0,3,yes,,named as a parent only,
+U4-7-5 × JL 24,U4-7-5,JL 24,2,3,,,open-access literature (PMC6904303),U4-7-5 0.50; EC 94943 0.50
+UF 435-OL-2,,,0,1,yes,,named as a parent only,
+UF 71513-1,,,0,1,yes,,named as a parent only,
 UF85I79,,,0,1,yes,,named as a parent only,
-VA Bunch 67,Virginia Bunch,,1,0,,,open-access literature (PMC12807293),Virginia Bunch 1.00
-VA Bunch G2,Virginia Bunch,,1,0,,,open-access literature (PMC12807293),Virginia Bunch 1.00
-VA Runner G26,Virginia Runner G,,1,0,,,open-access literature (PMC12807293),Virginia Runner G 1.00
-Valencia-C,Colorado Manfredi,,1,0,,,open-access literature (PMC13119915),Colorado Manfredi 1.00
-VA‐C 92R,,,0,1,yes,,named as a parent only,
-VG09405,CO3,A. kempffmercadoii,1,0,,,open-access literature (PMC4457858),A. kempffmercadoii 0.50; CO3 0.50
-VG9514,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+USA 14,,,0,1,yes,,named as a parent only,
+USA 14 × (Ah 114 × NC Ac 1107),USA 14,Ah 114 × NC Ac 1107,2,2,,,open-access literature (PMC6904303),USA 14 0.50; Ah 114 0.25; NC Ac 1107 0.25
+USA 20,,,0,1,yes,,named as a parent only,
+USA 40,,,0,1,yes,,named as a parent only,
+USA 40 × TMV 10,USA 40,TMV 10,1,1,,,open-access literature (PMC6904303),TMV 10 0.50; USA 40 0.50
+USA 63,,,0,1,yes,,named as a parent only,
+V 79,,,0,1,yes,,named as a parent only,
+V 79 × (((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24),V 79,((F 334 A-B-14 × NC Ac 2214) × (NC 17 × NC Ac 343)) × JL 24,4,1,,,open-access literature (PMC6904303),V 79 0.50; EC 94943 0.25; NC Ac 343 0.06; NC 17 0.06
+VA Bunch 67,Virginia Bunch,,1,0,,VA Bunch 67: selection from Virginia Bunch,open-access literature (PMC12807293),Virginia Bunch 1.00
+VA Bunch G2,Virginia Bunch,,1,0,,VA Bunch G2: selection from Virginia Bunch,open-access literature (PMC12807293),Virginia Bunch 1.00
+VA Runner G26,Virginia Runner G,,1,0,,VA Runner G26: selection from Virginia Runner G,open-access literature (PMC12807293),Virginia Runner G 1.00
+VA-C 92R,,,0,1,yes,,named as a parent only,
+Valencia-C,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Var. 2-5,,,0,2,yes,,named as a parent only,
+Var. 2-5 × NC Ac 17090,Var. 2-5,NC Ac 17090,1,1,,,open-access literature (PMC6904303),NC Ac 17090 0.50; Var. 2-5 0.50
+Var. 2-5 × Robut 33-1,Var. 2-5,Robut 33-1,1,1,,,open-access literature (PMC6904303),Robut 33-1 0.50; Var. 2-5 0.50
+VG 13127,,,0,1,yes,,named as a parent only,
+VG 9514,CO 1,A. cardenasii,1,0,,VG 9514: CO 1 × A. cardenasii,open-access literature (PMC5759262),A. cardenasii 0.50; CO 1 0.50
+VG09405,CO 3,A. kempffmercadoii,1,0,,VG09405: CO3 x A. kempffmercadoii,open-access literature (PMC4457858),CO 3 0.50; A. kempffmercadoii 0.50
 Virginia Bunch,,,0,2,yes,,named as a parent only,
 Virginia Runner G,,,0,1,yes,,named as a parent only,
-X 14-4-B-19-B,,,0,1,yes,,named as a parent only,
-Xuzhou68-4,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+VL 1,DER,,2,0,,VL 1: Mutant of DER,open-access literature (PMC6947992),Dh. 3-20 0.50; CGC-1 0.50
+VRI 11,CO 7,VG 13127,1,0,,VRI 11 is derived from a cross between CO 7 and VG 13127,open-access literature (10.9734/jabb/2026/v29i94301),VG 13127 0.50; CO 7 0.50
+Weihua 8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+wt09-0023,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Xuhua 13,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Xuzhou 68-4,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 York,,,0,1,yes,,named as a parent only,
-Yuanza9102,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yuanza 5,Yuanza 9102,Shiyouhong 4,4,0,,Yuanza 5 derived from the cross between Yuanza 9102 and a susceptible cultivar Shiyouhong 4,open-access literature (PMC6835129),Shiyouhong 4 0.50; A. chacoense 0.25; Fushan landrace (Liangjiashanzhuang) 0.12; Shitouqi 0.12
+Yuanza 9102,Baisha 1016,A. chacoense,3,2,,"bred by Henan Academy of Agriculture Science from cross between Baisha 1016 × A. chacoense (a wild species), and released in 2005","Peanut Genome Resource, cultivar pages",A. chacoense 0.50; Fushan landrace (Liangjiashanzhuang) 0.25; Shitouqi 0.25
+Yuexuan 58,,,0,1,yes,,named as a parent only,
+Yueyou 18,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yueyou 320-14,,,0,1,yes,,named as a parent only,
+Yueyou 7,,,0,1,yes,,named as a parent only,
+Yueyou 7 × Guihua 26,Yueyou 7,Guihua 26,1,1,,,"Peanut Genome Resource, cultivar pages",Yueyou 7 0.50; Guihua 26 0.50
+ZH05,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhonghua 10,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhonghua 16,8130,Zhonghua 5,1,0,,"from cross between 8130 × Zhonghua 5, and released in 2009","Peanut Genome Resource, cultivar pages",8130 0.50; Zhonghua 5 0.50
+Zhonghua 21,Yuanza 9102,Zhonghua 5,4,0,,Zhonghua 21 derived from the cross between Yuanza 9102 and a susceptible cultivar Zhonghua 5,open-access literature (PMC6835129),Zhonghua 5 0.50; A. chacoense 0.25; Fushan landrace (Liangjiashanzhuang) 0.12; Shitouqi 0.12
+Zhonghua 5,,,0,2,yes,,mapping parent in QTL records; parentage not recorded,
+Zhonghua 6,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhongkaihua 12,Yueyou 7 × Guihua 26,Zhongkaihua 4 × Zhongkaihua 2,2,0,,"from cross between (yueyou 7 and Guihua 26) F4 × (Zhongkaihua 4 and Zhongkaihua 2), released in 2013","Peanut Genome Resource, cultivar pages",Zhongkaihua 2 0.25; Zhongkaihua 4 0.25; Yueyou 7 0.25; Guihua 26 0.25
+Zhongkaihua 2,,,0,1,yes,,named as a parent only,
+Zhongkaihua 4,,,0,1,yes,,named as a parent only,
+Zhongkaihua 4 × Zhongkaihua 2,Zhongkaihua 4,Zhongkaihua 2,1,1,,,"Peanut Genome Resource, cultivar pages",Zhongkaihua 2 0.50; Zhongkaihua 4 0.50

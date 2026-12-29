@@ -25,6 +25,7 @@ import AdvancedSearch from './pages/AdvancedSearch'
 import SyntenySearch from './pages/SyntenySearch'
 import ManhattanPage from './pages/ManhattanPage'
 import Credits from './pages/Credits'
+import PedigreePage from './pages/PedigreePage'
 import PublicationsPage from './pages/PublicationsPage'
 import LinkageMapsPage from './pages/LinkageMapsPage'
 import NewsPage from './pages/NewsPage'
@@ -42,6 +43,7 @@ export default function App() {
         <Route path="/data" element={<DataIndex />} />
         <Route path="/downloads" element={<DownloadsPage />} />
         <Route path="/expression" element={<ExpressionPage />} />
+        <Route path="/pedigree" element={<PedigreePage />} />
         <Route path="/convert" element={<ConvertPage />} />
         <Route path="/data/qtl" element={<QTLPage />} />
         <Route path="/data/multi-trait" element={<MultiTraitQTLPage />} />

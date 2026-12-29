@@ -6,9 +6,10 @@ PeanutQTLdb is part of the [PlantQTLdb consortium](https://chibba.agtec.uga.edu/
 
 ## Contents
 
-- 2,858 QTL and GWAS records from published studies and PeanutBase
+- 5,162 QTL and GWAS records from 118 studies, read from published tables and PeanutBase
+- Parentage of 605 named peanut lines, with a pedigree viewer
 - 119 published meta-QTL
-- Cloned genes, genetic maps, gene expression in 22 tissues, and links to synteny in PGDD 2.0
+- Cloned genes, 25 genetic maps, gene expression in 22 tissues, and links to synteny in PGDD 2.0
 
 Each record names its source and states how its position was obtained. Records labelled "Literature (auto)" were read from papers automatically and have not been checked by hand.
 

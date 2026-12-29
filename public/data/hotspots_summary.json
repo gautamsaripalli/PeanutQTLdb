@@ -3,16 +3,19 @@
  "n_windows": 2551,
  "n_perm": 1000,
  "fdr": 0.01,
- "threshold_studies": 6,
- "records_placed": 1637,
- "studies_placed": 45,
- "n_sig_windows": 1,
- "n_hotspots": 1,
- "genome_fraction": 0.0004,
- "fraction_records_in_hotspots": 0.009,
- "null_mean": 0.419,
- "null_p99": 2.0,
+ "threshold_studies": 7,
+ "records_placed": 2623,
+ "studies_placed": 64,
+ "n_sig_windows": 4,
+ "n_hotspots": 4,
+ "genome_fraction": 0.0016,
+ "fraction_records_in_hotspots": 0.028,
+ "null_mean": 0.749,
+ "null_p99": 3.0,
  "by_chromosome": {
-  "A05": 1
+  "B09": 1,
+  "A05": 1,
+  "A07": 1,
+  "B07": 1
  }
 }

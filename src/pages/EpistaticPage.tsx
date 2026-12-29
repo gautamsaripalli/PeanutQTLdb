@@ -3,7 +3,6 @@ import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
 import GlossaryHeader from '../components/GlossaryHeader'
-import MarkerCell from '../components/MarkerCell'
 import { useCSV } from '../lib/useCSV'
 import { EpistaticRecord } from '../lib/types'
 import { referenceUrl } from '../lib/externalLinks'
@@ -15,13 +14,10 @@ export const columns: ColumnDef<EpistaticRecord, any>[] = [
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },
   { accessorKey: 'qtl1', header: () => <GlossaryHeader label="QTL 1" term="epistatic" /> },
   { accessorKey: 'chromosome1', header: () => <GlossaryHeader label="Chr 1" term="chromosome" /> },
-  { accessorKey: 'position_interval1', header: () => <GlossaryHeader label="Pos 1" term="position_interval" /> },
-  { accessorKey: 'markers1', header: () => <GlossaryHeader label="Markers 1" term="associated_markers" />, cell: ({ row }) => <MarkerCell value={row.original.markers1} chromosome={row.original.chromosome1} /> },
   { accessorKey: 'qtl2', header: () => <GlossaryHeader label="QTL 2" term="epistatic" /> },
   { accessorKey: 'chromosome2', header: () => <GlossaryHeader label="Chr 2" term="chromosome" /> },
-  { accessorKey: 'position_interval2', header: () => <GlossaryHeader label="Pos 2" term="position_interval" /> },
-  { accessorKey: 'markers2', header: () => <GlossaryHeader label="Markers 2" term="associated_markers" />, cell: ({ row }) => <MarkerCell value={row.original.markers2} chromosome={row.original.chromosome2} /> },
-  { accessorKey: 'lod', header: () => <GlossaryHeader label="LOD" term="lod" /> },
+  { accessorKey: 'environment', header: 'Environment' },
+  { accessorKey: 'p_value', header: 'P' },
   { accessorKey: 'pve', header: () => <GlossaryHeader label="PVE / R²" term="pve" /> },
   { accessorKey: 'method', header: () => <GlossaryHeader label="Method" term="method" /> },
   {
@@ -41,7 +37,7 @@ export default function EpistaticPage() {
       <PageHero
         eyebrow="Data"
         title="Epistatic QTL"
-        subtitle="QTL × QTL interactions reported in the literature."
+        subtitle="Tests of whether two plant-height QTL act together, in 46 QTL pairs over three years. Two have P < 0.05, about as many as chance alone would give, so there is no clear sign of interaction."
         variant="side"
       />
       <AsyncBoundary loading={loading} error={error}>

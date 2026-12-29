@@ -13,12 +13,12 @@ html { font-size: 16px; }
 
 html, body, #root { height: 100%; }
 html, body { overflow-x: clip; }
-body { font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; background: #f5f7f9; color: #232c36; -webkit-font-smoothing: antialiased; }
-h1, h2, h3 { letter-spacing: -0.015em; }
+body { font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif; background: #ffffff; color: #232c36; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: 'Bricolage Grotesque', ui-sans-serif, sans-serif; letter-spacing: -0.015em; }
 
 /* Kept for framework compatibility: a very light page-header wash. */
-.hero-grain { background-image: linear-gradient(180deg, #effaf3 0%, #ffffff 100%); }
-::selection { background: #b1e6c6; color: #141a21; }
+.hero-grain { background-image: linear-gradient(180deg, #fdf3ef 0%, #ffffff 100%); }
+::selection { background: #f3c2b1; color: #141a21; }
 
 .dark { color: #eef3f0; }
 
@@ -67,3 +67,9 @@ h1, h2, h3 { letter-spacing: -0.015em; }
 .hero-drift { animation: hero-drift 9s cubic-bezier(.2, .7, .3, 1) both; }
 .hero-rise { animation: hero-rise .7s cubic-bezier(.2, .8, .3, 1) both; }
 @media (prefers-reduced-motion: reduce) { .hero-drift, .hero-rise { animation: none; } }
+
+/* Home: sky above the soil line, clay below it, across the whole width. */
+@media (min-width: 1024px) { .soil-line { background: linear-gradient(#e6eff0 0 400px, #8a3a20 400px 403px, #5a2516 403px); } }
+@keyframes sway { from { transform: rotate(-.7deg); } to { transform: rotate(.7deg); } }
+.plant-sway { transform-origin: 380px 402px; animation: sway 5s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .plant-sway { animation: none; } }

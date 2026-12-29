@@ -1,215 +1,222 @@
 {
- "n_edges": 111,
- "n_rows_source": 77,
+ "n_edges": 903,
+ "n_rows_source": 524,
  "resolved": {
-  "open-access literature (PMC12807293)": 25,
-  "Cultivar and germplasm registration abstracts (Crossref)": 20,
-  "open-access literature (PMC4457858)": 11,
-  "open-access literature (PMC13119915)": 5
+  "open-access literature (PMC6904303)": 328,
+  "open-access literature (PMC11217502)": 29,
+  "open-access literature (PMC12807293)": 26,
+  "open-access literature (PMC12771853)": 15,
+  "Peanut Genome Resource, cultivar pages": 12,
+  "open-access literature (PMC4457858)": 9,
+  "open-access literature (PMC10128977)": 6,
+  "open-access literature (PMC9372547)": 5
  },
- "n_reported_both": 61,
- "n_unresolved": 80,
- "n_founders_labelled": 80,
- "max_generations": 4,
- "mean_generations": 0.67,
+ "n_reported_both": 467,
+ "n_unresolved": 297,
+ "n_founders_labelled": 297,
+ "max_generations": 6,
+ "mean_generations": 1.33,
  "n_genotyped": 0,
  "groups": [
   [
    "Cultivar or line",
-   127
+   563
   ],
   [
    "Named as a parent only",
-   14
+   42
+  ],
+  [
+   "Unnamed cross inside a pedigree",
+   159
   ]
  ],
  "decades": [],
  "top_founders": [
   {
+   "founder": "Robut 33-1",
+   "summed": 36.69,
+   "lines": 121,
+   "mean": 0.048
+  },
+  {
+   "founder": "Chico",
+   "summed": 23.56,
+   "lines": 86,
+   "mean": 0.0308
+  },
+  {
+   "founder": "EC 94943",
+   "summed": 20.06,
+   "lines": 57,
+   "mean": 0.0263
+  },
+  {
+   "founder": "TMV 10",
+   "summed": 8.44,
+   "lines": 42,
+   "mean": 0.011
+  },
+  {
+   "founder": "M 13",
+   "summed": 8.38,
+   "lines": 18,
+   "mean": 0.011
+  },
+  {
    "founder": "Southern Runner",
-   "summed": 6.44,
-   "lines": 23,
-   "mean": 0.0457
+   "summed": 8.25,
+   "lines": 29,
+   "mean": 0.0108
+  },
+  {
+   "founder": "Dh. 3-20",
+   "summed": 7.44,
+   "lines": 35,
+   "mean": 0.0097
+  },
+  {
+   "founder": "NC Ac 343",
+   "summed": 7.36,
+   "lines": 30,
+   "mean": 0.0096
   },
   {
    "founder": "Sunbelt Runner",
-   "summed": 4.94,
+   "summed": 7.0,
+   "lines": 28,
+   "mean": 0.0092
+  },
+  {
+   "founder": "TG 26",
+   "summed": 6.0,
+   "lines": 14,
+   "mean": 0.0079
+  },
+  {
+   "founder": "CS 9",
+   "summed": 5.25,
+   "lines": 20,
+   "mean": 0.0069
+  },
+  {
+   "founder": "Ah 4354",
+   "summed": 5.25,
+   "lines": 26,
+   "mean": 0.0069
+  },
+  {
+   "founder": "TG 2E",
+   "summed": 5.25,
+   "lines": 22,
+   "mean": 0.0069
+  },
+  {
+   "founder": "Ah 4213",
+   "summed": 5.12,
+   "lines": 25,
+   "mean": 0.0067
+  },
+  {
+   "founder": "CS 29",
+   "summed": 5.12,
+   "lines": 17,
+   "mean": 0.0067
+  },
+  {
+   "founder": "TGE 1",
+   "summed": 5.0,
+   "lines": 19,
+   "mean": 0.0065
+  },
+  {
+   "founder": "Selection from TGE 2",
+   "summed": 5.0,
+   "lines": 19,
+   "mean": 0.0065
+  },
+  {
+   "founder": "Ah 65",
+   "summed": 4.81,
+   "lines": 20,
+   "mean": 0.0063
+  },
+  {
+   "founder": "NC Ac 1107",
+   "summed": 4.69,
+   "lines": 20,
+   "mean": 0.0061
+  },
+  {
+   "founder": "NC Ac 2214",
+   "summed": 4.62,
    "lines": 21,
-   "mean": 0.035
+   "mean": 0.0061
   },
   {
-   "founder": "GA\u2010T2636M",
-   "summed": 2.75,
-   "lines": 9,
-   "mean": 0.0195
+   "founder": "NC Ac 1705",
+   "summed": 4.56,
+   "lines": 32,
+   "mean": 0.006
   },
   {
-   "founder": "C-99R",
-   "summed": 2.5,
-   "lines": 6,
-   "mean": 0.0177
+   "founder": "NC Ac 17090",
+   "summed": 4.25,
+   "lines": 17,
+   "mean": 0.0056
   },
   {
-   "founder": "Florida-07",
-   "summed": 2.5,
-   "lines": 4,
-   "mean": 0.0177
+   "founder": "ICGS 21",
+   "summed": 4.0,
+   "lines": 20,
+   "mean": 0.0052
   },
   {
-   "founder": "Tifguard",
-   "summed": 2.5,
-   "lines": 5,
-   "mean": 0.0177
+   "founder": "CS 16",
+   "summed": 3.88,
+   "lines": 22,
+   "mean": 0.0051
   },
   {
-   "founder": "Virginia Bunch",
-   "summed": 2.0,
-   "lines": 2,
-   "mean": 0.0142
-  },
-  {
-   "founder": "Southeastern Runner",
-   "summed": 1.5,
-   "lines": 2,
-   "mean": 0.0106
-  },
-  {
-   "founder": "PI 203395",
-   "summed": 1.38,
-   "lines": 6,
-   "mean": 0.0098
-  },
-  {
-   "founder": "Georgia Green/GA 942004",
-   "summed": 1.25,
-   "lines": 4,
-   "mean": 0.0089
-  },
-  {
-   "founder": "Red River Runner",
-   "summed": 1.0,
-   "lines": 2,
-   "mean": 0.0071
-  },
-  {
-   "founder": "ICGV86011",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "C76-16",
-   "summed": 1.0,
-   "lines": 2,
-   "mean": 0.0071
-  },
-  {
-   "founder": "Col. No. 146",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "Small Spanish",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "EC 95953",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "Colorado Manfredi",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "Virginia Runner G",
-   "summed": 1.0,
-   "lines": 1,
-   "mean": 0.0071
-  },
-  {
-   "founder": "GA\u2010C330A",
-   "summed": 0.75,
-   "lines": 2,
-   "mean": 0.0053
-  },
-  {
-   "founder": "VA\u2010C 92R",
-   "summed": 0.75,
-   "lines": 2,
-   "mean": 0.0053
-  },
-  {
-   "founder": "GA 942010",
-   "summed": 0.75,
-   "lines": 2,
-   "mean": 0.0053
-  },
-  {
-   "founder": "New Mexico Valencia A",
-   "summed": 0.75,
-   "lines": 2,
-   "mean": 0.0053
-  },
-  {
-   "founder": "Florunner (comp. line)",
-   "summed": 0.75,
-   "lines": 2,
-   "mean": 0.0053
-  },
-  {
-   "founder": "Georganic",
-   "summed": 0.5,
-   "lines": 1,
-   "mean": 0.0035
-  },
-  {
-   "founder": "RG 1",
-   "summed": 0.5,
-   "lines": 1,
-   "mean": 0.0035
+   "founder": "Chalimbana",
+   "summed": 3.75,
+   "lines": 13,
+   "mean": 0.0049
   }
  ],
  "check_terminal_nodes": {
-  "n_lines": 141,
+  "n_lines": 764,
   "recall": 1.0,
-  "n_complete": 61,
+  "n_complete": 467,
   "note": "every name mentioned as a parent is also listed as a line"
  },
  "river_founders": [
+  "Robut 33-1",
+  "Chico",
+  "EC 94943",
+  "TMV 10",
+  "M 13",
   "Southern Runner",
+  "Dh. 3-20",
+  "NC Ac 343",
   "Sunbelt Runner",
-  "GA\u2010T2636M",
-  "C-99R",
-  "Florida-07",
-  "Tifguard",
-  "Virginia Bunch",
-  "Southeastern Runner",
-  "PI 203395",
-  "Georgia Green/GA 942004"
+  "TG 26"
  ],
  "genotyped_by_decade": [],
- "n_conflicting_rows": 1,
+ "n_conflicting_rows": 0,
  "n_cycles_dropped": 0,
  "n_aliases": 0,
- "n_lines": 141,
- "n_with_both_parents": 61,
- "n_founders": 80,
- "deepest_generation": 4,
- "n_conflicts": 1,
+ "n_lines": 764,
+ "n_with_both_parents": 467,
+ "n_founders": 297,
+ "deepest_generation": 6,
+ "n_conflicts": 0,
  "n_in_cycle": 0,
  "lines_in_cycle": [],
  "by_source": {
-  "Cultivar and germplasm registration abstracts (Crossref)": 20,
-  "open-access literature": 41,
-  "mapping parents in QTL records": 16
+  "open-access literature": 467,
+  "mapping parents in QTL records": 57
  },
- "provenance": "Cultivar and germplasm registration abstracts (Crossref) \u00b7 open-access literature \u00b7 mapping parents in QTL records",
- "source": "Cultivar and germplasm registration abstracts (Crossref) \u00b7 open-access literature \u00b7 mapping parents in QTL records"
+ "provenance": "open-access literature \u00b7 mapping parents in QTL records",
+ "source": "open-access literature \u00b7 mapping parents in QTL records"
 }

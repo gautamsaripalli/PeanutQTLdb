@@ -11,8 +11,8 @@ export default function Credits() {
           <li><strong>PeanutBase</strong> QTL, GWAS, genetic maps and marker positions, from the LegumeInfo / PeanutBase datastore
             (<a className="underline" href="https://data.legumeinfo.org/Arachis/hypogaea/" target="_blank" rel="noreferrer">data.legumeinfo.org/Arachis/hypogaea</a>). Each record links to its datastore collection.</li>
           <li><strong>Published meta-QTL analyses</strong>: Lu Q et al. (2018) BMC Genomics, doi:10.1186/s12864-018-5288-3; Sahu A et al. (2025) Frontiers in Plant Science, doi:10.3389/fpls.2025.1539641.</li>
-          <li><strong>PeanutGR</strong> (Peanut Genome Resource, Fujian Agriculture and Forestry University): genetic maps and marker primer sets
-            (<a className="underline" href="http://peanutgr.fafu.edu.cn/Maps_traits.php" target="_blank" rel="noreferrer">peanutgr.fafu.edu.cn</a>).</li>
+          <li><strong>PeanutGR</strong> (Peanut Genome Resource, Fujian Agriculture and Forestry University): eleven genetic maps, marker primer sets and the parentage of nine Chinese cultivars
+            (<a className="underline" href="https://pgr.itps.ncku.edu.tw/mapbrowse.php" target="_blank" rel="noreferrer">pgr.itps.ncku.edu.tw</a>).</li>
           <li><strong>Genome and annotation</strong>: Tifrunner gnm2 and the gnm2.ann2 gene models, and Tifrunner gnm1 for coordinate conversion, from the LegumeInfo datastore.</li>
           <li><strong>Expression</strong>: Clevenger J et al. (2016) A developmental transcriptome map for allotetraploid <em>Arachis hypogaea</em>. Frontiers in Plant Science 7, doi:10.3389/fpls.2016.01446 (gnm2.ann2 TPM via the LegumeInfo datastore).</li>
           <li><strong>Synteny</strong>: collinear blocks from <a className="underline" href="https://chibba.agtec.uga.edu/" target="_blank" rel="noreferrer">PGDD 2.0</a>.</li>

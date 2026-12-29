@@ -31,6 +31,7 @@ export const TRAIT_RULES_EXPR: Partial<Record<TraitCategory, Rule>> = {
   'Seed protein and nutrition': { tissues: ['seed'], keywords: /\b(seed storage|cupin|globulin|vicilin|legumin|arachin|conarachin|amino acid transporter|sucrose|SWEET|tocopherol|zinc|iron|ferritin|metal transporter)/i, why: 'storage compounds accumulate in the developing seed' },
   'Pod and seed appearance': { tissues: ['seed', 'pod'], keywords: /\b(chalcone|flavonoid|anthocyanin|dihydroflavonol|flavanone|MYB|bHLH|WD40|proanthocyanidin|testa|seed coat|dormancy|ABA)/i, why: 'testa colour and dormancy are set in the seed' },
   'Fungal disease resistance': { tissues: ['leaf', 'root'], keywords: DISEASE, why: 'leaf spots and rust on leaves; stem and pod rots below ground' },
+  'Bacterial wilt resistance': { tissues: ['root', 'leaf'], keywords: DISEASE, why: 'Ralstonia enters through the roots and blocks the stem' },
   'Viral disease resistance': { tissues: ['leaf'], keywords: DISEASE, why: 'TSWV and other viruses infect leaves' },
   'Pest and nematode resistance': { tissues: ['root', 'leaf'], keywords: /\b(NB-ARC|disease resistance|receptor-like kinase|LRR|protease inhibitor|lectin|jasmon|lipoxygenase|terpene synthase|chitinase)/i, why: 'root-knot nematodes infect roots; insects feed on leaves' },
   'Aflatoxin and seed contamination': { tissues: ['seed', 'pod'], keywords: /\b(lipoxygenase|chitinase|pathogenesis-related|defensin|NB-ARC|WRKY|peroxidase|stilbene|resveratrol)/i, why: 'Aspergillus invades pods and seeds' },

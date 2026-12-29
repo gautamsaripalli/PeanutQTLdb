@@ -87,7 +87,7 @@ export default function LinkageMapsPage() {
       <PageHero
         eyebrow="Data"
         title="Genetic & linkage maps"
-        subtitle="The PeanutBase genetic maps behind the mapped QTL, with every marker position: the consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies. QTL given only in cM were placed on Arahy.gnm2 through these maps."
+        subtitle="Twenty-five published genetic maps with every marker position, from PeanutBase and the Peanut Genome Resource: consensus maps and the maps of single populations. Many QTL are published only in cM or by flanking markers, and these maps show where they lie."
         variant="side"
       />
 

@@ -25,17 +25,17 @@ export const SPECIES = {
   centromereNote: 'Centromere positions are not drawn to scale (placeholder at mid-chromosome).',
   /** Allotetraploid: A subgenome (A. duranensis-derived) and B subgenome (A. ipaensis-derived). */
   subgenomes: ['A', 'B'] as string[],
-  traitCategories: ['Yield and pod traits', 'Seed size and weight', 'Oil and fatty acids', 'Seed protein and nutrition', 'Pod and seed appearance', 'Fungal disease resistance', 'Viral disease resistance', 'Pest and nematode resistance', 'Aflatoxin and seed contamination', 'Abiotic stress tolerance', 'Phenology and maturity', 'Plant architecture', 'Physiology', 'Other'] as const,
-  traitColors: {'Yield and pod traits': '#2e7d32', 'Seed size and weight': '#c9973f', 'Oil and fatty acids': '#d4a017', 'Seed protein and nutrition': '#a16207', 'Pod and seed appearance': '#8d6e63', 'Fungal disease resistance': '#c62828', 'Viral disease resistance': '#7cb342', 'Pest and nematode resistance': '#ef6c00', 'Aflatoxin and seed contamination': '#7b1fa2', 'Abiotic stress tolerance': '#0e7490', 'Phenology and maturity': '#0f9178', 'Plant architecture': '#a05a2c', 'Physiology': '#5e35b1', 'Other': '#94a3b8'} as Record<string, string>,
+  traitCategories: ['Yield and pod traits', 'Seed size and weight', 'Oil and fatty acids', 'Seed protein and nutrition', 'Pod and seed appearance', 'Fungal disease resistance', 'Viral disease resistance', 'Bacterial wilt resistance', 'Pest and nematode resistance', 'Aflatoxin and seed contamination', 'Abiotic stress tolerance', 'Phenology and maturity', 'Plant architecture', 'Physiology', 'Other'] as const,
+  traitColors: {'Yield and pod traits': '#2e7d32', 'Seed size and weight': '#c9973f', 'Oil and fatty acids': '#d4a017', 'Seed protein and nutrition': '#a16207', 'Pod and seed appearance': '#8d6e63', 'Fungal disease resistance': '#c62828', 'Viral disease resistance': '#7cb342', 'Bacterial wilt resistance': '#ad1457', 'Pest and nematode resistance': '#ef6c00', 'Aflatoxin and seed contamination': '#7b1fa2', 'Abiotic stress tolerance': '#0e7490', 'Phenology and maturity': '#0f9178', 'Plant architecture': '#a05a2c', 'Physiology': '#5e35b1', 'Other': '#94a3b8'} as Record<string, string>,
   traitClasses: {
     'Yield and seed': ['Yield and pod traits', 'Seed size and weight', 'Pod and seed appearance'],
     'Seed quality': ['Oil and fatty acids', 'Seed protein and nutrition', 'Aflatoxin and seed contamination'],
-    'Biotic stress': ['Fungal disease resistance', 'Viral disease resistance', 'Pest and nematode resistance'],
+    'Biotic stress': ['Fungal disease resistance', 'Viral disease resistance', 'Bacterial wilt resistance', 'Pest and nematode resistance'],
     'Abiotic stress': ['Abiotic stress tolerance'],
     'Development and architecture': ['Phenology and maturity', 'Plant architecture', 'Physiology'],
     Others: ['Other'],
   } as Record<string, string[]>,
-  traitTissue: {'Yield and pod traits': 'pod', 'Seed size and weight': 'seed', 'Oil and fatty acids': 'seed', 'Seed protein and nutrition': 'seed', 'Pod and seed appearance': 'pod', 'Fungal disease resistance': 'leaf', 'Viral disease resistance': 'leaf', 'Pest and nematode resistance': 'root', 'Aflatoxin and seed contamination': 'seed', 'Abiotic stress tolerance': 'leaf', 'Phenology and maturity': 'flower', 'Plant architecture': 'shoot', 'Physiology': 'leaf', 'Other': 'leaf'} as Record<string, string>,
+  traitTissue: {'Yield and pod traits': 'pod', 'Seed size and weight': 'seed', 'Oil and fatty acids': 'seed', 'Seed protein and nutrition': 'seed', 'Pod and seed appearance': 'pod', 'Fungal disease resistance': 'leaf', 'Viral disease resistance': 'leaf', 'Bacterial wilt resistance': 'root', 'Pest and nematode resistance': 'root', 'Aflatoxin and seed contamination': 'seed', 'Abiotic stress tolerance': 'leaf', 'Phenology and maturity': 'flower', 'Plant architecture': 'shoot', 'Physiology': 'leaf', 'Other': 'leaf'} as Record<string, string>,
   geneId: /^Ah\d{2}g\d{6}$/,
   pgdd: {
     url: 'https://chibba.agtec.uga.edu',

@@ -77,6 +77,8 @@ export interface EpistaticRecord {
   chromosome2: string
   position_interval2?: string
   markers2?: string
+  environment?: string
+  p_value?: string
   lod?: string
   pve?: number | string
   reference?: string
