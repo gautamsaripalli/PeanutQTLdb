@@ -26,8 +26,8 @@ jobs:
       - run: npm ci
       - name: Build
         env:
-          # Project page at https://ank-man.github.io/RiceQTLdb/.
-          VITE_BASE: /RiceQTLdb/
+          # Project page at https://gautamsaripalli.github.io/PeanutQTLdb/.
+          VITE_BASE: /PeanutQTLdb/
         run: npm run build
       - name: SPA fallback (copy index.html -> 404.html)
         run: cp dist/index.html dist/404.html
