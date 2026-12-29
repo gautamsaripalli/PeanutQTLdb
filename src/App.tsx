@@ -28,6 +28,7 @@ import Credits from './pages/Credits'
 import PedigreePage from './pages/PedigreePage'
 import PublicationsPage from './pages/PublicationsPage'
 import LinkageMapsPage from './pages/LinkageMapsPage'
+import MarkersPage from './pages/MarkersPage'
 import NewsPage from './pages/NewsPage'
 import NotFound from './pages/NotFound'
 
@@ -54,6 +55,7 @@ export default function App() {
         <Route path="/hotspots" element={<HotspotsPage />} />
         <Route path="/map" element={<Map />} />
         <Route path="/data/linkage-maps" element={<LinkageMapsPage />} />
+        <Route path="/data/markers" element={<MarkersPage />} />
         <Route path="/data/epistatic" element={<EpistaticPage />} />
         <Route path="/data/candidate-genes" element={<CandidateGenesPage />} />
         <Route path="/data/cloned-genes" element={<ClonedGenesPage />} />
