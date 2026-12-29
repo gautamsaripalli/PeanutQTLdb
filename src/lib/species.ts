@@ -38,6 +38,10 @@ export const SPECIES = {
   traitTissue: {'Yield and pod traits': 'pod', 'Seed size and weight': 'seed', 'Oil and fatty acids': 'seed', 'Seed protein and nutrition': 'seed', 'Pod and seed appearance': 'pod', 'Fungal disease resistance': 'leaf', 'Viral disease resistance': 'leaf', 'Bacterial wilt resistance': 'root', 'Pest and nematode resistance': 'root', 'Aflatoxin and seed contamination': 'seed', 'Abiotic stress tolerance': 'leaf', 'Phenology and maturity': 'flower', 'Plant architecture': 'shoot', 'Physiology': 'leaf', 'Other': 'leaf'} as Record<string, string>,
   geneId: /^Ah\d{2}g\d{6}$/,
   pgdd: {
+    /** Genomes offered in synteny search, each with an example gene that has a match. */
+    syntenyGenomes: [["Aradu", "Arachis duranensis (A genome)", "Ad_v2.0_11151"], ["Araip", "Arachis ipaensis (B genome)", "Ai_v2.0_12587"], ["Aste", "Arachis stenosperma", "LOC130947433"], ["Vun", "Cowpea", "VuZN016.03G204500"], ["Cca", "Pigeonpea", "Cc_v2.0_08826"], ["Gsoj", "Wild soybean", "Gso_yesheng71_07G019360"], ["Ath", "Arabidopsis thaliana", "Col-CEN_02G030180"]] as [string, string, string][],
+    /** True when the gene pairs are tables on this site (public/data/synteny) instead of live PGDD queries. */
+    pairTables: true,
     url: 'https://chibba.agtec.uga.edu',
     code: 'AhypTifrunner2',
     locus: (gene: string) => `AhypTifrunner2_arahy.Tifrunner.gnm2.ann2.${gene}.1`,

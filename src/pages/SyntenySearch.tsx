@@ -1,3 +1,4 @@
+import { SPECIES } from '../lib/species'
 import { FormEvent, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Loader2, Search } from 'lucide-react'
@@ -5,26 +6,19 @@ import PageHero from '../components/PageHero'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 import { findGenes, recordRegion, GeneExpr } from '../lib/expression'
-import { PGDD, pgddBlocks, PgddBlock } from '../lib/externalLinks'
+import { PGDD, PgddBlock, fromPgdd, loadPgdd, pgddBlocks } from '../lib/externalLinks'
+import { pairBlocks } from '../lib/syntenyPairs'
 
-// Legume and other genomes in PGDD 2.0 with collinearity to Arahy.gnm2; the code is PGDD's genome prefix.
-const GENOMES: [string, string, string][] = [
-  ['Adur', 'Arachis duranensis (A-genome progenitor)', ''],
-  ['Aipa', 'Arachis ipaensis (B-genome progenitor)', ''],
-  ['Amon', 'Arachis monticola (wild tetraploid)', ''],
-  ['Aste', 'Arachis stenosperma', ''],
-  ['AcarK10017', 'Arachis cardenasii', ''],
-  ['AbatFigshare21', 'Arachis batizocoi', ''],
-  ['AhypTifrunner', 'Tifrunner gnm1', ''],
-  ['AhypTifrunner2', 'Peanut itself (find the homoeologous copy)', 'Ah05g391100'],
-]
+// Genomes in PGDD 2.0 with collinearity to this one; the code is PGDD's genome prefix.
+const EXAMPLE: Record<string, string> = Object.fromEntries(SPECIES.pgdd.syntenyGenomes.map(([c, , g]) => [c, g]))
+const GENOMES: [string, string, string][] = SPECIES.pgdd.syntenyGenomes.map(([c, n]) => [c, n.charAt(0).toUpperCase() + n.slice(1), EXAMPLE[c] ?? ''])
 const FLANKS = [[250_000, '± 250 kb'], [500_000, '± 500 kb'], [1_000_000, '± 1 Mb'], [2_000_000, '± 2 Mb']] as const
 
 type Hit = { gene: GeneExpr | null; partner: string; block: PgddBlock; nQtl: number; traits: [string, number][]; region: string }
 
 export default function SyntenySearch() {
   const qtl = useCSV<QTLRecord>('qtl.csv')
-  const [code, setCode] = useState('Adur')
+  const [code, setCode] = useState<string>(GENOMES[0][0])
   const [gene, setGene] = useState('')
   const [flank, setFlank] = useState<number>(1_000_000)
   const [busy, setBusy] = useState(false)
@@ -42,14 +36,20 @@ export default function SyntenySearch() {
     setBusy(true); setErr(''); setHits(null); setAsked(`${c}_${g}`)
     try {
       let res: { blocks: PgddBlock[] } | null = null
-      for (const id of [`${c}_${g}`, `${c}_${g}.1`]) {
-        try { const r = await pgddBlocks(id); if (r.blocks?.length) { res = r; break } } catch { /* try next form */ }
+      if (SPECIES.pgdd.pairTables) {
+        const blocks = await pairBlocks(c, g)
+        if (blocks.length) res = { blocks }
+      } else for (const id of [`${c}_${g}`, `${c}_${g}.1`, `${c}_${g}.2`, `${c}_${g}.1.v3.1`, `${c}_${g}.1.v1.2`, g]) {
+        try { const r = await pgddBlocks(id); if (r.blocks?.some((b) => b.partner_species_code === SPECIES.pgdd.code)) { res = r; break } if (r.blocks?.length) res = r } catch { /* try next form */ }
       }
       if (!res) { setErr(`PGDD 2.0 has no collinear blocks for ${c}_${g}. Check the gene id (as PGDD writes it) or try another genome.`); return }
-      const own = res.blocks.filter((b) => b.partner_species_code === 'AhypTifrunner2' && b.partner_gene)
-      if (!own.length) { setErr('The gene is in PGDD 2.0, but no collinear peanut block contains it.'); return }
-      const genes = await findGenes(own.map((b) => b.partner_gene!))
-      setHits(own.map((b, i) => {
+      await loadPgdd()
+      const codes: string[] = [SPECIES.pgdd.code]
+      const seen = new Set<string>()
+      const here = res.blocks.filter((b) => codes.includes(b.partner_species_code) && b.partner_gene && !seen.has(fromPgdd(b.partner_gene)) && seen.add(fromPgdd(b.partner_gene)))
+      if (!here.length) { setErr('The gene is in PGDD 2.0, but no collinear peanut block contains it.'); return }
+      const genes = await findGenes(here.map((b) => fromPgdd(b.partner_gene!)))
+      setHits(here.map((b, i) => {
         const gx = genes[i].gene
         let nQtl = 0
         const t = new Map<string, number>()
@@ -61,7 +61,7 @@ export default function SyntenySearch() {
             if (reg!.chr === gx.chr && reg!.start < z && reg!.end > a) { nQtl++; t.set(r.trait, (t.get(r.trait) ?? 0) + 1) }
           }
         }
-        return { gene: gx, partner: b.partner_gene!.replace(/^AhypTifrunner2_/, '').replace(/^arahy\.Tifrunner\.gnm2\.ann2\./, '').replace(/\.\d+$/, ''), block: b, nQtl, region,
+        return { gene: gx, partner: fromPgdd(b.partner_gene!), block: b, nQtl, region,
                  traits: [...t.entries()].sort((x, y) => y[1] - x[1]).slice(0, 6) }
       }))
     } catch {
@@ -113,7 +113,7 @@ export default function SyntenySearch() {
                   <div>
                     <div className="font-mono text-lg font-semibold text-wheat-900">{h.partner}</div>
                     <div className="text-sm text-wheat-500">
-                      {h.gene ? `${h.gene.chr}:${h.gene.start.toLocaleString()}-${h.gene.end.toLocaleString()}` : 'position not in the a4 annotation'}
+                      {h.gene ? `${h.gene.chr}:${h.gene.start.toLocaleString()}-${h.gene.end.toLocaleString()}` : 'position not in the annotation'}
                       {' · '}block of {h.block.anchors.toLocaleString()} collinear gene pairs
                     </div>
                   </div>
