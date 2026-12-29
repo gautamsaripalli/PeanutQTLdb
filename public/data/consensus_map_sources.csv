@@ -1,0 +1,25 @@
+map,role,groups,groups_used,markers,anchors,added,loo_median_cM,loo_p90_cM
+PGR_Consensus2013,framework,20,20,2827,,,,
+PGR_TF6,projected,20,10,1447,453,6,0.37,1.78
+Tifrunner_x_GT-C20.map.Agarwal_Clevenger_2018,projected,20,18,8883,336,7443,0.31,2.38
+PGR_NYF2,projected,19,13,326,157,22,0.84,2.87
+PGR_1218SSR,projected,20,8,1218,126,272,0.87,4.34
+PGR_Zhonghua10_x_ICG12625_2016b,projected,20,17,644,234,284,0.47,4.56
+mixed.map.Sujay_Gowda_2012,projected,20,14,225,95,46,1.61,5.1
+PGR_TAG24_x_GPBD4_2012,projected,20,14,187,101,1,1.68,6.16
+TG26_x_GPBD4.map.Sujay_Gowda_2012,projected,23,14,181,100,1,2.95,8.04
+TAG24_x_GPBD4.map.Kolekar_Sujay_2016,left out: positions do not agree well enough,22,0,287,65,,3.37,
+PGR_Fleur11_BC1,projected,21,14,297,81,117,2.65,9.04
+PGR_SKF2,projected,21,5,1114,69,12,0.95,3.98
+TAG24_x_ICGV86031.map.Ravi_Vadez_2011,projected,22,12,191,61,26,1.87,6.3
+mixed.map.Gautami_Pandey_2012,projected,20,11,293,73,30,1.25,9.46
+VG9514_x_TAG24.map.Mondal_Hadapad_2014,projected,21,12,187,62,39,2.4,8.42
+Tifrunner_x_GT-C20.map.Wang_Penmetsa_2012,projected,22,10,323,53,86,2.64,8.89
+ICGS44_x_ICGS76.map.Gautami_Pandey_2012,projected,15,6,82,33,0,1.24,6.07
+PGR_ICGS76_x_CSMG84-1,projected,20,5,119,24,2,1.77,6.21
+Huayu28_x_P76.map.Hu_Zhang_2018,not linked: too few shared markers,20,0,2386,,,,
+SunOleic97R_x_NC94022.map.Qin_Feng_2012,not linked: too few shared markers,22,0,173,,,,
+TG26_x_GPBD4.map.Sarvamanga_Gowdaa_2011,not linked: too few shared markers,8,0,45,,,,
+Tifrunner_x_GT-C20.map.Qin_Feng_2012,not linked: too few shared markers,26,0,238,,,,
+PGR_267RIL,not linked: too few shared markers,20,0,7183,,,,
+PGR_314RIL,not linked: too few shared markers,20,0,5019,,,,

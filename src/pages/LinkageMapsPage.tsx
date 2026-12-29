@@ -4,6 +4,7 @@ import { GitBranch, Info, ExternalLink } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
+import ConsensusMap from '../components/ConsensusMap'
 import LinkageMapViewer, { MapLocus } from '../components/LinkageMapViewer'
 import { useCSV } from '../lib/useCSV'
 import { doiUrl } from '../lib/externalLinks'
@@ -87,9 +88,11 @@ export default function LinkageMapsPage() {
       <PageHero
         eyebrow="Data"
         title="Genetic & linkage maps"
-        subtitle="Twenty-five published genetic maps with every marker position, from PeanutBase and the Peanut Genome Resource: consensus maps and the maps of single populations. Many QTL are published only in cM or by flanking markers, and these maps show where they lie."
+        subtitle="Twenty-five published genetic maps with every marker position, from PeanutBase and the Peanut Genome Resource: consensus maps and the maps of single populations. Start with the consensus map, which joins them. Many QTL are published only in cM or by flanking markers, and these maps show where they lie."
         variant="side"
       />
+
+      <ConsensusMap species="Peanut" />
 
       <AsyncBoundary loading={maps.loading || loci.loading} error={maps.error ?? loci.error}>
         {maps.data.length === 0 ? (

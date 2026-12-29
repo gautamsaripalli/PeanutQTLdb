@@ -91,6 +91,24 @@
    "bytes": 6606
   },
   {
+   "group": "Genes and markers",
+   "title": "Peanut consensus genetic map",
+   "path": "consensus_map.csv",
+   "description": "Chromosome and cM of every marker, the number of maps that place it and which ones.",
+   "rows": 12001,
+   "columns": 7,
+   "bytes": 1023825
+  },
+  {
+   "group": "Genes and markers",
+   "title": "Maps in the consensus",
+   "path": "consensus_map_sources.csv",
+   "description": "Each published map, how it was used, the markers it shares and its typical error in cM.",
+   "rows": 24,
+   "columns": 9,
+   "bytes": 1710
+  },
+  {
    "group": "Gene expression",
    "title": "Gene expression atlas",
    "path": "gene_expression_atlas.csv.gz",
