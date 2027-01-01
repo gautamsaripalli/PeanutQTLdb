@@ -7,7 +7,7 @@
    "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Tifrunner gnm2 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
    "rows": 5493,
    "columns": 34,
-   "bytes": 2900799
+   "bytes": 2885094
   },
   {
    "group": "QTL and GWAS",
@@ -68,9 +68,9 @@
    "title": "Genes inside QTL (PGDD index)",
    "path": "pgdd_qtl_index.tsv.gz",
    "description": "One row per Tifrunner gnm2 gene x overlapping record (intervals up to 5 Mb), keyed by PGDD 2.0 gene id; the table PGDD locus pages use.",
-   "rows": 59847,
+   "rows": 60189,
    "columns": 11,
-   "bytes": 425704
+   "bytes": 428471
   },
   {
    "group": "Genes and markers",
@@ -79,7 +79,7 @@
    "description": "Tifrunner gnm2 genes named as candidates by the studies, with trait and record.",
    "rows": 135,
    "columns": 11,
-   "bytes": 36231
+   "bytes": 36180
   },
   {
    "group": "Genes and markers",
