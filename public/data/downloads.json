@@ -5,9 +5,9 @@
    "title": "QTL and GWAS associations",
    "path": "qtl.csv",
    "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Tifrunner gnm2 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
-   "rows": 5162,
+   "rows": 5493,
    "columns": 34,
-   "bytes": 2609666
+   "bytes": 2900799
   },
   {
    "group": "QTL and GWAS",
@@ -23,18 +23,18 @@
    "title": "Multi-trait loci within studies",
    "path": "multitrait_within_study.csv",
    "description": "Loci one study reported for two or more traits at the same markers or position.",
-   "rows": 163,
+   "rows": 169,
    "columns": 15,
-   "bytes": 67550
+   "bytes": 70120
   },
   {
    "group": "Analyses",
    "title": "Putative candidate genes by position",
    "path": "putative_candidates.csv.gz",
    "description": "Top-ranked genes (score >= 2 of 4: expression in trait tissues, tissue preference, annotation, reported candidate) inside every QTL and meta-QTL interval. Computed, not reported by the studies.",
-   "rows": 4912,
+   "rows": 5155,
    "columns": 11,
-   "bytes": 101172
+   "bytes": 104436
   },
   {
    "group": "Analyses",
@@ -43,7 +43,7 @@
    "description": "Regions where more independent studies map QTL than chance (1-Mb windows, permutation test, q < 0.01), with traits and genes.",
    "rows": 4,
    "columns": 21,
-   "bytes": 2134
+   "bytes": 2180
   },
   {
    "group": "Analyses",
@@ -52,7 +52,7 @@
    "description": "Independent studies, records and traits in every 1-Mb window of Tifrunner gnm2, with the permutation q-value.",
    "rows": 2551,
    "columns": 8,
-   "bytes": 97099
+   "bytes": 97045
   },
   {
    "group": "Analyses",
@@ -68,18 +68,18 @@
    "title": "Genes inside QTL (PGDD index)",
    "path": "pgdd_qtl_index.tsv.gz",
    "description": "One row per Tifrunner gnm2 gene x overlapping record (intervals up to 5 Mb), keyed by PGDD 2.0 gene id; the table PGDD locus pages use.",
-   "rows": 55203,
+   "rows": 59847,
    "columns": 11,
-   "bytes": 393023
+   "bytes": 425704
   },
   {
    "group": "Genes and markers",
    "title": "Reported candidate genes",
    "path": "candidate_genes.csv",
    "description": "Tifrunner gnm2 genes named as candidates by the studies, with trait and record.",
-   "rows": 130,
+   "rows": 135,
    "columns": 11,
-   "bytes": 34856
+   "bytes": 36231
   },
   {
    "group": "Genes and markers",
@@ -124,7 +124,7 @@
    "description": "Every study behind the records, plus the screened catalogue of peanut mapping papers.",
    "rows": 343,
    "columns": 14,
-   "bytes": 123952
+   "bytes": 124244
   }
  ]
 }
